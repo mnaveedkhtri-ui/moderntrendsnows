@@ -257,14 +257,28 @@ export default function ChairFootrestCalculatorWidget() {
               : 'Your desk height aligns closely with your natural popliteal leg height. Use a rocking under-desk footrest during long calls or extend a built-in chair footrest when reclining past 115°.'}
           </p>
         </div>
-        <a
-          href="/#catalog"
-          className="shrink-0 inline-flex items-center gap-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs px-4 py-2.5 transition font-mono"
-        >
-          <Sparkles className="h-3.5 w-3.5" />
-          <span>View Chairs &amp; Footrests</span>
-          <ArrowRight className="h-3.5 w-3.5" />
-        </a>
+        <div className="flex flex-col sm:flex-row gap-2 shrink-0">
+          <a
+            href={
+              mode === 'lounge'
+                ? 'https://www.amazon.com/s?k=ergonomic+mesh+office+chair+retractable+footrest&tag=moderntren08b-20'
+                : 'https://www.amazon.com/s?k=adjustable+ergonomic+under+desk+footrest+rocking&tag=moderntren08b-20'
+            }
+            target="_blank"
+            rel="nofollow sponsored noopener noreferrer"
+            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs px-4 py-2.5 transition font-mono"
+          >
+            <Sparkles className="h-3.5 w-3.5" />
+            <span>{mode === 'lounge' ? 'Shop Footrest Chairs (Amazon)' : `Check ${footrestLiftIn > 0.5 ? `+${footrestLiftIn}" ` : ''}Footrests on Amazon`}</span>
+            <ArrowRight className="h-3.5 w-3.5" />
+          </a>
+          <a
+            href="/#catalog"
+            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white font-bold text-xs px-3.5 py-2.5 transition font-mono"
+          >
+            <span>Store Picks</span>
+          </a>
+        </div>
       </div>
     </div>
   );

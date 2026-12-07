@@ -273,29 +273,49 @@ export default function DeskHeightCalculatorWidget() {
         </div>
 
         <div className="p-4 rounded-xl border border-white/10 bg-[#080b12] flex flex-col justify-between gap-3">
-          <div className="flex items-center gap-2 text-[11px] font-mono font-bold text-amber-400 uppercase">
-            <Monitor className="h-3.5 w-3.5" />
-            <span>Matched Ergonomic Hardware</span>
+          <div className="flex items-center justify-between gap-2 text-[11px] font-mono font-bold text-amber-400 uppercase">
+            <span className="flex items-center gap-2">
+              <Monitor className="h-3.5 w-3.5" />
+              <span>Recommended Amazon Gear For Your Height</span>
+            </span>
+            <span className="text-[10px] text-slate-500 font-normal">Affiliate Links</span>
           </div>
           <div className="flex flex-wrap gap-2 text-[11px] font-mono">
+            {footrestGapIn > 1.2 && (
+              <a
+                href="https://www.amazon.com/s?k=adjustable+ergonomic+under+desk+footrest+rocking&tag=moderntren08b-20"
+                target="_blank"
+                rel="nofollow sponsored noopener noreferrer"
+                className="px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 font-bold hover:bg-amber-300 transition inline-flex items-center gap-1"
+              >
+                <span>+{footrestGapIn}&quot; Tilted Footrest on Amazon</span>
+                <ArrowRight className="h-3 w-3" />
+              </a>
+            )}
             <a
-              href="/#product-walnut-dual-monitor-stand"
-              className="px-3 py-1.5 rounded-lg bg-amber-400 text-slate-950 font-bold hover:bg-amber-300 transition inline-flex items-center gap-1"
+              href="https://www.amazon.com/s?k=solid+walnut+dual+monitor+stand+desk+shelf&tag=moderntren08b-20"
+              target="_blank"
+              rel="nofollow sponsored noopener noreferrer"
+              className="px-3 py-1.5 rounded-lg bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 font-bold hover:bg-emerald-500/25 transition inline-flex items-center gap-1"
             >
-              <span>Walnut Monitor Shelf (+4.3&quot;)</span>
+              <span>Walnut Monitor Riser (Amazon)</span>
               <ArrowRight className="h-3 w-3" />
             </a>
             <a
-              href="/#product-ergonomic-split-wrist-rest"
+              href="https://www.amazon.com/s?k=ergonomic+split+mechanical+keyboard+wrist+rest&tag=moderntren08b-20"
+              target="_blank"
+              rel="nofollow sponsored noopener noreferrer"
               className="px-3 py-1.5 rounded-lg bg-white/5 border border-white/15 text-white hover:border-amber-400 transition inline-flex items-center gap-1"
             >
-              <span>Split Wrist Rest</span>
+              <span>Split Wrist Rest (Amazon)</span>
             </a>
             <a
-              href="/#product-screenbar-monitor-light"
+              href="https://www.amazon.com/s?k=monitor+screenbar+light&tag=moderntren08b-20"
+              target="_blank"
+              rel="nofollow sponsored noopener noreferrer"
               className="px-3 py-1.5 rounded-lg bg-white/5 border border-white/15 text-white hover:border-amber-400 transition inline-flex items-center gap-1"
             >
-              <span>Anti-Glare ScreenBar</span>
+              <span>Anti-Glare ScreenBar (Amazon)</span>
             </a>
           </div>
         </div>
