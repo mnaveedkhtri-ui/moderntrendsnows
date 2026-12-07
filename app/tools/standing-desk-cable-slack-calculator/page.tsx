@@ -9,9 +9,9 @@ import { ChevronRight, BookOpen, ArrowRight, HelpCircle, Calculator } from 'luci
 const PAGE_URL = 'https://www.moderntrendsnow.store/tools/standing-desk-cable-slack-calculator';
 
 export const metadata: Metadata = {
-  title: 'Standing Desk Cable Slack Calculator (ISO 9241-5 Cord Travel Tool) | Modern Trends Now',
+  title: 'Standing Desk Cable Slack Calculator (Cord Travel)',
   description:
-    'Calculate exact standing desk power cord travel length, 14 AWG surge protector specs, and articulated magnetic cable spine vertebrae needed for snag-free 48-inch elevation.',
+    'Calculate exact standing desk power cord travel length, 14 AWG surge protector specs, and articulated cable spine length for snag-free 48-inch elevation.',
   alternates: {
     canonical: PAGE_URL,
   },
@@ -63,6 +63,8 @@ export default function CableSlackToolPage() {
     applicationCategory: 'UtilitiesApplication',
     operatingSystem: 'Web',
     url: PAGE_URL,
+    datePublished: '2026-11-26',
+    dateModified: '2026-12-07',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 

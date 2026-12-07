@@ -3,7 +3,7 @@ import { BLOG_POSTS } from '../data/blog-posts';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.moderntrendsnow.store';
-  const coreUpdateDate = new Date('2026-11-26T00:00:00Z');
+  const coreUpdateDate = new Date('2026-12-07T00:00:00Z');
   const legalUpdateDate = new Date('2026-11-01T00:00:00Z');
 
   const staticPages: MetadataRoute.Sitemap = [
@@ -45,7 +45,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/tools/chair-footrest-height-calculator`,
-      lastModified: new Date('2026-11-28T00:00:00Z'),
+      lastModified: coreUpdateDate,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
+      url: `${baseUrl}/tools/standing-desk-height-chart`,
+      lastModified: coreUpdateDate,
       changeFrequency: 'weekly',
       priority: 0.95,
     },
@@ -57,7 +63,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/research/2026-ergonomic-desk-standards`,
-      lastModified: new Date('2026-11-27T00:00:00Z'),
+      lastModified: coreUpdateDate,
       changeFrequency: 'weekly',
       priority: 0.95,
     },

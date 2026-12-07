@@ -10,6 +10,7 @@ interface SearchModalProps {
   onClose: () => void;
   products: Product[];
   onSelectProduct: (product: Product) => void;
+  initialQuery?: string;
 }
 
 export default function SearchModal({
@@ -17,8 +18,15 @@ export default function SearchModal({
   onClose,
   products,
   onSelectProduct,
+  initialQuery = '',
 }: SearchModalProps) {
-  const [query, setQuery] = useState('');
+  const [query, setQuery] = useState(initialQuery);
+
+  useEffect(() => {
+    if (initialQuery) {
+      setQuery(initialQuery);
+    }
+  }, [initialQuery]);
 
   // Keyboard shortcut listener for Esc
   useEffect(() => {

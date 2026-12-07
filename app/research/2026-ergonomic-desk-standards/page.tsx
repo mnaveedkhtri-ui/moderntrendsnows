@@ -7,7 +7,7 @@ import ErgonomicResearchClient from '../../../components/ErgonomicResearchClient
 import { ChevronRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '2026 ISO 9241-5 Desk Height & Ergonomics Anthropometric Benchmark | Modern Trends Now',
+  title: '2026 ISO 9241-5 Desk Height Benchmark & Dataset',
   description:
     'Open CC BY 4.0 dataset comparing sitting desk height, standing desk elevation, chair pan geometry, and 29-inch fixed desk wrist strain offsets from 152 cm to 193 cm.',
   alternates: {
@@ -35,7 +35,7 @@ export default function ErgonomicDeskStandardsResearchPage() {
         url: 'https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards',
         license: 'https://creativecommons.org/licenses/by/4.0/',
         isAccessibleForFree: true,
-        dateModified: '2026-11-27',
+        dateModified: '2026-12-07',
         creator: {
           '@type': 'Person',
           name: 'Muhammad Naveed Khatri',
@@ -64,7 +64,7 @@ export default function ErgonomicDeskStandardsResearchPage() {
         headline: '2026 ISO 9241-5 Desk Height & Ergonomics Anthropometric Benchmark',
         url: 'https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards',
         datePublished: '2026-11-27',
-        dateModified: '2026-11-27',
+        dateModified: '2026-12-07',
         author: {
           '@type': 'Person',
           name: 'Muhammad Naveed Khatri',

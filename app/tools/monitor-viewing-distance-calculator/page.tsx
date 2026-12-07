@@ -9,7 +9,7 @@ import { ChevronRight, BookOpen, ArrowRight, HelpCircle, Calculator } from 'luci
 const PAGE_URL = 'https://www.moderntrendsnow.store/tools/monitor-viewing-distance-calculator';
 
 export const metadata: Metadata = {
-  title: 'Monitor Viewing Distance, PPI & Desk Load Calculator | Modern Trends Now',
+  title: 'Monitor Viewing Distance & Arm Load Calculator (2026)',
   description:
     'Calculate optimal monitor viewing distance, pixel density (PPI Retina distance), desk depth needed, and C-clamp load safety for dual monitors and ultrawides.',
   alternates: {
@@ -63,6 +63,8 @@ export default function MonitorDistanceToolPage() {
     applicationCategory: 'UtilitiesApplication',
     operatingSystem: 'Web',
     url: PAGE_URL,
+    datePublished: '2026-11-26',
+    dateModified: '2026-12-07',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 

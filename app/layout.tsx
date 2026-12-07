@@ -1,24 +1,24 @@
 import './globals.css';
 import type { Metadata } from 'next';
 import Script from 'next/script';
-import { getStructuredData } from '../lib/structuredData';
+import { getSiteWideSchemas } from '../lib/structuredData';
 
 export const metadata: Metadata = {
-  title: 'Modern Trends Now | Curated Aesthetic Living & Workspace Tech',
-  description: 'An editorial design collection of the top 1% viral modern workspace gadgets, ambient lighting, and intelligent everyday carry. Curated for creators, engineers, and minimalist homes.',
+  title: 'Modern Trends Now | Ergonomic Desk Tools & Curated Gear',
+  description:
+    'Ergonomic workspace engineering calculators, ISO 9241-5 desk standards, and top 1% minimalist desk gear curated for focus and posture.',
   keywords: [
     'modern trends now',
-    'aesthetic desk setup',
-    'viral tech gadgets',
+    'ergonomic desk height calculator',
+    'standing desk height calculator',
     'minimalist workspace',
     'smart ambient lighting',
     'desk organization aesthetic',
-    'cozy room gadgets 2026'
+    'cozy room gadgets 2026',
   ],
   authors: [{ name: 'Modern Trends Now Editorial Studio' }],
   metadataBase: new URL('https://www.moderntrendsnow.store'),
   alternates: {
-    canonical: 'https://www.moderntrendsnow.store',
     types: {
       'application/rss+xml': 'https://www.moderntrendsnow.store/rss.xml',
     },
@@ -49,12 +49,12 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const structuredData = getStructuredData();
+  const siteSchemas = getSiteWideSchemas();
 
   return (
     <html lang="en" className="dark scroll-smooth">
       <body className="min-h-screen bg-[#08090d] text-slate-100 antialiased selection:bg-amber-400 selection:text-black">
-        {structuredData.map((schema, index) => (
+        {siteSchemas.map((schema, index) => (
           <script
             key={index}
             type="application/ld+json"

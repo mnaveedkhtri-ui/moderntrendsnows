@@ -9,9 +9,9 @@ import { ChevronRight, BookOpen, ArrowRight, HelpCircle, Armchair } from 'lucide
 const PAGE_URL = 'https://www.moderntrendsnow.store/tools/chair-footrest-height-calculator';
 
 export const metadata: Metadata = {
-  title: 'Office Chair & Footrest Height Calculator (2026 Ergonomic Posture Tool) | Modern Trends Now',
+  title: 'Desk Chair & Footrest Height Calculator (2026 ISO Fit)',
   description:
-    'Free interactive office chair and footrest height calculator using ISO 9241-5 and BIFMA popliteal geometry. Calculate exact seat pan height, knee angle, and footrest lift for fixed 29-inch desks.',
+    'Free desk chair height calculator for fixed 29-inch desks. Calculate ideal chair seat height, 92-100 degree knee angle, and exact under-desk footrest lift.',
   alternates: {
     canonical: PAGE_URL,
   },
@@ -63,6 +63,8 @@ export default function ChairFootrestCalculatorPage() {
     applicationCategory: 'UtilitiesApplication',
     operatingSystem: 'Web',
     url: PAGE_URL,
+    datePublished: '2026-11-28',
+    dateModified: '2026-12-07',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 

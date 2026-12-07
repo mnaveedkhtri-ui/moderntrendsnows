@@ -9,9 +9,9 @@ import { ChevronRight, BookOpen, ArrowRight, HelpCircle, Calculator } from 'luci
 const PAGE_URL = 'https://www.moderntrendsnow.store/tools/desk-mat-keyboard-fit-calculator';
 
 export const metadata: Metadata = {
-  title: 'Desk Size, Keyboard Form Factor & XXL Desk Mat Fit Calculator | Modern Trends Now',
+  title: 'Desk Mat & Keyboard Fit Calculator (2026 Size Guide)',
   description:
-    'Interactive workspace footprint calculator. Match 40" to 72" desks with 60%, 75%, TKL, or full keyboards, studio monitor speakers, vertical laptop stands, and XXL desk mats.',
+    'Interactive desk mat and keyboard fit calculator. Match 40" to 72" desks with 60%, 75%, TKL, or full keyboards, studio speakers, and XXL leather/suede desk mats.',
   alternates: {
     canonical: PAGE_URL,
   },
@@ -63,6 +63,8 @@ export default function DeskMatFitToolPage() {
     applicationCategory: 'UtilitiesApplication',
     operatingSystem: 'Web',
     url: PAGE_URL,
+    datePublished: '2026-11-26',
+    dateModified: '2026-12-07',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 

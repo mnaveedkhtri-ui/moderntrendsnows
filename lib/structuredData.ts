@@ -1,7 +1,7 @@
 import { PRODUCTS } from '../data/products';
 import { BLOG_POSTS } from '../data/blog-posts';
 
-export function getStructuredData() {
+export function getSiteWideSchemas() {
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
@@ -54,6 +54,10 @@ export function getStructuredData() {
     },
   };
 
+  return [organizationSchema, websiteSchema];
+}
+
+export function getHomepageSchemas() {
   // Editorial ItemList without unverified merchant Offer/AggregateRating claims
   const curatedCatalogSchema = {
     '@context': 'https://schema.org',
@@ -152,5 +156,9 @@ export function getStructuredData() {
     })),
   };
 
-  return [organizationSchema, websiteSchema, curatedCatalogSchema, faqSchema, articlesSchema];
+  return [curatedCatalogSchema, faqSchema, articlesSchema];
+}
+
+export function getStructuredData() {
+  return [...getSiteWideSchemas(), ...getHomepageSchemas()];
 }

@@ -6,9 +6,9 @@ import Footer from '../../components/Footer';
 import { Ruler, Monitor, Keyboard, Cable, Armchair, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Workspace Engineering Calculators & Desk Setup Tools | Modern Trends Now',
+  title: 'Ergonomic Desk Calculators & Setup Tools (2026)',
   description:
-    'Free interactive workspace geometry calculators: Ergonomic desk height calculator, monitor viewing distance & arm clamp load tool, desk mat fit planner, and cable slack calculator.',
+    'Free ISO 9241-5 desk height calculator, standing desk height chart, chair footrest lift tool, monitor PPI distance, and cable slack calculators.',
   alternates: {
     canonical: 'https://www.moderntrendsnow.store/tools',
   },
@@ -66,6 +66,15 @@ const TOOLS = [
     icon: Armchair,
     guideLink: '/blog/office-chair-with-footrest-ergonomic-guide',
     guideLabel: 'Read Office Chair with Footrest Guide',
+  },
+  {
+    slug: '/tools/standing-desk-height-chart',
+    badge: 'Sit-Stand & UK HSE DSE',
+    title: 'Standing Desk Height Chart & Sit-Stand Calculator',
+    desc: 'Full 5ft 0in to 6ft 4in sitting vs standing desk height chart in inches & cm plus UK HSE DSE workstation ergonomics compliance checklist.',
+    icon: Ruler,
+    guideLink: '/research/2026-ergonomic-desk-standards',
+    guideLabel: 'Inspect 2026 Open Ergonomics Dataset',
   },
 ];
 

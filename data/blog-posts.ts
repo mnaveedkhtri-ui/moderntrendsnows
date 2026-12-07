@@ -32,6 +32,7 @@ export interface BlogPost {
   category: string;
   tagline: string;
   publishedDate: string;
+  updatedDate?: string;
   readTime: string;
   author: {
     name: string;
@@ -55,7 +56,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "ergonomic-desk-height-calculator-workspace-architecture-guide",
     "title": "The 2026 Ergonomic Desk Height & Spatial Architecture Blueprint: Eliminate Neck Strain and Wrist Fatigue",
-    "metaTitle": "Ergonomic Desk Height Calculator & Workspace Guide (2026) | Modern Trends Now",
+    "metaTitle": "Ergonomic Desk Height Calculator & Setup Guide (2026)",
     "metaDescription": "Calculate your exact sitting and standing desk height for your height. Scientific workspace blueprint for 90-degree elbow angles, monitor eye-level alignment, and zero wrist strain.",
     "category": "Workspace Architecture",
     "tagline": "An anatomical engineering breakdown of sitting and standing workstation heights, optical line-of-sight angles, and neutral wrist tendon mechanics.",
@@ -211,7 +212,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "monitor-light-bar-vs-desk-lamp-eye-strain-optical-guide",
     "title": "Monitor Light Bar vs Traditional Desk Lamp: The Optical Physics of Asymmetric Beam Lighting and Eye Fatigue",
-    "metaTitle": "Monitor Light Bar vs Desk Lamp: Optical Physics & Eye Strain | Modern Trends Now",
+    "metaTitle": "Monitor Light Bar vs Desk Lamp: Eye Strain Guide (2026)",
     "metaDescription": "Discover why asymmetric monitor light bars outperform traditional desk lamps. Detailed optical breakdown of specular reflection, 500 Lux desktop illuminance, CRI 95+, and computer vision syndrome.",
     "category": "Optical Ergonomics",
     "tagline": "An optical physics investigation into Snell law of reflection, pupillary contrast fatigue, and asymmetric desktop luminaire engineering.",
@@ -371,7 +372,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "standing-desk-cable-management-tray-guide",
     "title": "Standing Desk Cable Management Tray Blueprint: How to Route Power and Data with Zero Sag at Full Height",
-    "metaTitle": "Standing Desk Cable Management Tray Guide (2026) | Modern Trends Now",
+    "metaTitle": "Standing Desk Cable Management Tray Guide (2026)",
     "metaDescription": "The definitive engineering guide to standing desk cable management trays, magnetic articulated spines, and zero-sag slack loops. Eliminate dangling wires permanently.",
     "category": "Spatial Architecture",
     "tagline": "An electrical and spatial engineering breakdown of under-desk raceway trays, surge protector mounting, and dynamic slack-loop formulas for height-adjustable workstations.",
@@ -522,7 +523,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "leather-vs-suede-desk-mat-material-comparison-guide",
     "title": "Leather vs Suede: Material Science, Durability, and Desk Mat Performance Breakdown",
-    "metaTitle": "Leather vs Suede: The Ultimate Desk Mat & Material Guide (2026)",
+    "metaTitle": "Leather vs Suede Desk Mat: Microsuede Guide (2026)",
     "metaDescription": "In-depth material science comparison between full-grain leather and suede. Evaluate water resistance, optical mouse tracking, keyboard acoustics, and daily patina for desk setups.",
     "category": "Material Science",
     "tagline": "A forensic comparison of corium grain density, split-leather nap mechanics, acoustic dampening, and optical sensor friction coefficients for modern workspaces.",
@@ -673,7 +674,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "black-friday-cyber-monday-desk-setup-gift-guide-2026",
     "title": "Black Friday & Holiday 2026 Minimalist Desk Setup Gift Guide: Best Tech Upgrades Under $35, $75, and $150",
-    "metaTitle": "Black Friday 2026 Minimalist Desk Setup Gift Guide | Modern Trends Now",
+    "metaTitle": "2026 Minimalist Desk Setup Gift Guide (Tested Picks)",
     "metaDescription": "Curated 2026 Black Friday and holiday gift guide for software engineers, gamers, and remote workers. Tested aesthetic desk tech, wireless chargers, and ergonomic accessories by price tier.",
     "category": "Holiday Gift Guides",
     "tagline": "A price-tiered executive gift blueprint evaluating 44 lab-tested workspace objects for build integrity, tactile feel, and direct 2-day Amazon Prime fulfillment.",
@@ -819,7 +820,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "dual-monitor-desk-shelf-vs-monitor-arm-setup-blueprint",
     "title": "Dual Monitor Desk Shelf vs Single Monitor Arm: Load Ratings, Spatial Architecture, and Ergonomics Blueprint",
-    "metaTitle": "Dual Monitor Desk Shelf vs Monitor Arm: Ergonomics & Load Ratings | Modern Trends Now",
+    "metaTitle": "Dual Monitor Desk Shelf vs Monitor Arm Load Guide (2026)",
     "metaDescription": "Detailed structural comparison between solid American walnut dual monitor desk shelves and gas-spring monitor arms. Weight capacities, ANSI/BIFMA load limits, and desk organization.",
     "category": "Workspace Architecture",
     "tagline": "Structural engineering comparison between solid hardwood distribution shelves and articulated gas-spring counterbalances for multi-display productivity.",
@@ -980,7 +981,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "mechanical-keyboard-switch-types-acoustic-dampening-thock-guide",
     "title": "Mechanical Keyboard Switch Types & Acoustic Desk Dampening: The Complete Engineering Guide to \"Thock\" Sound",
-    "metaTitle": "Mechanical Keyboard Switches & Acoustic Desk Dampening (\"Thock\" Guide) | Modern Trends Now",
+    "metaTitle": "Mechanical Keyboard Switches & Desk Acoustics Guide (2026)",
     "metaDescription": "Comprehensive mechanical keyboard acoustic guide. Linear vs Tactile vs Silent switches for programming and typing. Desk mat sound absorption coefficients and decibel benchmarks.",
     "category": "Tactile Acoustics",
     "tagline": "An acoustical engineering breakdown of spring resonance, POM stem friction, high-density felt desk dampening, and the physics of lower-frequency acoustic signatures.",
@@ -1133,7 +1134,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "curved-monitor-screenbar-vs-flat-monitor-light-bar-guide",
     "title": "Curved Monitor ScreenBar vs Flat Light Bar: Optical Curvature R1000/R1500 and Clamp Physics Breakdown",
-    "metaTitle": "Curved vs Flat Monitor ScreenBar: Optical Curvature & Glare Guide | Modern Trends Now",
+    "metaTitle": "Curved vs Flat Monitor ScreenBar Lighting Guide (2026)",
     "metaDescription": "Can you mount a flat screenbar on a curved monitor? Complete optical analysis of 1000R and 1500R curved screen lighting, edge illumination falloff, and gravity counterweight clamps.",
     "category": "Optical Ergonomics",
     "tagline": "An optical geometry analysis of focal radius R1000 vs R1500 arc curvature, corner illuminance falloff, and gravity clamp shear forces on curved panel housings.",
@@ -1277,7 +1278,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "under-desk-cable-management-steel-tray-vs-mesh-raceway-guide",
     "title": "Under-Desk Cable Management: Steel Wire Trays vs Mesh Sleeves vs Magnetic Raceways for Height Adjustable Desks",
-    "metaTitle": "Under-Desk Cable Management: Steel Trays vs Mesh Sleeves | Modern Trends Now",
+    "metaTitle": "Under-Desk Cable Tray vs Mesh Raceway Guide (2026)",
     "metaDescription": "Master under-desk cable management on sit-to-stand desks. Complete structural comparison between heavy steel wire trays, breathable mesh hammocks, and magnetic vertebrae spines.",
     "category": "Spatial Architecture",
     "tagline": "A mechanical structural analysis of bend radius limits, power brick thermal convection, EMI shielding, and kinetic cable slack management for motorized sit-stand desks.",
@@ -1450,7 +1451,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "office-chair-with-footrest-ergonomic-guide",
     "title": "Office Chair with Footrest vs Under-Desk Footrest: 2026 Ergonomic, Lumbar & Posture Blueprint",
-    "metaTitle": "Office Chair with Footrest vs Under-Desk Footrest (2026 Ergonomic Guide)",
+    "metaTitle": "Office Chair With Footrest vs Floor Footrest Guide (2026)",
     "metaDescription": "Compare ergonomic office chairs with retractable footrests against tilting under-desk footrests using ISO 9241-5 knee math, L4-L5 spinal load metrics, and BIFMA Class 4 hardware specs.",
     "category": "Workspace Ergonomics",
     "tagline": "A biomechanical deep dive into retractable leg rests, under-desk rocking footrests, popliteal blood flow math, and solving the fixed 29-inch desk mismatch.",

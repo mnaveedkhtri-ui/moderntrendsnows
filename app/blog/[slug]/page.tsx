@@ -152,7 +152,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       ...(post.inArticleImages ? post.inArticleImages.map((img) => img.url) : []),
     ],
     datePublished: post.publishedDate,
-    dateModified: post.publishedDate,
+    dateModified: post.updatedDate || post.publishedDate,
     keywords: post.focusKeywords?.join(', '),
     about: topicEntities.map((entity) => ({
       '@type': 'Thing',

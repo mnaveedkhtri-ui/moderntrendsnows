@@ -9,9 +9,9 @@ import { ChevronRight, BookOpen, ArrowRight, HelpCircle, Calculator } from 'luci
 const PAGE_URL = 'https://www.moderntrendsnow.store/tools/ergonomic-desk-height-calculator';
 
 export const metadata: Metadata = {
-  title: 'Ergonomic Desk Height Calculator (Sitting & Standing Chart 2026) | Modern Trends Now',
+  title: 'Standing & Sitting Desk Height Calculator + Chart (2026)',
   description:
-    'Free interactive ergonomic desk height calculator using ISO 9241-5 anthropometric formulas. Find your exact sitting desk height, standing height, chair pan, and monitor riser elevation.',
+    'Free ISO 9241-5 desk height calculator and standing desk height chart. Find your exact sitting desk height, standing height, and monitor elevation fast.',
   alternates: {
     canonical: PAGE_URL,
   },
@@ -63,6 +63,8 @@ export default function ErgonomicDeskHeightToolPage() {
     applicationCategory: 'UtilitiesApplication',
     operatingSystem: 'Web',
     url: PAGE_URL,
+    datePublished: '2026-11-26',
+    dateModified: '2026-12-07',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 
@@ -110,7 +112,7 @@ export default function ErgonomicDeskHeightToolPage() {
         <section className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-10 text-left space-y-10">
           <div>
             <h1 className="text-3xl sm:text-4xl font-black text-white tracking-tight mb-3">
-              Ergonomic Desk Height &amp; Monitor Eye-Level Calculator
+              Standing &amp; Sitting Desk Height Calculator (2026 Chart)
             </h1>
             <p className="text-sm sm:text-base text-slate-300 max-w-3xl font-light">
               Calculate your exact seated desk height, motorized standing desk preset, chair seat elevation, and monitor riser clearance based on ISO 9241-5 and ANSI/BIFMA G1-2013 biomechanical proportions.
@@ -190,6 +192,14 @@ export default function ErgonomicDeskHeightToolPage() {
                 <Link href="/blog/ergonomic-desk-height-calculator-workspace-architecture-guide" className="hover:underline inline-flex items-center gap-1">
                   <span>Full Ergonomic Desk Architecture Guide</span>
                   <ArrowRight className="h-3 w-3" />
+                </Link>
+                <Link href="/tools/standing-desk-height-chart" className="text-emerald-300 hover:underline inline-flex items-center gap-1">
+                  <Calculator className="h-3 w-3" />
+                  <span>Full Standing Desk Height Chart &amp; UK HSE Guide</span>
+                </Link>
+                <Link href="/tools/chair-footrest-height-calculator" className="text-emerald-300 hover:underline inline-flex items-center gap-1">
+                  <Calculator className="h-3 w-3" />
+                  <span>Desk Chair &amp; Footrest Lift Calculator</span>
                 </Link>
                 <Link href="/tools/monitor-viewing-distance-calculator" className="text-emerald-300 hover:underline inline-flex items-center gap-1">
                   <Calculator className="h-3 w-3" />
