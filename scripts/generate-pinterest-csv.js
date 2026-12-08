@@ -73,7 +73,7 @@ const toolPins = [
     img: 'https://www.moderntrendsnow.store/blog/standing-desk-walking-pad-height-diagram.png',
     board: 'Minimalist Workspace Inspiration',
     desc: 'Walking pad adds 4 to 6 inches to your standing height plus the +35 lb motor buffer rule! Calculate your exact sit-stand + walking desk setup cleanly. #walkingpad #standingdesk #ergonomics #homeoffice',
-    link: 'https://www.moderntrendsnow.store/blog/standing-desk-height-with-walking-pad-setup-guide',
+    link: 'https://www.moderntrendsnow.store/blog/standing-desk-height-with-walking-pad-setup-guide#calculator',
   },
   {
     title: '2026 Standing Desk Height Chart & Sit-Stand Calculator (Inches & cm)',
@@ -137,11 +137,18 @@ toolPins.forEach((p) => {
   ]);
 });
 
+// Dedicated unique Pinterest Pin cover images for blogs whose coverImage already appears in tools/products
+const blogPinImageOverride = {
+  'office-chair-with-footrest-ergonomic-guide': 'https://www.moderntrendsnow.store/pins/office-chair-vs-footrest-comparison.jpg',
+  'dual-monitor-desk-shelf-vs-monitor-arm-setup-blueprint': 'https://www.moderntrendsnow.store/pins/walnut-desk-walking-pad-arm-setup.jpg',
+  'ergonomic-desk-height-calculator-workspace-architecture-guide': 'https://www.moderntrendsnow.store/pins/iso-29-inch-desk-strain-blueprint.jpg',
+};
+
 // 2. Newest-First Field Guides
 [...blogPosts].reverse().forEach((post) => {
   allCandidatePins.push([
     cleanTitleText(post.title, 98),
-    post.coverImage,
+    blogPinImageOverride[post.slug] || post.coverImage,
     'Minimalist Workspace Inspiration',
     clampText(
       `${post.metaDescription} Workspace engineering guide by Modern Trends Now. #desksetup #minimalistdesk #ergonomics #homeoffice`,
@@ -168,55 +175,55 @@ toolPins.forEach((p) => {
   ]);
 });
 
-// 4. Bonus Viral Ergonomic & Aesthetic Comparison Angles (ensures 90 unique pins with 0 duplicate titles)
+// 4. Bonus Viral Ergonomic & Aesthetic Comparison Angles (90 unique titles + 90 unique images + 90 unique links)
 const bonusViralPins = [
   {
-    title: 'Dual 27-Inch vs 34-Inch Ultrawide: Best Fit for 48in & 60in Desks',
-    img: 'https://www.moderntrendsnow.store/blog/ultrawide-vs-dual27-desk-fit-blueprint.png',
-    board: 'Aesthetic Desk Setup 2026',
-    desc: 'Should you buy a 34-inch ultrawide or dual 27-inch displays? Compare exact width overhang, speaker space, and bezel ergonomics for your desk width! #ultrawide #dualmonitor #desksetup #workspace',
-    link: 'https://www.moderntrendsnow.store/tools/ultrawide-vs-dual-monitor-calculator',
-    kw: '34 inch ultrawide vs dual 27, monitor size comparison, desk setup 2026, dual monitor arm',
+    title: 'XXL Felt Desk Mat & 75% Keyboard Setup Guide (Min Desk Width)',
+    img: 'https://www.moderntrendsnow.store/pins/minimalist-ultrawide-desk-setup.jpg',
+    board: 'Minimalist Workspace Inspiration',
+    desc: 'Compare 31x15 vs 36x17 wool felt and leather desk mats for 75% mechanical keyboards, vertical mice, and horizontal mouse glide space. #deskmat #mechanicalkeyboard #minimalistdesk #edc',
+    link: 'https://www.moderntrendsnow.store/tools/desk-mat-keyboard-fit-calculator#mat-ratio',
+    kw: 'xxl desk mat size, 75 percent mechanical keyboard, felt desk pad, minimalist workspace',
   },
   {
     title: 'IKEA Honeycomb vs Solid Wood Desk: Monitor Arm C-Clamp Safety',
-    img: 'https://www.moderntrendsnow.store/blog/pin-dual-monitor-blueprint.png',
+    img: 'https://www.moderntrendsnow.store/pins/walnut-standing-desk-clamp-setup.jpg',
     board: 'Aesthetic Desk Setup 2026',
     desc: 'Do not crush thin IKEA Lagkapten or glass tabletops with heavy monitor arms. Check exact clamp torque and steel reinforcement rules interactively. #desksetup #ikeahacks #monitorarm #workspace',
-    link: 'https://www.moderntrendsnow.store/tools/monitor-viewing-distance-calculator',
+    link: 'https://www.moderntrendsnow.store/tools/monitor-viewing-distance-calculator#c-clamp-safety',
     kw: 'monitor arm clamp plate, ikea desk reinforcement, vesa mount guide, desk setup tips',
   },
   {
     title: 'Under-Desk Walking Pad Height Rule (+4 to 6 Inches Standing Formula)',
-    img: 'https://www.moderntrendsnow.store/blog/standing-desk-walking-pad-height-diagram.png',
+    img: 'https://www.moderntrendsnow.store/pins/walking-pad-ergonomic-height-pin.jpg',
     board: 'Minimalist Workspace Inspiration',
     desc: 'Stop straining shoulders when walking at your standing desk! Model deck thickness (+4.5–6 in) and the +35 lb motor lift buffer before buying. #walkingpad #standingdesk #wfh #ergonomics',
-    link: 'https://www.moderntrendsnow.store/blog/standing-desk-height-with-walking-pad-setup-guide',
+    link: 'https://www.moderntrendsnow.store/tools/standing-desk-height-chart#walking-pad-rule',
     kw: 'walking pad standing desk height, under desk treadmill setup, standing desk ergonomics, wfh fitness',
   },
   {
     title: 'Fix Wrist & Knee Strain on 29-Inch Fixed Desks (Footrest Geometry)',
-    img: 'https://www.moderntrendsnow.store/blog/pin-office-chair-footrest-cheat-sheet.png',
+    img: 'https://www.moderntrendsnow.store/pins/fixed-29-inch-desk-posture-pin.jpg',
     board: 'Minimalist Workspace Inspiration',
     desc: 'Most standard 29-inch desks are too tall for people under 6ft! Calculate your exact chair lift and under-desk footrest height for zero wrist pain. #officechair #footrest #ergonomics #homeoffice',
-    link: 'https://www.moderntrendsnow.store/tools/chair-footrest-height-calculator',
+    link: 'https://www.moderntrendsnow.store/tools/chair-footrest-height-calculator#wrist-knee-posture',
     kw: 'under desk footrest height, ergonomic chair posture, 29 inch desk fix, wrist strain prevention',
   },
   {
-    title: 'Zero-Clutter Cable Management Formula for Sit-Stand Desks (2026)',
-    img: 'https://www.moderntrendsnow.store/blog/cable-slack-architecture-diagram.png',
+    title: '2026 Standing Desk Height Cheat Sheet (5ft 4in to 6ft 2in Specs)',
+    img: 'https://www.moderntrendsnow.store/pins/standing-desk-height-cheat-sheet-2026.jpg',
     board: 'Aesthetic Desk Setup 2026',
-    desc: 'Never snap a power cord at 48-inch standing height! Calculate exact drip-loop slack, no-drill steel cable trays, and magnetic spine length. #cablemanagement #standingdesk #desksetup #cleanworkspace',
-    link: 'https://www.moderntrendsnow.store/tools/standing-desk-cable-slack-calculator',
-    kw: 'standing desk cable management, under desk cable tray, clean desk wiring, minimalist desk setup',
+    desc: 'Quick ISO 9241-5 height reference: 5ft 4in = 25.5" sit / 39.5" stand; 5ft 10in = 28" sit / 42.5" stand; 6ft 2in = 30" sit / 45" stand. #standingdesk #ergonomics #desksetup #cleanworkspace',
+    link: 'https://www.moderntrendsnow.store/tools/ergonomic-desk-height-calculator#cheat-sheet',
+    kw: 'standing desk height chart, ergonomic desk height cheat sheet, sit stand desk setup, home office',
   },
   {
-    title: 'XXL Desk Mat vs 75% Mechanical Keyboard Footprint Fit Ratio (2026)',
-    img: 'https://www.moderntrendsnow.store/blog/pin-minimalist-desk-checklist.png',
-    board: 'Minimalist Workspace Inspiration',
-    desc: 'Compare 31x15 vs 36x17 leather and wool felt desk mats for 75% mechanical keyboards, vertical mice, and horizontal studio mouse glide space. #deskmat #mechanicalkeyboard #minimalistdesk #edc',
-    link: 'https://www.moderntrendsnow.store/tools/desk-mat-keyboard-fit-calculator',
-    kw: 'xxl desk mat size, 75 percent mechanical keyboard, leather desk pad, minimalist workspace',
+    title: 'CNC Aluminum Footrest vs Chair Footrest: Lower-Leg Posture Guide',
+    img: 'https://www.moderntrendsnow.store/pins/aluminum-tilting-footrest-desk.jpg',
+    board: 'Aesthetic Desk Setup 2026',
+    desc: 'Stop dangling feet compressing your thighs on fixed 29-inch desks. Compare 0–25 degree rocking aluminum footrests vs retractable chair leg rests. #footrest #ergonomics #officechair #workspace',
+    link: 'https://www.moderntrendsnow.store/blog/office-chair-with-footrest-ergonomic-guide#footrest-comparison',
+    kw: 'under desk footrest, ergonomic aluminum footrest, desk leg circulation, office posture guide',
   },
 ];
 
@@ -231,12 +238,18 @@ bonusViralPins.forEach((p) => {
   ]);
 });
 
-// Guarantee 100% unique titles (Pinterest rejects duplicate titles in Bulk Create CSV)
+// Guarantee 100% unique Titles, Media URLs, AND Destination Links (Pinterest rejects duplicates on all 3!)
 const seenTitles = new Set();
+const seenMedia = new Set();
+const seenLinks = new Set();
 const uniqueCandidatePins = allCandidatePins.filter((pin) => {
-  const key = pin[0].toLowerCase();
-  if (seenTitles.has(key)) return false;
-  seenTitles.add(key);
+  const tKey = pin[0].toLowerCase();
+  const mKey = pin[1].toLowerCase();
+  const lKey = pin[4].toLowerCase();
+  if (seenTitles.has(tKey) || seenMedia.has(mKey) || seenLinks.has(lKey)) return false;
+  seenTitles.add(tKey);
+  seenMedia.add(mKey);
+  seenLinks.add(lKey);
   return true;
 });
 
