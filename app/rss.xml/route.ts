@@ -48,10 +48,24 @@ function resolveImageMeta(rawUrl: string): { url: string; type: string; length: 
 }
 
 export async function GET() {
-  const anchorTime = new Date('2026-11-28T08:15:00Z').getTime();
+  const anchorTime = new Date('2026-12-08T12:00:00Z').getTime();
 
   // 0. Open Benchmark Hub & Bespoke Pinterest Vertical Infographics for Tools
   const toolsAndResearch = [
+    {
+      title: '34-Inch Ultrawide vs Dual 27-Inch Monitor Size Calculator (2026)',
+      url: `${BASE_URL}/tools/ultrawide-vs-dual-monitor-calculator`,
+      desc: 'Compare 34-inch ultrawide vs dual 27-inch monitors by desk width (48–72 in), +49% screen area, viewing distance, and clamp safety. #ultrawide #dualmonitor #desksetup #workspace #moderntrendsnow',
+      category: 'Workspace Calculators',
+      img: `${BASE_URL}/blog/ultrawide-vs-dual27-desk-fit-blueprint.png`,
+    },
+    {
+      title: 'Standing Desk + Walking Pad Height Guide (2026 Setup)',
+      url: `${BASE_URL}/blog/standing-desk-height-with-walking-pad-setup-guide`,
+      desc: 'Calculate exact standing desk height with an under-desk walking pad (+4–6 inch deck offset) plus the +35 lb motor durability buffer rule. #walkingpad #standingdesk #wfh #ergonomics',
+      category: 'Workspace Architecture',
+      img: `${BASE_URL}/blog/standing-desk-walking-pad-height-diagram.png`,
+    },
     {
       title: 'Ergonomic Office Chair & Footrest Height Calculator (2026 Posture Tool)',
       url: `${BASE_URL}/tools/chair-footrest-height-calculator`,

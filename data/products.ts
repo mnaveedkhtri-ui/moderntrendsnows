@@ -977,6 +977,132 @@ export const PRODUCTS: Product[] = [
       "Push-to-Mute Tactile Micro Switch",
       "360-Degree Stepless Optical Encoder"
     ]
+  },
+  {
+    "id": "under-desk-brushless-walking-pad",
+    "title": "Ultra-Slim Brushless Under-Desk Walking Pad (300 lb Capacity)",
+    "category": "Workspace",
+    "tagline": "Whisper-quiet 2.5 HP brushless walking treadmill engineered for sit-stand desks.",
+    "description": "Hit 8,000+ daily steps during morning emails and calls without waking downstairs rooms. Features a 4.6-inch low-profile aluminum-framed deck, shock-absorbing 5-layer belt, remote speed control (0.6–3.8 mph), and 300 lb heavy-duty load capacity for real-world durability.",
+    "price": 239.99,
+    "compareAtPrice": 329.99,
+    "rating": 4.8,
+    "reviewsCount": 2140,
+    "imageUrl": "https://www.moderntrendsnow.store/products/under-desk-walking-pad.jpg",
+    "amazonUrl": "https://www.amazon.com/s?k=brushless+under+desk+walking+pad+300+lbs&tag=moderntren08b-20",
+    "badge": "Best Seller",
+    "isBestSeller": true,
+    "specs": [
+      "2.5 HP Whisper-Quiet Brushless Motor (<45 dB)",
+      "300 lb Frame Capacity (Safe 35 lb Buffer Ready)",
+      "4.6-Inch Low-Profile Aluminum Deck",
+      "LED Speed/Calories Strip & Magnetic Remote"
+    ]
+  },
+  {
+    "id": "dual-gas-spring-vesa-monitor-arm",
+    "title": "Articulated Dual-Monitor Gas-Spring Aluminum VESA Arm",
+    "category": "Workspace",
+    "tagline": "Independent counterbalance arms holding dual 17in–32in monitors with zero desk clutter.",
+    "description": "Transform cramped dual-screen setups into floating ergonomic architecture. Each pneumatic spring arm rotates 360 degrees for portrait/landscape workflows, angles displays inward 15°–30° to prevent neck twist, and conceals HDMI/power wiring inside satin cable channels.",
+    "price": 89.99,
+    "compareAtPrice": 129.99,
+    "rating": 4.9,
+    "reviewsCount": 1620,
+    "imageUrl": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=1000&q=85",
+    "amazonUrl": "https://www.amazon.com/s?k=dual+monitor+arm+gas+spring+heavy+duty+vesa&tag=moderntren08b-20",
+    "badge": "Dual Screen Essential",
+    "isBestSeller": true,
+    "specs": [
+      "Fits Dual 17in–32in Displays (Up to 22 lbs/Arm)",
+      "VESA 75x75 & 100x100 Quick-Release Plates",
+      "Top-Tightening C-Clamp (0.4in–3.3in Desk Fit)",
+      "360° Portrait Swivel & Internal Cable Channels"
+    ]
+  },
+  {
+    "id": "ergonomic-vertical-wireless-mouse",
+    "title": "57° Ergonomic Vertical Wireless Posture Mouse (Silent Click)",
+    "category": "Workspace",
+    "tagline": "Natural handshake wrist alignment that eliminates forearm pronation and carpal strain.",
+    "description": "Traditional flat mice twist your radius and ulna bones inward all day. Precision 57-degree vertical shell places your wrist in neutral anatomical balance, paired with magnetic silent switches, dual Bluetooth/2.4GHz wireless switching, and 4000 DPI optical tracking.",
+    "price": 54.99,
+    "compareAtPrice": 79.99,
+    "rating": 4.8,
+    "reviewsCount": 1340,
+    "imageUrl": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=1000&q=85",
+    "amazonUrl": "https://www.amazon.com/s?k=ergonomic+vertical+wireless+mouse+57+degree&tag=moderntren08b-20",
+    "badge": "Wrist Relief",
+    "isBestSeller": true,
+    "specs": [
+      "Anatomical 57° Natural Handshake Angle",
+      "USB-C Fast Rechargeable + Multi-Device BT 5.1",
+      "Whisper-Quiet Magnetic Scroll & Micro Switches",
+      "Adjustable 1000–4000 DPI Optical Sensor"
+    ]
+  },
+  {
+    "id": "dual-4k-usb-c-docking-station",
+    "title": "12-in-1 Dual 4K USB-C Aluminum Desk Docking Station",
+    "category": "Gadgets",
+    "tagline": "Drive dual 4K displays, 100W laptop PD charging, and Gigabit Ethernet over one cable.",
+    "description": "Replace a tangle of adapters with a single CNC space-gray hub sitting neatly beside your vertical laptop dock. Outputs dual extended 4K monitors, 100W Power Delivery pass-through, 10Gbps USB-A/C ports, SD 4.0 card slots, and Gigabit RJ45.",
+    "price": 79.99,
+    "compareAtPrice": 109.99,
+    "rating": 4.8,
+    "reviewsCount": 980,
+    "imageUrl": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1000&q=85",
+    "amazonUrl": "https://www.amazon.com/s?k=12+in+1+usb+c+docking+station+dual+4k+100w&tag=moderntren08b-20",
+    "badge": "Single-Cable Hub",
+    "isBestSeller": false,
+    "specs": [
+      "Dual 4K HDMI / DisplayPort Extended Output",
+      "100W Power Delivery Host Charging Port",
+      "Gigabit Ethernet + 10Gbps NVMe Data Lanes",
+      "Passive Finned Anodized Aluminum Heatsink"
+    ]
+  },
+  {
+    "id": "no-drill-steel-under-desk-cable-tray",
+    "title": "No-Drill Clamp-On Powder-Coated Steel Cable Tray",
+    "category": "Workspace",
+    "tagline": "Tool-free under-desk steel basket holding heavy surge strips and power bricks invisibly.",
+    "description": "Keep standing desk power bricks elevated off your floor without drilling a single hole into solid walnut or glass tops. Padded heavy-gauge steel clamps grip desks up to 2.2 inches thick while vented side slots maximize airflow around high-wattage GaN chargers.",
+    "price": 34.99,
+    "compareAtPrice": 49.0,
+    "rating": 4.9,
+    "reviewsCount": 1490,
+    "imageUrl": "https://images.unsplash.com/photo-1586210579191-33b45e38fa2c?auto=format&fit=crop&w=1000&q=85",
+    "amazonUrl": "https://www.amazon.com/s?k=no+drill+under+desk+cable+management+tray+steel&tag=moderntren08b-20",
+    "badge": "Zero-Drill Mount",
+    "isBestSeller": false,
+    "specs": [
+      "24-Inch Heavy-Duty Powder-Coated Carbon Steel",
+      "Zero-Drill Silicone-Padded Top Clamps",
+      "Supports 25 lb Surge Strips & Monitor Bricks",
+      "Vented Open-Grid Thermal Dissipation"
+    ]
+  },
+  {
+    "id": "monitor-arm-steel-desk-reinforcement-plate",
+    "title": "Heavy-Duty Steel C-Clamp Monitor Arm Desk Plate",
+    "category": "Gadgets",
+    "tagline": "Wide load-distribution steel brace preventing cracked glass or crushed IKEA desks.",
+    "description": "Essential armor before clamping heavy ultrawide or dual monitor arms onto thin glass, MDF, or IKEA honeycomb-core tabletops. Doubles clamping contact area across top and bottom plates with scratch-proof EVA foam pads to prevent dents and sag.",
+    "price": 19.99,
+    "compareAtPrice": 29.0,
+    "rating": 4.9,
+    "reviewsCount": 2310,
+    "imageUrl": "https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=1000&q=85",
+    "amazonUrl": "https://www.amazon.com/s?k=monitor+arm+desk+reinforcement+plate+steel&tag=moderntren08b-20",
+    "badge": "Desk Armor",
+    "isBestSeller": false,
+    "specs": [
+      "3mm Cold-Rolled Steel Load-Spreading Plate",
+      "Prevents Hollow/Particleboard Clamp Crush",
+      "High-Density EVA Anti-Slip Bottom Pads",
+      "Universal C-Clamp & Grommet Compatibility"
+    ]
   }
 ];
 

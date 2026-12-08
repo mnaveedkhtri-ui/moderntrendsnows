@@ -73,7 +73,7 @@ export default function StandingDeskHeightChartPage() {
     operatingSystem: 'Web',
     url: PAGE_URL,
     datePublished: '2026-12-07',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-08',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 
@@ -214,6 +214,14 @@ export default function StandingDeskHeightChartPage() {
                 <span>Related Ergonomic Calculators</span>
               </h2>
               <div className="flex flex-col gap-2 text-xs font-mono font-bold text-emerald-300">
+                <Link href="/blog/standing-desk-height-with-walking-pad-setup-guide" className="text-amber-300 hover:underline inline-flex items-center gap-1">
+                  <span>Standing Desk + Walking Pad Height Guide (+4–6&quot;)</span>
+                  <ArrowRight className="h-3 w-3" />
+                </Link>
+                <Link href="/tools/ultrawide-vs-dual-monitor-calculator" className="hover:underline inline-flex items-center gap-1">
+                  <span>34&quot; Ultrawide vs Dual 27&quot; Size Calculator</span>
+                  <ArrowRight className="h-3 w-3" />
+                </Link>
                 <Link href="/tools/ergonomic-desk-height-calculator" className="hover:underline inline-flex items-center gap-1">
                   <span>Full Ergonomic Desk Height Calculator</span>
                   <ArrowRight className="h-3 w-3" />

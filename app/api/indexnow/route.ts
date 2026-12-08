@@ -15,6 +15,8 @@ const STATIC_URLS = [
   `https://${HOST}/tools/desk-mat-keyboard-fit-calculator`,
   `https://${HOST}/tools/standing-desk-cable-slack-calculator`,
   `https://${HOST}/tools/chair-footrest-height-calculator`,
+  `https://${HOST}/tools/standing-desk-height-chart`,
+  `https://${HOST}/tools/ultrawide-vs-dual-monitor-calculator`,
   `https://${HOST}/research/2026-ergonomic-desk-standards`,
   `https://${HOST}/blog`,
   `https://${HOST}/about`,

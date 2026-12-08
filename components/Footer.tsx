@@ -51,11 +51,13 @@ export default function Footer() {
               Tools &amp; Field Guides
             </h4>
             <ul className="space-y-2.5 text-xs text-slate-400">
-              <li><Link href="/tools" className="hover:text-amber-400 transition font-medium text-emerald-400">All Workspace Calculators</Link></li>
+              <li><Link href="/tools" className="hover:text-amber-400 transition font-medium text-emerald-400">All 7 Workspace Calculators</Link></li>
+              <li><Link href="/tools/ultrawide-vs-dual-monitor-calculator" className="hover:text-amber-400 transition font-semibold text-white">34&quot; Ultrawide vs Dual 27&quot; Tool</Link></li>
+              <li><Link href="/tools/standing-desk-height-chart" className="hover:text-amber-400 transition">Standing Desk Height Chart</Link></li>
               <li><Link href="/tools/ergonomic-desk-height-calculator" className="hover:text-amber-400 transition">Ergonomic Desk Height Calculator</Link></li>
               <li><Link href="/tools/chair-footrest-height-calculator" className="hover:text-amber-400 transition">Chair &amp; Footrest Height Calculator</Link></li>
               <li><Link href="/tools/monitor-viewing-distance-calculator" className="hover:text-amber-400 transition">Monitor Distance &amp; Load Tool</Link></li>
-              <li><Link href="/tools/desk-mat-keyboard-fit-calculator" className="hover:text-amber-400 transition">Desk &amp; XXL Mat Fit Planner</Link></li>
+              <li><Link href="/blog/standing-desk-height-with-walking-pad-setup-guide" className="hover:text-amber-400 transition font-semibold text-amber-300">Walking Pad Desk Setup Guide</Link></li>
               <li><Link href="/research/2026-ergonomic-desk-standards" className="hover:text-amber-400 transition font-bold text-amber-400">2026 Ergonomic Benchmark Dataset</Link></li>
               <li><Link href="/blog" className="hover:text-amber-400 transition font-medium text-white">All Architectural Field Guides</Link></li>
               <li><a href="https://www.pinterest.com/moderntrendsnowstore/" target="_blank" rel="noopener noreferrer" className="hover:text-amber-400 transition">Official Pinterest Visual Boards</a></li>

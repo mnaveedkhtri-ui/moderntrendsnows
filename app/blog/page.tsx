@@ -24,7 +24,9 @@ export const metadata: Metadata = {
 };
 
 export default function BlogIndexPage() {
-  const posts = BLOG_POSTS;
+  const posts = [...BLOG_POSTS].sort(
+    (a, b) => new Date(b.publishedDate).getTime() - new Date(a.publishedDate).getTime()
+  );
   const featuredPost = posts[0];
   const remainingPosts = posts.slice(1);
 

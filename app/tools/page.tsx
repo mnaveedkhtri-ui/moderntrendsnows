@@ -23,6 +23,15 @@ export const metadata: Metadata = {
 
 const TOOLS = [
   {
+    slug: '/tools/ultrawide-vs-dual-monitor-calculator',
+    badge: 'New 2026 Tool',
+    title: '34" Ultrawide vs Dual 27" Monitor Size Calculator',
+    desc: 'Compare horizontal screen span, pixel area (+49%), Retina PPI, 24" desk depth fit, and steel reinforcement clamp limits side-by-side.',
+    icon: Monitor,
+    guideLink: '/blog/dual-monitor-desk-shelf-vs-monitor-arm-setup-blueprint',
+    guideLabel: 'Read Monitor Shelf vs Arm Blueprint',
+  },
+  {
     slug: '/tools/ergonomic-desk-height-calculator',
     badge: 'ISO 9241-5 Geometry',
     title: 'Ergonomic Desk Height & Eye-Level Calculator',

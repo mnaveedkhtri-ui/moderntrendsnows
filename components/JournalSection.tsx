@@ -7,7 +7,9 @@ import { BLOG_POSTS } from '../data/blog-posts';
 import { BookOpen, Clock, Calendar, ArrowRight, Sparkles } from 'lucide-react';
 
 export default function JournalSection() {
-  const posts = BLOG_POSTS;
+  const posts = [...BLOG_POSTS].sort(
+    (a, b) => new Date(b.publishedDate).getTime() - new Date(a.publishedDate).getTime()
+  );
 
   return (
     <section id="journal" className="py-20 bg-[#06080c] border-b border-white/10 relative">

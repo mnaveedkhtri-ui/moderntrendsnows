@@ -427,7 +427,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 />
 
                 {/* Interactive Dynamic Calculator Tools */}
-                {post.slug === 'ergonomic-desk-height-calculator-workspace-architecture-guide' && <DeskHeightCalculatorWidget />}
+                {(post.slug === 'ergonomic-desk-height-calculator-workspace-architecture-guide' || post.slug === 'standing-desk-height-with-walking-pad-setup-guide') && <DeskHeightCalculatorWidget />}
                 {post.slug === 'dual-monitor-desk-shelf-vs-monitor-arm-setup-blueprint' && <MonitorDistanceCalculatorWidget />}
                 {post.slug === 'mechanical-keyboard-switch-types-acoustic-dampening-thock-guide' && <DeskMatFitCalculatorWidget />}
                 {post.slug === 'office-chair-with-footrest-ergonomic-guide' && <ChairFootrestCalculatorWidget />}
