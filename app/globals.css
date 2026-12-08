@@ -9,15 +9,27 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
   color: var(--foreground);
   background: var(--background);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 /* Custom Scrollbar */
@@ -218,6 +230,19 @@ body {
 
 .blog-prose tr:hover {
   background-color: rgba(245, 158, 11, 0.04);
+}
+
+@media (max-width: 639px) {
+  .blog-prose th,
+  .blog-prose td {
+    padding: 0.6rem 0.65rem;
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+}
+
+.overflow-x-auto {
+  -webkit-overflow-scrolling: touch;
 }
 
 /* AI Overview Hero Callout */

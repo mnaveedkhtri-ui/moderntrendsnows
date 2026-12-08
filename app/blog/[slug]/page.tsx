@@ -347,12 +347,12 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
           {/* Breadcrumb Path */}
           <div className="border-b border-white/10 bg-[#05070d]">
             <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-3.5">
-              <nav className="flex items-center gap-2 text-xs font-mono text-slate-400 truncate">
-                <Link href="/" className="hover:text-white transition">Home</Link>
+              <nav className="flex items-center gap-1.5 sm:gap-2 text-xs font-mono text-slate-400 overflow-hidden">
+                <Link href="/" className="hover:text-white transition shrink-0">Home</Link>
                 <ChevronRight className="h-3 w-3 text-slate-600 shrink-0" />
-                <Link href="/blog" className="hover:text-white transition">Field Guides</Link>
+                <Link href="/blog" className="hover:text-white transition shrink-0 whitespace-nowrap">Field Guides</Link>
                 <ChevronRight className="h-3 w-3 text-slate-600 shrink-0" />
-                <span className="text-amber-400 font-bold truncate">{post.title}</span>
+                <span className="text-amber-400 font-bold truncate min-w-0">{post.title}</span>
               </nav>
             </div>
           </div>
@@ -420,7 +420,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 max-w-6xl mx-auto text-left">
               
               {/* Left / Center: Main Text (8 Cols) */}
-              <div className="lg:col-span-8">
+              <div className="lg:col-span-8 min-w-0">
                 <div
                   className="blog-prose prose prose-invert prose-amber max-w-none text-slate-300"
                   dangerouslySetInnerHTML={{ __html: post.contentHtml }}

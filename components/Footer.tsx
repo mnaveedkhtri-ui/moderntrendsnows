@@ -5,7 +5,7 @@ import { ShieldCheck, Mail, MapPin } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="border-t border-white/10 bg-[#06070a] py-14 text-xs text-slate-400">
+    <footer className="border-t border-white/10 bg-[#06070a] pt-14 pb-24 lg:pb-14 text-xs text-slate-400">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         
         {/* Main 4-Column Grid */}

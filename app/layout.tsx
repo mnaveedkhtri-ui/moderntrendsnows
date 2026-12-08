@@ -1,7 +1,14 @@
 import './globals.css';
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import Script from 'next/script';
 import { getSiteWideSchemas } from '../lib/structuredData';
+
+export const viewport: Viewport = {
+  themeColor: '#08090d',
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 5,
+};
 
 export const metadata: Metadata = {
   title: 'Modern Trends Now | Ergonomic Desk Tools & Curated Gear',

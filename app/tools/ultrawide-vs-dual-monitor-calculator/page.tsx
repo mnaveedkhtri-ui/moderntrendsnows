@@ -213,19 +213,24 @@ export default function UltrawideVsDualMonitorPage() {
 
           {/* Reference Spec Table */}
           <section className="space-y-4">
-            <h2 className="text-2xl font-black text-white">
-              2026 Monitor Span, Pixel Area &amp; Desk Depth Matrix
-            </h2>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-xl sm:text-2xl font-black text-white">
+                2026 Monitor Span, Pixel Area &amp; Desk Depth Matrix
+              </h2>
+              <span className="sm:hidden text-[10px] font-mono text-amber-400/90">
+                &larr; Swipe table &rarr;
+              </span>
+            </div>
             <div className="overflow-x-auto rounded-2xl border border-white/10 bg-[#0c0f18]">
-              <table className="w-full text-left text-xs font-mono">
+              <table className="w-full text-left text-[11px] sm:text-xs font-mono">
                 <thead className="bg-white/5 text-amber-400 border-b border-white/10">
                   <tr>
-                    <th className="p-3.5">Configuration</th>
-                    <th className="p-3.5">Horizontal Width</th>
-                    <th className="p-3.5">Total Screen Area</th>
-                    <th className="p-3.5">Pixels (Sharpness)</th>
-                    <th className="p-3.5">Min Desk Width</th>
-                    <th className="p-3.5">Center Seam</th>
+                    <th className="p-2.5 sm:p-3.5">Configuration</th>
+                    <th className="p-2.5 sm:p-3.5">Horizontal Width</th>
+                    <th className="p-2.5 sm:p-3.5">Total Screen Area</th>
+                    <th className="p-2.5 sm:p-3.5">Pixels (Sharpness)</th>
+                    <th className="p-2.5 sm:p-3.5">Min Desk Width</th>
+                    <th className="p-2.5 sm:p-3.5">Center Seam</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-white/5 text-slate-300">

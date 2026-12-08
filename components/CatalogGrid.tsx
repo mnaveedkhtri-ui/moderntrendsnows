@@ -151,8 +151,8 @@ export default function CatalogGrid({
         <div className="flex flex-wrap items-center justify-between gap-3 mb-8 pt-2 border-t border-white/5 text-xs font-mono">
           
           {/* Budget Filter Chips */}
-          <div className="flex items-center gap-1.5 overflow-x-auto">
-            <span className="text-slate-500 text-[11px] mr-1 hidden sm:inline">Price:</span>
+          <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar max-w-full">
+            <span className="text-slate-500 text-[11px] mr-1 hidden sm:inline shrink-0">Price:</span>
             {[
               { id: 'all', label: 'All Budgets' },
               { id: 'under-30', label: 'Under $30' },
@@ -165,7 +165,7 @@ export default function CatalogGrid({
                   sound.playTick();
                   setBudgetFilter(b.id as any);
                 }}
-                className={`px-2.5 py-1 rounded-lg text-[11px] transition border ${
+                className={`px-2.5 py-1 rounded-lg text-[11px] whitespace-nowrap shrink-0 transition border ${
                   budgetFilter === b.id
                     ? 'border-amber-400/80 bg-amber-400/15 text-amber-300 font-bold'
                     : 'border-white/5 bg-white/5 text-slate-400 hover:text-white'

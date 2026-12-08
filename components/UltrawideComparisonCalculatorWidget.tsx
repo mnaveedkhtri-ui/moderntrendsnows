@@ -173,13 +173,13 @@ export default function UltrawideComparisonCalculatorWidget() {
           <Monitor className="h-4 w-4" />
           <span>2026 Interactive Display &amp; Desk Fit Engine</span>
         </div>
-        <div className="flex flex-wrap gap-1.5">
+        <div className="grid grid-cols-4 sm:flex sm:flex-wrap gap-1.5 w-full sm:w-auto">
           {[48, 55, 60, 72].map((w) => (
             <button
               key={w}
               type="button"
               onClick={() => setDeskWidthIn(w)}
-              className={`px-2.5 py-1 rounded-lg text-[11px] font-mono font-bold transition ${
+              className={`px-2 sm:px-2.5 py-1.5 sm:py-1 rounded-lg text-[10.5px] sm:text-[11px] font-mono font-bold transition text-center whitespace-nowrap ${
                 deskWidthIn === w
                   ? 'bg-amber-400 text-slate-950'
                   : 'bg-white/5 text-slate-300 hover:bg-white/10'

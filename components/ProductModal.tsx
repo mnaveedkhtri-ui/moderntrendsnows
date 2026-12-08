@@ -26,6 +26,15 @@ export default function ProductModal({
     if (product?.imageUrl) setModalImg(product.imageUrl);
   }, [product?.imageUrl]);
 
+  React.useEffect(() => {
+    if (!product) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [product, onClose]);
+
   if (!product) return null;
 
   const discountPercent = Math.round(
@@ -43,49 +52,62 @@ export default function ProductModal({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/85 backdrop-blur-md overflow-y-auto animate-in fade-in duration-150">
-      <div className="relative w-full max-w-xl rounded-2xl border border-white/10 bg-[#0d0f16] p-4 sm:p-6 shadow-2xl text-left my-6">
-        
-        {/* Action Controls: Share, Bookmark & Close */}
-        <div className="absolute right-3.5 top-3.5 flex items-center gap-1.5 z-20">
-          <button
-            onClick={handleShare}
-            className="p-1.5 rounded-lg bg-white/5 text-slate-400 hover:text-white hover:bg-white/10 transition"
-            title="Share object"
-            aria-label="Share product"
-          >
-            {copied ? <Check className="h-4 w-4 text-emerald-400" /> : <Share2 className="h-4 w-4" />}
-          </button>
+    <div
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/85 backdrop-blur-md overflow-y-auto animate-in fade-in duration-150"
+      onClick={onClose}
+    >
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-product-title"
+        onClick={(e) => e.stopPropagation()}
+        className="relative w-full max-w-xl rounded-2xl border border-white/15 bg-[#0d0f16] p-4 sm:p-6 shadow-2xl text-left my-6"
+      >
+        {/* Top Modal Action Bar (Always readable, never sits on bright product photos) */}
+        <div className="flex items-center justify-between gap-2 pb-3 mb-4 border-b border-white/10">
+          <span className="text-[10px] font-mono uppercase tracking-wider text-amber-400 font-bold truncate">
+            {product.category} &bull; Verified Object
+          </span>
+          <div className="flex items-center gap-1.5 shrink-0">
+            <button
+              onClick={handleShare}
+              className="p-2 rounded-lg bg-white/10 border border-white/15 text-slate-200 hover:text-white hover:bg-white/20 transition"
+              title="Share object"
+              aria-label="Share product"
+            >
+              {copied ? <Check className="h-4 w-4 text-emerald-400" /> : <Share2 className="h-4 w-4" />}
+            </button>
 
-          <button
-            onClick={() => {
-              sound.playPop();
-              onToggleSave(product.id);
-            }}
-            className={`p-1.5 rounded-lg transition ${
-              isSaved
-                ? 'bg-amber-400 text-slate-950 shadow-md'
-                : 'bg-white/5 text-slate-400 hover:text-white hover:bg-white/10'
-            }`}
-            title={isSaved ? 'Saved in wishlist' : 'Save to wishlist'}
-            aria-label="Save product"
-          >
-            <Bookmark className={`h-4 w-4 ${isSaved ? 'fill-slate-950' : ''}`} />
-          </button>
+            <button
+              onClick={() => {
+                sound.playPop();
+                onToggleSave(product.id);
+              }}
+              className={`p-2 rounded-lg border transition ${
+                isSaved
+                  ? 'bg-amber-400 border-amber-300 text-slate-950 shadow-md'
+                  : 'bg-white/10 border-white/15 text-slate-200 hover:text-white hover:bg-white/20'
+              }`}
+              title={isSaved ? 'Saved in wishlist' : 'Save to wishlist'}
+              aria-label="Save product"
+            >
+              <Bookmark className={`h-4 w-4 ${isSaved ? 'fill-slate-950' : ''}`} />
+            </button>
 
-          <button
-            onClick={() => {
-              sound.playTick();
-              onClose();
-            }}
-            className="p-1.5 rounded-lg bg-white/5 text-slate-400 hover:text-white hover:bg-white/10 transition"
-            aria-label="Close modal"
-          >
-            <X className="h-5 w-5" />
-          </button>
+            <button
+              onClick={() => {
+                sound.playTick();
+                onClose();
+              }}
+              className="p-2 rounded-lg bg-white/10 border border-white/15 text-slate-200 hover:text-white hover:bg-white/20 transition"
+              aria-label="Close modal"
+            >
+              <X className="h-4 w-4" />
+            </button>
+          </div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 items-start mt-2">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 items-start">
           {/* Image */}
           <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-slate-900 border border-white/5">
             <Image
@@ -111,7 +133,7 @@ export default function ProductModal({
                 {product.category}
               </span>
 
-              <h2 className="text-base sm:text-lg font-bold text-white leading-tight mb-2">
+              <h2 id="modal-product-title" className="text-base sm:text-lg font-bold text-white leading-tight mb-2">
                 {product.title}
               </h2>
 

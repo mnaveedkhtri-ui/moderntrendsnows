@@ -17,12 +17,12 @@ export default function Logo({ size = 'md', showTagline = true }: LogoProps) {
 
   const titleSizes = {
     sm: 'text-sm',
-    md: 'text-base sm:text-lg',
+    md: 'text-sm sm:text-lg',
     lg: 'text-xl sm:text-2xl',
   };
 
   return (
-    <Link href="/" className="group flex items-center gap-3 select-none">
+    <Link href="/" className="group flex items-center gap-2 sm:gap-3 select-none min-w-0">
       {/* Precision Geometric Monogram */}
       <div className={`relative ${iconSizes[size]} shrink-0 flex items-center justify-center rounded-xl bg-gradient-to-b from-[#161a26] to-[#0c0e15] border border-white/15 p-1.5 shadow-lg shadow-black/40 group-hover:border-amber-400/50 transition-colors duration-200`}>
         <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
@@ -44,18 +44,18 @@ export default function Logo({ size = 'md', showTagline = true }: LogoProps) {
       </div>
 
       {/* Brand Typographic Lockup */}
-      <div className="text-left flex flex-col justify-center">
-        <div className="flex items-center gap-1.5">
-          <span className={`font-black tracking-tight text-white ${titleSizes[size]} leading-none`}>
+      <div className="text-left flex flex-col justify-center min-w-0">
+        <div className="flex items-center gap-1 sm:gap-1.5">
+          <span className={`font-black tracking-tight text-white ${titleSizes[size]} leading-none whitespace-nowrap`}>
             MODERN TRENDS
           </span>
-          <span className="rounded bg-amber-400/15 border border-amber-400/30 px-1.5 py-0.5 text-[9px] font-mono font-bold text-amber-300 uppercase tracking-wider">
+          <span className="rounded bg-amber-400/15 border border-amber-400/30 px-1.5 py-0.5 text-[8px] sm:text-[9px] font-mono font-bold text-amber-300 uppercase tracking-wider shrink-0">
             NOW
           </span>
         </div>
         {showTagline && (
-          <span className="text-[10px] tracking-[0.18em] text-slate-400 font-mono block mt-1 uppercase">
-            Curated Tech & Spatial Archive
+          <span className="text-[8.5px] sm:text-[10px] tracking-[0.08em] sm:tracking-[0.18em] text-slate-400 font-mono block mt-1 uppercase whitespace-nowrap">
+            Curated Tech &amp; Spatial Archive
           </span>
         )}
       </div>

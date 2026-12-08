@@ -50,28 +50,30 @@ export default function ProductCard({
 
           {/* Badge */}
           {product.badge && (
-            <span className="absolute top-2 left-2 rounded-md bg-amber-400 text-slate-950 font-black text-[9px] sm:text-[10px] px-2 py-0.5 shadow-md uppercase tracking-wider">
+            <span className="absolute top-2 left-2 max-w-[calc(100%-16px)] sm:max-w-[calc(100%-76px)] truncate rounded-md bg-amber-400 text-slate-950 font-black text-[9px] sm:text-[10px] px-2 py-0.5 shadow-md uppercase tracking-wider">
               {product.badge}
             </span>
           )}
 
-          {/* Bookmark & Quick View Hover Controls */}
-          <div className="absolute top-2 right-2 flex items-center gap-1.5 opacity-90 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-200">
+          {/* Bookmark & Quick View Controls (Bottom-right on mobile so top-left badge never overlaps) */}
+          <div className="absolute bottom-2 right-2 sm:bottom-auto sm:top-2 flex items-center gap-1.5 opacity-95 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-200">
             <button
               onClick={() => onQuickView(product)}
-              className="p-1.5 rounded-lg bg-black/75 backdrop-blur-md text-slate-300 hover:text-white hover:bg-black/95 transition active:scale-90 shadow-md"
+              className="p-1.5 rounded-lg bg-black/80 backdrop-blur-md text-slate-200 hover:text-white hover:bg-black/95 border border-white/10 transition active:scale-90 shadow-md"
               title="Quick view specs"
+              aria-label={`Quick view ${product.title}`}
             >
               <Eye className="h-3.5 w-3.5" />
             </button>
             <button
               onClick={() => onToggleSave(product.id)}
-              className={`p-1.5 rounded-lg backdrop-blur-md transition active:scale-90 shadow-md ${
+              className={`p-1.5 rounded-lg backdrop-blur-md border border-white/10 transition active:scale-90 shadow-md ${
                 isSaved
-                  ? 'bg-amber-400 text-slate-950'
-                  : 'bg-black/75 text-slate-300 hover:text-white hover:bg-black/95'
+                  ? 'bg-amber-400 text-slate-950 border-amber-300'
+                  : 'bg-black/80 text-slate-200 hover:text-white hover:bg-black/95'
               }`}
               title="Save item"
+              aria-label={`Save ${product.title}`}
             >
               <Bookmark className={`h-3.5 w-3.5 ${isSaved ? 'fill-slate-950' : ''}`} />
             </button>

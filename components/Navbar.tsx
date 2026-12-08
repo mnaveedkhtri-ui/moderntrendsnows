@@ -65,8 +65,9 @@ export default function Navbar({
   return (
     <>
       {/* Top Notification Bar */}
-      <div className="border-b border-white/10 bg-[#06070a] px-4 py-2 text-center text-[11px] text-slate-300 font-medium">
-        <span>⚡ Verified Amazon Prime 2-Day Shipping &nbsp;|&nbsp; 30-Day Hassle-Free Returns</span>
+      <div className="border-b border-white/10 bg-[#06070a] px-3 sm:px-4 py-2 text-center text-[10px] sm:text-[11px] text-slate-300 font-medium whitespace-nowrap overflow-hidden text-ellipsis">
+        <span className="sm:hidden">⚡ Prime 2-Day Shipping &nbsp;|&nbsp; 30-Day Free Returns</span>
+        <span className="hidden sm:inline">⚡ Verified Amazon Prime 2-Day Shipping &nbsp;|&nbsp; 30-Day Hassle-Free Returns</span>
       </div>
 
       {/* Main Sticky Header */}

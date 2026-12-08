@@ -122,7 +122,7 @@ export default function DeskHeightCalculatorWidget() {
         </div>
 
         {/* Footwear & Monitor Size */}
-        <div className="grid grid-cols-2 gap-3 text-xs">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
           <div>
             <label className="font-mono uppercase text-slate-400 text-[10px] block mb-1.5">
               Footwear Allowance

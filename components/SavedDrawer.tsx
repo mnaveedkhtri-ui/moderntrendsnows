@@ -20,26 +20,45 @@ export default function SavedDrawer({
   onRemove,
   onClearAll,
 }: SavedDrawerProps) {
+  React.useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [isOpen, onClose]);
+
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 overflow-hidden bg-black/75 backdrop-blur-sm animate-in fade-in duration-200">
-      <div className="absolute inset-y-0 right-0 max-w-full flex pl-10">
-        <div className="w-screen max-w-md border-l border-white/10 bg-[#0c0e14] p-6 flex flex-col justify-between shadow-2xl animate-in slide-in-from-right duration-300">
+    <div
+      className="fixed inset-0 z-50 overflow-hidden bg-black/75 backdrop-blur-sm animate-in fade-in duration-200"
+      onClick={onClose}
+    >
+      <div className="absolute inset-y-0 right-0 max-w-full flex pl-6 sm:pl-10">
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Your Saved Collection"
+          onClick={(e) => e.stopPropagation()}
+          className="w-[88vw] sm:w-screen max-w-md border-l border-white/10 bg-[#0c0e14] p-5 sm:p-6 flex flex-col justify-between shadow-2xl animate-in slide-in-from-right duration-300"
+        >
           
           {/* Header */}
           <div>
             <div className="flex items-center justify-between pb-4 border-b border-white/10">
-              <div className="flex items-center gap-2">
-                <Bookmark className="h-5 w-5 text-amber-400 fill-amber-400" />
-                <h3 className="text-base font-bold text-white">Your Saved Collection</h3>
-                <span className="rounded-full bg-white/10 px-2 py-0.5 text-xs font-mono font-bold text-amber-400">
+              <div className="flex items-center gap-2 min-w-0">
+                <Bookmark className="h-5 w-5 text-amber-400 fill-amber-400 shrink-0" />
+                <h3 className="text-base font-bold text-white truncate">Your Saved Collection</h3>
+                <span className="rounded-full bg-white/10 px-2 py-0.5 text-xs font-mono font-bold text-amber-400 shrink-0">
                   {savedProducts.length}
                 </span>
               </div>
               <button
                 onClick={onClose}
-                className="p-1 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 transition"
+                aria-label="Close saved drawer"
+                className="p-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 transition shrink-0"
               >
                 <X className="h-5 w-5" />
               </button>
