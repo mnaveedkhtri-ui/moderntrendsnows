@@ -8,10 +8,36 @@ const blogPath = path.join(ROOT, 'data', 'blog-posts.ts');
 const productsTs = fs.readFileSync(productsPath, 'utf8');
 const blogTs = fs.readFileSync(blogPath, 'utf8');
 
-function clampText(str, maxLen) {
-  const clean = String(str || '').replace(/[\r\n]+/g, ' ').replace(/\s+/g, ' ').trim();
+function cleanTitleText(str, maxLen) {
+  let clean = String(str || '')
+    .replace(/[\r\n]+/g, ' ')
+    .replace(/["“”]+/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
   if (clean.length <= maxLen) return clean;
-  return clean.slice(0, maxLen - 3).trimEnd() + '...';
+  const sliced = clean.slice(0, maxLen).replace(/\s+\S*$/, '').trim();
+  return (sliced || clean.slice(0, maxLen)).replace(/[:\-–&,]+$/, '').trim();
+}
+
+function clampText(str, maxLen) {
+  const clean = String(str || '')
+    .replace(/[\r\n]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (clean.length <= maxLen) return clean;
+  const sliced = clean.slice(0, maxLen - 3).replace(/\s+\S*$/, '').trim();
+  return `${sliced || clean.slice(0, maxLen - 3).trimEnd()}...`;
+}
+
+function buildKeywords(...parts) {
+  const tokens = parts
+    .join(', ')
+    .toLowerCase()
+    .replace(/[^a-z0-9,\s-]/g, ' ')
+    .split(',')
+    .map((s) => s.trim().replace(/\s+/g, ' '))
+    .filter((s) => s.length >= 3);
+  return [...new Set(tokens)].slice(0, 8).join(', ');
 }
 
 const prodArrayMatch = productsTs.match(/export const PRODUCTS: Product\[\] = (\[[\s\S]*?\]);/);
@@ -102,18 +128,19 @@ const toolPins = [
 
 toolPins.forEach((p) => {
   allCandidatePins.push([
-    clampText(p.title, 98),
+    cleanTitleText(p.title, 98),
     p.img,
     p.board,
     clampText(p.desc, 490),
     p.link,
+    buildKeywords(p.board, p.title, 'desk setup, home office, ergonomics, workspace calculator'),
   ]);
 });
 
 // 2. Newest-First Field Guides
 [...blogPosts].reverse().forEach((post) => {
   allCandidatePins.push([
-    clampText(post.title, 98),
+    cleanTitleText(post.title, 98),
     post.coverImage,
     'Minimalist Workspace Inspiration',
     clampText(
@@ -121,6 +148,7 @@ toolPins.forEach((p) => {
       490
     ),
     `https://www.moderntrendsnow.store/blog/${post.slug}`,
+    buildKeywords('minimalist desk setup, ergonomic home office, workspace guide', post.category || '', post.slug.replace(/-/g, ' ')),
   ]);
 });
 
@@ -128,7 +156,7 @@ toolPins.forEach((p) => {
 [...products].reverse().forEach((p) => {
   const board = boardMap[p.category] || 'Aesthetic Desk Setup 2026';
   allCandidatePins.push([
-    clampText(p.title, 98),
+    cleanTitleText(p.title, 98),
     p.imageUrl,
     board,
     clampText(
@@ -136,16 +164,89 @@ toolPins.forEach((p) => {
       490
     ),
     `https://www.moderntrendsnow.store/#product-${p.id}`,
+    buildKeywords(board, p.category, p.title, 'desk aesthetic, tech accessories, prime desk gear'),
   ]);
 });
 
-// Schedule cleanly across 30 days (Dec 9, 2026 -> Jan 7, 2027), 3 pins/day (09:00, 15:00, 21:00 UTC) = 90 total pins!
-const TOTAL_DAYS = 30;
-const SLOTS_UTC = ['09:00:00', '15:00:00', '21:00:00'];
-const startDate = new Date('2026-12-09T00:00:00Z');
-const TOTAL_PINS = TOTAL_DAYS * SLOTS_UTC.length;
+// 4. Bonus Viral Ergonomic & Aesthetic Comparison Angles (ensures 90 unique pins with 0 duplicate titles)
+const bonusViralPins = [
+  {
+    title: 'Dual 27-Inch vs 34-Inch Ultrawide: Best Fit for 48in & 60in Desks',
+    img: 'https://www.moderntrendsnow.store/blog/ultrawide-vs-dual27-desk-fit-blueprint.png',
+    board: 'Aesthetic Desk Setup 2026',
+    desc: 'Should you buy a 34-inch ultrawide or dual 27-inch displays? Compare exact width overhang, speaker space, and bezel ergonomics for your desk width! #ultrawide #dualmonitor #desksetup #workspace',
+    link: 'https://www.moderntrendsnow.store/tools/ultrawide-vs-dual-monitor-calculator',
+    kw: '34 inch ultrawide vs dual 27, monitor size comparison, desk setup 2026, dual monitor arm',
+  },
+  {
+    title: 'IKEA Honeycomb vs Solid Wood Desk: Monitor Arm C-Clamp Safety',
+    img: 'https://www.moderntrendsnow.store/blog/pin-dual-monitor-blueprint.png',
+    board: 'Aesthetic Desk Setup 2026',
+    desc: 'Do not crush thin IKEA Lagkapten or glass tabletops with heavy monitor arms. Check exact clamp torque and steel reinforcement rules interactively. #desksetup #ikeahacks #monitorarm #workspace',
+    link: 'https://www.moderntrendsnow.store/tools/monitor-viewing-distance-calculator',
+    kw: 'monitor arm clamp plate, ikea desk reinforcement, vesa mount guide, desk setup tips',
+  },
+  {
+    title: 'Under-Desk Walking Pad Height Rule (+4 to 6 Inches Standing Formula)',
+    img: 'https://www.moderntrendsnow.store/blog/standing-desk-walking-pad-height-diagram.png',
+    board: 'Minimalist Workspace Inspiration',
+    desc: 'Stop straining shoulders when walking at your standing desk! Model deck thickness (+4.5–6 in) and the +35 lb motor lift buffer before buying. #walkingpad #standingdesk #wfh #ergonomics',
+    link: 'https://www.moderntrendsnow.store/blog/standing-desk-height-with-walking-pad-setup-guide',
+    kw: 'walking pad standing desk height, under desk treadmill setup, standing desk ergonomics, wfh fitness',
+  },
+  {
+    title: 'Fix Wrist & Knee Strain on 29-Inch Fixed Desks (Footrest Geometry)',
+    img: 'https://www.moderntrendsnow.store/blog/pin-office-chair-footrest-cheat-sheet.png',
+    board: 'Minimalist Workspace Inspiration',
+    desc: 'Most standard 29-inch desks are too tall for people under 6ft! Calculate your exact chair lift and under-desk footrest height for zero wrist pain. #officechair #footrest #ergonomics #homeoffice',
+    link: 'https://www.moderntrendsnow.store/tools/chair-footrest-height-calculator',
+    kw: 'under desk footrest height, ergonomic chair posture, 29 inch desk fix, wrist strain prevention',
+  },
+  {
+    title: 'Zero-Clutter Cable Management Formula for Sit-Stand Desks (2026)',
+    img: 'https://www.moderntrendsnow.store/blog/cable-slack-architecture-diagram.png',
+    board: 'Aesthetic Desk Setup 2026',
+    desc: 'Never snap a power cord at 48-inch standing height! Calculate exact drip-loop slack, no-drill steel cable trays, and magnetic spine length. #cablemanagement #standingdesk #desksetup #cleanworkspace',
+    link: 'https://www.moderntrendsnow.store/tools/standing-desk-cable-slack-calculator',
+    kw: 'standing desk cable management, under desk cable tray, clean desk wiring, minimalist desk setup',
+  },
+  {
+    title: 'XXL Desk Mat vs 75% Mechanical Keyboard Footprint Fit Ratio (2026)',
+    img: 'https://www.moderntrendsnow.store/blog/pin-minimalist-desk-checklist.png',
+    board: 'Minimalist Workspace Inspiration',
+    desc: 'Compare 31x15 vs 36x17 leather and wool felt desk mats for 75% mechanical keyboards, vertical mice, and horizontal studio mouse glide space. #deskmat #mechanicalkeyboard #minimalistdesk #edc',
+    link: 'https://www.moderntrendsnow.store/tools/desk-mat-keyboard-fit-calculator',
+    kw: 'xxl desk mat size, 75 percent mechanical keyboard, leather desk pad, minimalist workspace',
+  },
+];
 
-const scheduledRows = [['Title', 'Media URL', 'Pinterest board', 'Description', 'Link', 'Publish date']];
+bonusViralPins.forEach((p) => {
+  allCandidatePins.push([
+    cleanTitleText(p.title, 98),
+    p.img,
+    p.board,
+    clampText(p.desc, 490),
+    p.link,
+    p.kw,
+  ]);
+});
+
+// Guarantee 100% unique titles (Pinterest rejects duplicate titles in Bulk Create CSV)
+const seenTitles = new Set();
+const uniqueCandidatePins = allCandidatePins.filter((pin) => {
+  const key = pin[0].toLowerCase();
+  if (seenTitles.has(key)) return false;
+  seenTitles.add(key);
+  return true;
+});
+
+// Schedule cleanly across 30 days (Dec 9, 2026 -> Jan 7, 2027), 3 pins/day (03:00, 08:00, 13:00 UTC) = 90 unique pins (all strictly < 30 days from Dec 8 14:20 UTC)!
+const TOTAL_DAYS = 30;
+const SLOTS_UTC = ['03:00:00', '08:00:00', '13:00:00'];
+const startDate = new Date('2026-12-09T00:00:00Z');
+const TOTAL_PINS = Math.min(uniqueCandidatePins.length, TOTAL_DAYS * SLOTS_UTC.length);
+
+const scheduledRows = [['Title', 'Media URL', 'Pinterest board', 'Description', 'Link', 'Publish date', 'Keywords']];
 
 for (let i = 0; i < TOTAL_PINS; i++) {
   const dayOffset = Math.floor(i / SLOTS_UTC.length);
@@ -156,8 +257,8 @@ for (let i = 0; i < TOTAL_PINS; i++) {
   const dd = String(d.getUTCDate()).padStart(2, '0');
   const publishDate = `${yyyy}-${mm}-${dd}T${slotTime}`;
 
-  const pin = allCandidatePins[i % allCandidatePins.length];
-  scheduledRows.push([...pin, publishDate]);
+  const [title, mediaUrl, board, desc, link, keywords] = uniqueCandidatePins[i];
+  scheduledRows.push([title, mediaUrl, board, desc, link, publishDate, keywords]);
 }
 
 const csvContent = scheduledRows
