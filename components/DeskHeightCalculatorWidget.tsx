@@ -60,14 +60,14 @@ export default function DeskHeightCalculatorWidget() {
           </div>
         </div>
 
-        <div className="flex items-center gap-2 self-start sm:self-auto">
+        <div className="grid grid-cols-2 sm:flex items-center gap-2 w-full sm:w-auto">
           <button
             type="button"
             onClick={() => {
               sound.playTick();
               setUnit('imperial');
             }}
-            className={`px-3 py-1 rounded-lg font-mono text-[11px] border transition ${
+            className={`px-3 py-1.5 sm:py-1 rounded-lg font-mono text-[11px] border transition text-center whitespace-nowrap ${
               unit === 'imperial'
                 ? 'bg-amber-400 text-slate-950 font-bold border-amber-400'
                 : 'bg-white/5 text-slate-300 border-white/10'
@@ -81,7 +81,7 @@ export default function DeskHeightCalculatorWidget() {
               sound.playTick();
               setUnit('metric');
             }}
-            className={`px-3 py-1 rounded-lg font-mono text-[11px] border transition ${
+            className={`px-3 py-1.5 sm:py-1 rounded-lg font-mono text-[11px] border transition text-center whitespace-nowrap ${
               unit === 'metric'
                 ? 'bg-amber-400 text-slate-950 font-bold border-amber-400'
                 : 'bg-white/5 text-slate-300 border-white/10'
@@ -165,36 +165,40 @@ export default function DeskHeightCalculatorWidget() {
       </div>
 
       {/* Posture Toggle */}
-      <div className="flex flex-wrap items-center gap-2 mb-6">
-        <span className="text-[11px] font-mono text-slate-400 mr-1">Seated Posture:</span>
-        <button
-          type="button"
-          onClick={() => {
-            sound.playTick();
-            setPosture('upright');
-          }}
-          className={`px-3 py-1.5 rounded-lg text-xs font-mono border transition ${
-            posture === 'upright'
-              ? 'border-amber-400 bg-amber-400/15 text-white font-bold'
-              : 'border-white/10 bg-[#07090f] text-slate-400 hover:text-white'
-          }`}
-        >
-          90 deg Active Task Upright
-        </button>
-        <button
-          type="button"
-          onClick={() => {
-            sound.playTick();
-            setPosture('reclined');
-          }}
-          className={`px-3 py-1.5 rounded-lg text-xs font-mono border transition ${
-            posture === 'reclined'
-              ? 'border-amber-400 bg-amber-400/15 text-white font-bold'
-              : 'border-white/10 bg-[#07090f] text-slate-400 hover:text-white'
-          }`}
-        >
-          105 deg Relaxed Reclined
-        </button>
+      <div className="mb-6 space-y-2 sm:space-y-0 sm:flex sm:flex-wrap sm:items-center sm:gap-2">
+        <span className="text-[11px] font-mono text-slate-400 block sm:inline sm:mr-1">Seated Posture:</span>
+        <div className="grid grid-cols-2 sm:flex gap-2">
+          <button
+            type="button"
+            onClick={() => {
+              sound.playTick();
+              setPosture('upright');
+            }}
+            className={`px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-mono border transition text-center ${
+              posture === 'upright'
+                ? 'border-amber-400 bg-amber-400/15 text-white font-bold'
+                : 'border-white/10 bg-[#07090f] text-slate-400 hover:text-white'
+            }`}
+          >
+            <span className="sm:hidden">90&deg; Upright</span>
+            <span className="hidden sm:inline">90 deg Active Task Upright</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              sound.playTick();
+              setPosture('reclined');
+            }}
+            className={`px-2.5 sm:px-3 py-1.5 rounded-lg text-[11px] sm:text-xs font-mono border transition text-center ${
+              posture === 'reclined'
+                ? 'border-amber-400 bg-amber-400/15 text-white font-bold'
+                : 'border-white/10 bg-[#07090f] text-slate-400 hover:text-white'
+            }`}
+          >
+            <span className="sm:hidden">105&deg; Reclined</span>
+            <span className="hidden sm:inline">105 deg Relaxed Reclined</span>
+          </button>
+        </div>
       </div>
 
       {/* 4 Key Output Metrics */}

@@ -83,26 +83,28 @@ export default function SetupBuilder({ products, onQuickView }: SetupBuilderProp
           </div>
 
           {/* Quick Presets */}
-          <div className="flex flex-wrap items-center gap-2 text-xs font-mono">
-            <span className="text-slate-500 text-[11px] mr-1">Quick Presets:</span>
-            <button
-              onClick={() => applyPreset('minimal-pro')}
-              className="px-3 py-1.5 rounded-lg border border-white/10 bg-white/5 hover:border-amber-400/60 hover:text-amber-300 transition text-[11px]"
-            >
-              Minimal Pro
-            </button>
-            <button
-              onClick={() => applyPreset('warm-oak')}
-              className="px-3 py-1.5 rounded-lg border border-white/10 bg-white/5 hover:border-amber-400/60 hover:text-amber-300 transition text-[11px]"
-            >
-              Mid-Century Warm
-            </button>
-            <button
-              onClick={() => applyPreset('dark-cyber')}
-              className="px-3 py-1.5 rounded-lg border border-white/10 bg-white/5 hover:border-amber-400/60 hover:text-amber-300 transition text-[11px]"
-            >
-              Cyber Dark
-            </button>
+          <div className="w-full md:w-auto flex flex-col sm:flex-row sm:items-center gap-2 text-xs font-mono">
+            <span className="text-slate-500 text-[11px] shrink-0">Quick Presets:</span>
+            <div className="grid grid-cols-3 sm:flex gap-1.5 sm:gap-2">
+              <button
+                onClick={() => applyPreset('minimal-pro')}
+                className="px-2.5 sm:px-3 py-1.5 rounded-lg border border-white/10 bg-white/5 hover:border-amber-400/60 hover:text-amber-300 transition text-[11px] whitespace-nowrap text-center"
+              >
+                Minimal Pro
+              </button>
+              <button
+                onClick={() => applyPreset('warm-oak')}
+                className="px-2.5 sm:px-3 py-1.5 rounded-lg border border-white/10 bg-white/5 hover:border-amber-400/60 hover:text-amber-300 transition text-[11px] whitespace-nowrap text-center"
+              >
+                Warm Oak
+              </button>
+              <button
+                onClick={() => applyPreset('dark-cyber')}
+                className="px-2.5 sm:px-3 py-1.5 rounded-lg border border-white/10 bg-white/5 hover:border-amber-400/60 hover:text-amber-300 transition text-[11px] whitespace-nowrap text-center"
+              >
+                Cyber Dark
+              </button>
+            </div>
           </div>
         </div>
 
@@ -284,33 +286,33 @@ export default function SetupBuilder({ products, onQuickView }: SetupBuilderProp
           </div>
 
           {/* Action Buttons */}
-          <div className="flex flex-wrap items-center gap-2.5 w-full md:w-auto justify-end">
+          <div className="grid grid-cols-3 sm:flex sm:flex-wrap items-center gap-2 sm:gap-2.5 w-full md:w-auto md:justify-end">
             <a
               href={selectedLight.amazonUrl}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
-              className="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white text-xs font-mono transition flex items-center gap-1.5"
+              className="px-2.5 sm:px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white text-[11px] sm:text-xs font-mono transition flex items-center justify-center gap-1 whitespace-nowrap"
             >
-              <span>Item 1 ({selectedLight.price.toFixed(0)}$)</span>
-              <ExternalLink className="h-3 w-3 text-slate-400" />
+              <span>Item 1 (${selectedLight.price.toFixed(0)})</span>
+              <ExternalLink className="h-3 w-3 text-slate-400 shrink-0" />
             </a>
             <a
               href={selectedTech.amazonUrl}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
-              className="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white text-xs font-mono transition flex items-center gap-1.5"
+              className="px-2.5 sm:px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white text-[11px] sm:text-xs font-mono transition flex items-center justify-center gap-1 whitespace-nowrap"
             >
-              <span>Item 2 ({selectedTech.price.toFixed(0)}$)</span>
-              <ExternalLink className="h-3 w-3 text-slate-400" />
+              <span>Item 2 (${selectedTech.price.toFixed(0)})</span>
+              <ExternalLink className="h-3 w-3 text-slate-400 shrink-0" />
             </a>
             <a
               href={selectedLiving.amazonUrl}
               target="_blank"
               rel="nofollow sponsored noopener noreferrer"
-              className="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white text-xs font-mono transition flex items-center gap-1.5"
+              className="px-2.5 sm:px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-white text-[11px] sm:text-xs font-mono transition flex items-center justify-center gap-1 whitespace-nowrap"
             >
-              <span>Item 3 ({selectedLiving.price.toFixed(0)}$)</span>
-              <ExternalLink className="h-3 w-3 text-slate-400" />
+              <span>Item 3 (${selectedLiving.price.toFixed(0)})</span>
+              <ExternalLink className="h-3 w-3 text-slate-400 shrink-0" />
             </a>
           </div>
 

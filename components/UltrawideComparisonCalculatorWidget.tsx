@@ -167,7 +167,7 @@ export default function UltrawideComparisonCalculatorWidget() {
   }, [setupA, setupB, deskWidthIn, deskDepthIn, deskMaterial, dualAngleDeg]);
 
   return (
-    <div className="rounded-3xl border border-white/10 bg-[#0c0f18] p-6 sm:p-8 shadow-2xl space-y-6 text-left">
+    <div className="rounded-3xl border border-white/10 bg-[#0c0f18] p-4 sm:p-8 shadow-2xl space-y-6 text-left">
       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
         <div className="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-amber-400">
           <Monitor className="h-4 w-4" />

@@ -74,51 +74,53 @@ export default function HeroBanner({ onShopClick }: HeroBannerProps) {
       <div className="absolute bottom-0 left-10 -z-10 h-72 w-72 rounded-full bg-blue-500/08 blur-[100px] pointer-events-none" />
 
       {/* Hero Container */}
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-6 pb-10 sm:pt-10 sm:pb-14">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-5 pb-8 sm:pt-10 sm:pb-14">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center">
           
           {/* Left Column: Headline, Social Proof, Story (7 Cols) */}
-          <div className="lg:col-span-7 text-left space-y-5">
+          <div className="lg:col-span-7 text-left space-y-4 sm:space-y-5">
             
             {/* Top Live Badge */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3.5 py-1 text-xs font-semibold text-amber-300 w-fit shadow-lg shadow-amber-500/05">
+            <div className="inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-3 py-1 text-xs font-semibold text-amber-300 w-fit shadow-lg shadow-amber-500/05">
               <span className="flex h-2 w-2 rounded-full bg-amber-400 animate-pulse" />
-              <span className="font-mono uppercase tracking-wider text-[11px]">Vol. 2026 : Curated Desk Archive</span>
-              <span className="text-amber-400/50 hidden sm:inline">•</span>
+              <span className="font-mono uppercase tracking-wider text-[10px] sm:text-[11px]">Vol. 2026 : Curated Desk Archive</span>
+              <span className="text-amber-400/50 hidden sm:inline">&bull;</span>
               <span className="text-amber-200/80 text-[11px] font-mono hidden sm:inline">{PRODUCTS.length} Verified Objects</span>
             </div>
 
             {/* Main Headline */}
-            <h1 className="text-3xl sm:text-5xl lg:text-[52px] font-black text-white tracking-tight leading-[1.12]">
-              Tactile Desk Architecture & <span className="bg-gradient-to-r from-amber-300 via-amber-200 to-amber-400 bg-clip-text text-transparent">Minimalist Spatial Objects.</span>
+            <h1 className="text-[28px] sm:text-5xl lg:text-[52px] font-black text-white tracking-tight leading-[1.15]">
+              Tactile Desk Architecture &amp; <span className="bg-gradient-to-r from-amber-300 via-amber-200 to-amber-400 bg-clip-text text-transparent">Minimalist Spatial Objects.</span>
             </h1>
 
             {/* Subtitle */}
-            <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl font-light">
-              An independent archive of viral desk aesthetics, acoustic lighting, and ergonomic precision. We reject cheap generic plastic to curate objects celebrated for genuine build integrity, tactile feel, and direct <strong>2-Day Amazon Prime</strong> fulfillment.
+            <p className="text-xs sm:text-base text-slate-300 leading-relaxed max-w-xl font-light">
+              An independent archive of ergonomic precision, acoustic lighting, and minimalist desk hardware engineered for longevity and direct <strong>2-Day Amazon Prime</strong> delivery.
             </p>
 
             {/* Product Switcher Tabs */}
-            <div className="pt-2">
-              <div className="text-[11px] font-mono uppercase text-slate-400 font-bold tracking-wider mb-2.5 flex items-center gap-2">
+            <div className="pt-1">
+              <div className="text-[10px] sm:text-[11px] font-mono uppercase text-slate-400 font-bold tracking-wider mb-2 flex items-center gap-1.5">
                 <Sparkles className="h-3.5 w-3.5 text-amber-400" />
-                <span>Featured Showcase Selections:</span>
+                <span>Featured Showcase:</span>
               </div>
-              <div className="flex flex-wrap gap-2">
+              <div className="grid grid-cols-3 sm:flex sm:flex-wrap gap-1.5 sm:gap-2">
                 {HERO_HIGHLIGHTS.map((item, idx) => {
                   const isActive = idx === selectedHeroIndex;
+                  const shortName = idx === 0 ? 'Dock' : idx === 1 ? 'Light' : 'Diffuser';
                   return (
                     <button
                       key={item.id}
                       onClick={() => setSelectedHeroIndex(idx)}
-                      className={`px-3 py-1.5 rounded-lg text-xs font-mono transition-all flex items-center gap-2 border ${
+                      className={`px-2 sm:px-3 py-1.5 sm:py-2 rounded-lg text-[11px] sm:text-xs font-mono transition-all flex items-center justify-center sm:justify-start gap-1 sm:gap-2 border ${
                         isActive
                           ? 'bg-amber-400 text-slate-950 font-bold border-amber-400 shadow-md shadow-amber-500/20'
                           : 'bg-white/5 text-slate-300 border-white/10 hover:border-white/25 hover:bg-white/10'
                       }`}
                     >
-                      <span>0{idx + 1}.</span>
-                      <span className="truncate max-w-[130px] sm:max-w-none">{item.title.split(' ')[0]} {item.title.split(' ')[1]}</span>
+                      <span className="hidden sm:inline">0{idx + 1}.</span>
+                      <span className="sm:hidden font-bold">{shortName}</span>
+                      <span className="hidden sm:inline">{item.title.split(' ')[0]} {item.title.split(' ')[1]}</span>
                       <span className={`text-[10px] ${isActive ? 'text-slate-900 font-extrabold' : 'text-amber-400 font-bold'}`}>
                         ${item.price}
                       </span>
@@ -129,31 +131,35 @@ export default function HeroBanner({ onShopClick }: HeroBannerProps) {
             </div>
 
             {/* CTA Row */}
-            <div className="pt-2 flex flex-wrap items-center gap-3 sm:gap-4">
+            <div className="pt-1 space-y-2.5 sm:space-y-0 sm:flex sm:flex-wrap sm:items-center sm:gap-3">
               <button
                 onClick={onShopClick}
-                className="px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 font-bold text-xs sm:text-sm tracking-wide shadow-xl shadow-amber-500/20 hover:from-amber-300 hover:to-amber-400 hover:scale-[1.02] active:scale-95 transition-all flex items-center gap-2"
+                className="w-full sm:w-auto px-5 py-3 sm:py-3.5 rounded-xl bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 font-bold text-xs sm:text-sm tracking-wide shadow-xl shadow-amber-500/20 hover:from-amber-300 hover:to-amber-400 hover:scale-[1.02] active:scale-95 transition-all flex items-center justify-center gap-2"
               >
                 <span>EXPLORE ALL {PRODUCTS.length} PRODUCTS</span>
                 <ArrowRight className="h-4 w-4" />
               </button>
 
-              <a
-                href={currentHero.amazonUrl}
-                target="_blank"
-                rel="nofollow sponsored noopener noreferrer"
-                className="px-5 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs sm:text-sm font-mono text-slate-200 transition-all flex items-center gap-2"
-              >
-                <span>Check Featured on Amazon</span>
-                <ExternalLink className="h-3.5 w-3.5 text-amber-400" />
-              </a>
-              <a
-                href="/tools"
-                className="px-5 py-3.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-400/30 text-xs sm:text-sm font-mono font-bold text-emerald-300 transition-all flex items-center gap-2"
-              >
-                <span>Free Desk Calculators</span>
-                <ArrowRight className="h-3.5 w-3.5" />
-              </a>
+              <div className="grid grid-cols-2 sm:flex items-center gap-2 sm:gap-3">
+                <a
+                  href={currentHero.amazonUrl}
+                  target="_blank"
+                  rel="nofollow sponsored noopener noreferrer"
+                  className="px-3 sm:px-4 py-2.5 sm:py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-[11px] sm:text-sm font-mono text-slate-200 transition-all flex items-center justify-center gap-1.5 whitespace-nowrap"
+                >
+                  <span className="sm:hidden">Amazon Deal</span>
+                  <span className="hidden sm:inline">Check Featured on Amazon</span>
+                  <ExternalLink className="h-3.5 w-3.5 text-amber-400 shrink-0" />
+                </a>
+                <a
+                  href="/tools"
+                  className="px-3 sm:px-4 py-2.5 sm:py-3.5 rounded-xl bg-emerald-500/10 hover:bg-emerald-500/20 border border-emerald-400/30 text-[11px] sm:text-sm font-mono font-bold text-emerald-300 transition-all flex items-center justify-center gap-1.5 whitespace-nowrap"
+                >
+                  <span className="sm:hidden">Desk Tools</span>
+                  <span className="hidden sm:inline">Free Desk Calculators</span>
+                  <ArrowRight className="h-3.5 w-3.5 shrink-0" />
+                </a>
+              </div>
             </div>
 
             {/* Trust Features Row */}
@@ -176,7 +182,7 @@ export default function HeroBanner({ onShopClick }: HeroBannerProps) {
 
           {/* Right Column: Interactive Featured Product Hero Card (5 Cols) */}
           <div className="lg:col-span-5 flex justify-center">
-            <div className="w-full max-w-md rounded-2xl border border-white/15 bg-gradient-to-b from-[#111522] to-[#0a0d16] p-5 sm:p-6 shadow-2xl relative overflow-hidden group">
+            <div className="w-full max-w-md rounded-2xl border border-white/15 bg-gradient-to-b from-[#111522] to-[#0a0d16] p-4 sm:p-6 shadow-2xl relative overflow-hidden group">
               
               {/* Subtle Amber Specular Highlight */}
               <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-amber-400/50 to-transparent" />
@@ -255,7 +261,7 @@ export default function HeroBanner({ onShopClick }: HeroBannerProps) {
               </div>
 
               {/* Reviewer Micro Quote */}
-              <div className="mt-4 p-3 rounded-xl bg-black/40 border border-white/5 text-[11px] text-slate-400 leading-relaxed font-mono">
+              <div className="hidden sm:block mt-4 p-3 rounded-xl bg-black/40 border border-white/5 text-[11px] text-slate-400 leading-relaxed font-mono">
                 <span className="text-amber-400 font-bold block mb-0.5">{currentHero.reviewer}</span>
                 <span>"{currentHero.reviewQuote}"</span>
               </div>

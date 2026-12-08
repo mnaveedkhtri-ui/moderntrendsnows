@@ -207,6 +207,16 @@ export default function Navbar({
               <span>Field Guides &amp; Research</span>
               <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-amber-400/20 text-amber-300">Blog</span>
             </Link>
+            <button
+              onClick={handleToggleSound}
+              className="w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium transition text-slate-300 hover:bg-white/5 flex items-center justify-between border-t border-white/10 mt-1 pt-3"
+            >
+              <span className="flex items-center gap-2">
+                {isMuted ? <VolumeX className="h-4 w-4 text-rose-400" /> : <Volume2 className="h-4 w-4 text-emerald-400" />}
+                <span>Tactile Sound FX</span>
+              </span>
+              <span className="text-[10px] font-mono text-slate-400">{isMuted ? 'Muted' : 'On'}</span>
+            </button>
           </div>
         )}
       </header>

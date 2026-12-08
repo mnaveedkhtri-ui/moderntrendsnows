@@ -68,7 +68,7 @@ export default function HomeClient({ products }: HomeClientProps) {
   return (
     <div className="min-h-screen flex flex-col bg-[#07090e] text-slate-100 selection:bg-amber-400 selection:text-black">
       {toastMessage && (
-        <div className="fixed bottom-5 right-5 z-50 flex items-center gap-2 rounded-xl bg-amber-400 text-slate-950 px-4 py-2.5 text-xs font-black shadow-2xl animate-in slide-in-from-bottom-2 duration-150">
+        <div className="fixed bottom-24 lg:bottom-5 right-4 lg:right-5 z-50 flex items-center gap-2 rounded-xl bg-amber-400 text-slate-950 px-4 py-2.5 text-xs font-black shadow-2xl animate-in slide-in-from-bottom-2 duration-150">
           <Check className="h-4 w-4" />
           <span>{toastMessage}</span>
         </div>

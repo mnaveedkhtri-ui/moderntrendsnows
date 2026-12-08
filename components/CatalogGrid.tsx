@@ -1,9 +1,9 @@
 'use client';
 
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import ProductCard from './ProductCard';
 import { Product, CATEGORIES } from '../data/products';
-import { ArrowUpDown, Search, Sparkles, Filter, SlidersHorizontal } from 'lucide-react';
+import { ArrowUpDown, Search, Filter } from 'lucide-react';
 import { sound } from '../lib/sound';
 
 interface CatalogGridProps {
@@ -26,6 +26,19 @@ export default function CatalogGrid({
   const [sortBy, setSortBy] = useState<'rating' | 'price-asc' | 'price-desc' | 'discount'>('rating');
   const [searchQuery, setSearchQuery] = useState('');
   const [budgetFilter, setBudgetFilter] = useState<'all' | 'under-30' | '30-60' | '60-plus'>('all');
+  const [showAll, setShowAll] = useState(false);
+
+  // Auto-expand full catalog if arriving via deep #product- hash anchor
+  useEffect(() => {
+    const checkHash = () => {
+      if (window.location.hash?.startsWith('#product-')) {
+        setShowAll(true);
+      }
+    };
+    checkHash();
+    window.addEventListener('hashchange', checkHash);
+    return () => window.removeEventListener('hashchange', checkHash);
+  }, []);
 
   // Count items per category dynamically
   const categoryCounts = useMemo(() => {
@@ -118,8 +131,8 @@ export default function CatalogGrid({
           </div>
         </div>
 
-        {/* Category Pills Bar (Horizontal Scroll on Mobile) */}
-        <div className="flex items-center gap-1.5 overflow-x-auto max-w-full pb-2 mb-4 no-scrollbar">
+        {/* Category Pills Bar (Clean Multi-Line Wrap on Mobile — zero horizontal cut-off) */}
+        <div className="flex flex-wrap items-center gap-1.5 sm:gap-2 mb-4">
           {CATEGORIES.map((cat) => {
             const isActive = selectedCategory === cat;
             const count = categoryCounts[cat] || 0;
@@ -130,13 +143,13 @@ export default function CatalogGrid({
                   sound.playTick();
                   onSelectCategory(cat);
                 }}
-                className={`rounded-xl px-3.5 py-2 text-xs font-medium whitespace-nowrap transition-all border flex items-center gap-1.5 ${
+                className={`rounded-xl px-2.5 sm:px-3.5 py-1.5 sm:py-2 text-[11px] sm:text-xs font-medium whitespace-nowrap transition-all border flex items-center gap-1.5 ${
                   isActive
                     ? 'bg-amber-400 text-slate-950 font-black border-amber-400 shadow-md shadow-amber-500/20'
                     : 'bg-white/5 text-slate-300 border-white/10 hover:bg-white/10 hover:border-white/20'
                 }`}
               >
-                <span>{cat}</span>
+                <span>{cat === 'All Products' ? 'All' : cat}</span>
                 <span className={`text-[10px] font-mono px-1.5 py-0.2 rounded-full ${
                   isActive ? 'bg-slate-950/20 text-slate-950 font-bold' : 'bg-white/10 text-slate-400'
                 }`}>
@@ -148,11 +161,29 @@ export default function CatalogGrid({
         </div>
 
         {/* Secondary Filter & Sort Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-3 mb-8 pt-2 border-t border-white/5 text-xs font-mono">
-          
-          {/* Budget Filter Chips */}
-          <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar max-w-full">
-            <span className="text-slate-500 text-[11px] mr-1 hidden sm:inline shrink-0">Price:</span>
+        <div className="flex flex-wrap items-center justify-between gap-2.5 mb-7 pt-3 border-t border-white/5 text-xs font-mono">
+          {/* Mobile Compact Budget Select (<sm) */}
+          <div className="sm:hidden flex items-center gap-1.5 rounded-xl border border-white/10 bg-white/5 px-2.5 py-2 text-xs text-slate-300 flex-1 min-w-0">
+            <Filter className="h-3.5 w-3.5 text-amber-400 shrink-0" />
+            <select
+              aria-label="Filter by budget"
+              value={budgetFilter}
+              onChange={(e) => {
+                sound.playTick();
+                setBudgetFilter(e.target.value as any);
+              }}
+              className="bg-transparent text-xs text-white focus:outline-none cursor-pointer w-full truncate"
+            >
+              <option value="all" className="bg-[#0e111a] text-white">All Budgets</option>
+              <option value="under-30" className="bg-[#0e111a] text-white">Under $30</option>
+              <option value="30-60" className="bg-[#0e111a] text-white">$30 – $60</option>
+              <option value="60-plus" className="bg-[#0e111a] text-white">$60+</option>
+            </select>
+          </div>
+
+          {/* Desktop Budget Filter Chips */}
+          <div className="hidden sm:flex items-center gap-1.5">
+            <span className="text-slate-500 text-[11px] mr-1 shrink-0">Price:</span>
             {[
               { id: 'all', label: 'All Budgets' },
               { id: 'under-30', label: 'Under $30' },
@@ -177,15 +208,16 @@ export default function CatalogGrid({
           </div>
 
           {/* Sort Dropdown */}
-          <div className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-1.5 text-xs text-slate-300 shrink-0 ml-auto">
-            <ArrowUpDown className="h-3.5 w-3.5 text-amber-400" />
+          <div className="flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-2.5 sm:px-3 py-2 sm:py-1.5 text-xs text-slate-300 flex-1 sm:flex-none sm:ml-auto min-w-0">
+            <ArrowUpDown className="h-3.5 w-3.5 text-amber-400 shrink-0" />
             <select
+              aria-label="Sort products"
               value={sortBy}
               onChange={(e) => {
                 sound.playTick();
                 setSortBy(e.target.value as any);
               }}
-              className="bg-transparent text-xs text-white focus:outline-none cursor-pointer"
+              className="bg-transparent text-xs text-white focus:outline-none cursor-pointer w-full sm:w-auto truncate"
             >
               <option value="rating" className="bg-[#0e111a] text-white">Top Rated</option>
               <option value="discount" className="bg-[#0e111a] text-white">Biggest Discount %</option>
@@ -193,7 +225,6 @@ export default function CatalogGrid({
               <option value="price-desc" className="bg-[#0e111a] text-white">Price: High to Low</option>
             </select>
           </div>
-
         </div>
 
         {/* Empty Search State */}
@@ -214,24 +245,44 @@ export default function CatalogGrid({
             </button>
           </div>
         ) : (
-          /* Responsive Product Grid: 2 on Mobile, 3 on Tablet, 4 on Desktop */
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
-            {filteredProducts.map((product) => (
-              <ProductCard
-                key={product.id}
-                product={product}
-                isSaved={savedIds.includes(product.id)}
-                onToggleSave={(id) => {
-                  sound.playPop();
-                  onToggleSave(id);
-                }}
-                onQuickView={(p) => {
-                  sound.playTick();
-                  onQuickView(p);
-                }}
-              />
-            ))}
-          </div>
+          <>
+            {/* Responsive Product Grid: Spacious horizontal cards on mobile (<sm), 2/3/4 columns on sm/md/lg */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-5">
+              {(showAll || searchQuery.trim() !== '' || selectedCategory !== 'All Products' || budgetFilter !== 'all'
+                ? filteredProducts
+                : filteredProducts.slice(0, 12)
+              ).map((product) => (
+                <ProductCard
+                  key={product.id}
+                  product={product}
+                  isSaved={savedIds.includes(product.id)}
+                  onToggleSave={(id) => {
+                    sound.playPop();
+                    onToggleSave(id);
+                  }}
+                  onQuickView={(p) => {
+                    sound.playTick();
+                    onQuickView(p);
+                  }}
+                />
+              ))}
+            </div>
+
+            {!showAll && searchQuery.trim() === '' && selectedCategory === 'All Products' && budgetFilter === 'all' && filteredProducts.length > 12 && (
+              <div className="mt-8 flex justify-center">
+                <button
+                  type="button"
+                  onClick={() => {
+                    sound.playTick();
+                    setShowAll(true);
+                  }}
+                  className="px-6 py-3 rounded-xl border border-amber-400/40 bg-amber-400/10 hover:bg-amber-400 hover:text-slate-950 text-amber-300 font-mono font-bold text-xs transition-all"
+                >
+                  Show All {filteredProducts.length} Curated Objects ({filteredProducts.length - 12} More)
+                </button>
+              </div>
+            )}
+          </>
         )}
 
       </div>

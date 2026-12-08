@@ -7,12 +7,13 @@ import { BLOG_POSTS } from '../data/blog-posts';
 import { BookOpen, Clock, Calendar, ArrowRight, Sparkles } from 'lucide-react';
 
 export default function JournalSection() {
-  const posts = [...BLOG_POSTS].sort(
+  const allSorted = [...BLOG_POSTS].sort(
     (a, b) => new Date(b.publishedDate).getTime() - new Date(a.publishedDate).getTime()
   );
+  const posts = allSorted.slice(0, 4);
 
   return (
-    <section id="journal" className="py-20 bg-[#06080c] border-b border-white/10 relative">
+    <section id="journal" className="py-14 sm:py-20 bg-[#06080c] border-b border-white/10 relative">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -31,9 +32,9 @@ export default function JournalSection() {
           </div>
           <Link
             href="/blog"
-            className="text-xs font-mono font-bold text-amber-400 hover:text-amber-300 border border-amber-400/30 hover:border-amber-400 rounded-xl px-4 py-2.5 bg-amber-400/10 flex items-center gap-2 self-start md:self-auto transition"
+            className="text-xs font-mono font-bold text-amber-400 hover:text-amber-300 border border-amber-400/30 hover:border-amber-400 rounded-xl px-4 py-2.5 bg-amber-400/10 flex items-center gap-2 self-start md:self-auto transition whitespace-nowrap"
           >
-            <span>View All Field Guides</span>
+            <span>View All {allSorted.length} Field Guides</span>
             <ArrowRight className="h-3.5 w-3.5" />
           </Link>
         </div>
