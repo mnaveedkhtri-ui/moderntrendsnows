@@ -25,6 +25,7 @@ export function getSiteWideSchemas() {
       'https://github.com/mnaveedkhtri-ui/2026-fee-and-ergonomics-formulas',
       'https://mnaveedkhtri-ui.github.io/2026-fee-and-ergonomics-formulas/',
       'https://naveedkhtri.medium.com/why-a-standard-29-inch-desk-hurts-your-wrists-and-the-exact-iso-math-to-fix-it-e3132c6391ef',
+      'https://naveedkhtri.medium.com/i-calculated-34-ultrawide-vs-dual-27-monitor-geometry-and-why-most-24-inch-standing-desks-fail-0fcf38b33224',
       'https://peerlist.io/naveedkhtri7',
       'https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards',
     ],
@@ -36,6 +37,8 @@ export function getSiteWideSchemas() {
       sameAs: [
         'https://github.com/mnaveedkhtri-ui',
         'https://naveedkhtri.medium.com',
+        'https://naveedkhtri.medium.com/i-calculated-34-ultrawide-vs-dual-27-monitor-geometry-and-why-most-24-inch-standing-desks-fail-0fcf38b33224',
+        'https://www.linkedin.com/pulse/2026-uk-reseller-contractor-profit-blindspots-why-0-fees-khatri-l9nif/',
         'https://peerlist.io/naveedkhtri7',
         'https://www.smartratecalcs.com/about',
       ],

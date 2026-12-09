@@ -176,6 +176,12 @@ export default function AboutPage() {
               <a href="https://naveedkhtri.medium.com/why-a-standard-29-inch-desk-hurts-your-wrists-and-the-exact-iso-math-to-fix-it-e3132c6391ef" target="_blank" rel="noopener noreferrer" className="p-3.5 rounded-xl border border-white/10 bg-[#0c0f18] text-amber-300 hover:border-amber-400/50 transition">
                 Medium: Why a Standard 29-Inch Desk Hurts Your Wrists (ISO Math)
               </a>
+              <a href="https://naveedkhtri.medium.com/i-calculated-34-ultrawide-vs-dual-27-monitor-geometry-and-why-most-24-inch-standing-desks-fail-0fcf38b33224" target="_blank" rel="noopener noreferrer" className="p-3.5 rounded-xl border border-white/10 bg-[#0c0f18] text-amber-300 hover:border-amber-400/50 transition">
+                Medium: 34&quot; Ultrawide vs Dual 27&quot; Monitor Geometry &amp; 24-Inch Desk Depth Math
+              </a>
+              <a href="https://www.linkedin.com/pulse/2026-uk-reseller-contractor-profit-blindspots-why-0-fees-khatri-l9nif/" target="_blank" rel="noopener noreferrer" className="p-3.5 rounded-xl border border-white/10 bg-[#0c0f18] text-amber-300 hover:border-amber-400/50 transition">
+                LinkedIn Pulse: 2026 UK Reseller &amp; Contractor Profit Blindspots
+              </a>
               <a href="https://github.com/mnaveedkhtri-ui/2026-fee-and-ergonomics-formulas" target="_blank" rel="noopener noreferrer" className="p-3.5 rounded-xl border border-white/10 bg-[#0c0f18] text-amber-300 hover:border-amber-400/50 transition">
                 GitHub: Open-Source ISO 9241-5 Desk &amp; Cable Slack Formulas
               </a>
