@@ -140,6 +140,20 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       { name: 'Docking station', uri: 'https://www.wikidata.org/wiki/Q1233773' },
       { name: 'USB-C', uri: 'https://www.wikidata.org/wiki/Q52635267' },
     ],
+    'can-you-run-on-a-walking-pad-speed-motor-guide': [
+      { name: 'Exercise equipment', uri: 'https://www.wikidata.org/wiki/Q4462390' },
+      { name: 'Standing desk', uri: 'https://www.wikidata.org/wiki/Q3416733' },
+      { name: 'Ergonomics', uri: 'https://www.wikidata.org/wiki/Q1750812' },
+    ],
+    'how-to-lubricate-and-oil-a-walking-pad-guide': [
+      { name: 'Polydimethylsiloxane', uri: 'https://www.wikidata.org/wiki/Q411955' },
+      { name: 'Exercise equipment', uri: 'https://www.wikidata.org/wiki/Q4462390' },
+    ],
+    'can-you-use-a-walking-pad-on-carpet-guide': [
+      { name: 'Exercise equipment', uri: 'https://www.wikidata.org/wiki/Q4462390' },
+      { name: 'Standing desk', uri: 'https://www.wikidata.org/wiki/Q3416733' },
+      { name: 'Ergonomics', uri: 'https://www.wikidata.org/wiki/Q1750812' },
+    ],
   };
 
   const topicEntities = WIKIDATA_TOPICS[post.slug] || [

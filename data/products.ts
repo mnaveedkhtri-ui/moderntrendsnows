@@ -1124,6 +1124,48 @@ export const PRODUCTS: Product[] = [
       "Dual 6K/8K Output (TB5+TB5 or TB5+HDMI 2.1/DP 2.1)",
       "2.5Gbps Ethernet, 3x 10Gbps USB-A, Dual 45W Front USB-C"
     ]
+  },
+  {
+    "id": "silicone-treadmill-lubricant-kit",
+    "title": "100% Pure Silicone Treadmill & Walking Pad Lubricant (Extension Tube)",
+    "category": "Gadgets",
+    "tagline": "Precision long-applicator 100% polydimethylsiloxane oil preventing walking pad belt heat and E02 errors.",
+    "description": "Odorless, non-petroleum 100% pure silicone deck lubricant paired with a rigid 8-inch brass/nylon applicator tube so you oil the center belt track cleanly in 60 seconds without loosening frame rollers.",
+    "price": 11.99,
+    "compareAtPrice": 17.99,
+    "rating": 4.8,
+    "reviewsCount": 3420,
+    "imageUrl": "/blog/how-to-lubricate-walking-pad-diagram.png",
+    "amazonUrl": "https://www.amazon.com/s?k=100+percent+silicone+treadmill+lubricant+extension+tube&tag=moderntren08b-20",
+    "badge": "30-Hr Essential",
+    "isBestSeller": false,
+    "specs": [
+      "100% Pure Polydimethylsiloxane Silicone Oil",
+      "8-Inch Precision Applicator Tube Included",
+      "Safe for Walking Pads, Belt Rollers & Motors",
+      "Zero Petroleum Solvents or Sticky Residue"
+    ]
+  },
+  {
+    "id": "polycarbonate-walking-pad-carpet-mat",
+    "title": "Heavy-Duty Rigid Polycarbonate Carpet Mat for Walking Pads & Desks",
+    "category": "Workspace",
+    "tagline": "Crack-resistant rigid sub-floor barrier blocking carpet lint and restoring motor airflow.",
+    "description": "Prevents under-desk walking pads from sinking into plush bedroom or office carpet, restores underside cooling vent clearance, stops carpet static lint ingestion, and reduces standing desk wobble.",
+    "price": 44.99,
+    "compareAtPrice": 59.99,
+    "rating": 4.7,
+    "reviewsCount": 1850,
+    "imageUrl": "/blog/walking-pad-on-carpet-mat-diagram.png",
+    "amazonUrl": "https://www.amazon.com/s?k=rigid+polycarbonate+treadmill+mat+for+carpet+heavy+duty&tag=moderntren08b-20",
+    "badge": "Carpet Armor",
+    "isBestSeller": false,
+    "specs": [
+      "3.5mm Rigid Impact-Resistant Polycarbonate",
+      "Prevents Motor Intake Vent Suffocation on Carpet",
+      "Blocks Static Carpet Fiber & Lint Ingestion",
+      "Anti-Sink Rigid Deck Stabilizes Standing Desks"
+    ]
   }
 ];
 
