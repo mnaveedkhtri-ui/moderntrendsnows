@@ -329,6 +329,55 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
         text: 'Run the workstation through 3 complete sit-to-stand height cycles to confirm zero cord tension or pinch points.',
       },
     ],
+  } : post.slug === 'how-to-lubricate-and-oil-a-walking-pad-guide' ? {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: 'How to Lubricate and Oil a Walking Pad Safely (6-Step Protocol)',
+    description: 'Step-by-step maintenance guide for lubricating an under-desk walking pad belt with 5 to 10 mL of 100% pure silicone oil every 30 to 40 walking hours.',
+    totalTime: 'PT5M',
+    estimatedCost: {
+      '@type': 'MonetaryAmount',
+      currency: 'USD',
+      value: '12',
+    },
+    step: [
+      {
+        '@type': 'HowToStep',
+        position: 1,
+        name: 'Power Off and Unplug Completely',
+        text: 'Flip the main rocker switch off and pull the AC power cord out of the wall outlet before touching underneath the running belt.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 2,
+        name: 'Perform the Finger Dryness Test',
+        text: 'Slide clean fingers gently 4 to 5 inches beneath the center third of the belt. If the wooden deck feels dry or chalky rather than faintly slick, apply silicone oil.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 3,
+        name: 'Verify Oil Fill Port vs Direct Deck Access',
+        text: 'Check whether your walking pad includes a dedicated side oil reservoir port; otherwise attach a stiff 8-inch applicator tube to 100% polydimethylsiloxane silicone oil.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 4,
+        name: 'Apply 5 to 10 mL in a Thin Zig-Zag Line',
+        text: 'Lift each belt edge slightly and apply a controlled 5 to 10 mL total zig-zag line along the center running board without flooding the belt.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 5,
+        name: 'Run the Walking Pad Empty for 3 Minutes',
+        text: 'Plug back in and run the belt unloaded at 1.0 to 1.8 mph for 3 minutes so the rollers distribute the silicone evenly.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 6,
+        name: 'Blot Stray Droplets and Vacuum Motor Vents',
+        text: 'Wipe away any excess silicone near side rails with a microfiber cloth and vacuum lint around the front motor cowling before walking.',
+      },
+    ],
   } : null;
 
   return (
@@ -446,8 +495,12 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 />
 
                 {/* Interactive Dynamic Calculator Tools */}
-                {(post.slug === 'ergonomic-desk-height-calculator-workspace-architecture-guide' || post.slug === 'standing-desk-height-with-walking-pad-setup-guide') && <DeskHeightCalculatorWidget />}
-                {post.slug === 'dual-monitor-desk-shelf-vs-monitor-arm-setup-blueprint' && <MonitorDistanceCalculatorWidget />}
+                {(post.slug === 'ergonomic-desk-height-calculator-workspace-architecture-guide' ||
+                  post.slug === 'standing-desk-height-with-walking-pad-setup-guide' ||
+                  post.slug === 'can-you-run-on-a-walking-pad-speed-motor-guide' ||
+                  post.slug === 'can-you-use-a-walking-pad-on-carpet-guide') && <DeskHeightCalculatorWidget />}
+                {(post.slug === 'dual-monitor-desk-shelf-vs-monitor-arm-setup-blueprint' ||
+                  post.slug === 'anker-prime-tb5-docking-station-specs-display-guide') && <MonitorDistanceCalculatorWidget />}
                 {post.slug === 'mechanical-keyboard-switch-types-acoustic-dampening-thock-guide' && <DeskMatFitCalculatorWidget />}
                 {post.slug === 'office-chair-with-footrest-ergonomic-guide' && <ChairFootrestCalculatorWidget />}
                 {(post.slug === 'standing-desk-cable-management-tray-guide' || post.slug === 'under-desk-cable-management-steel-tray-vs-mesh-raceway-guide') && <CableSlackCalculator />}
@@ -688,7 +741,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                         href="/tools"
                         className="inline-flex items-center gap-1 text-xs font-mono font-bold text-emerald-300 hover:text-emerald-200"
                       >
-                        <span>Open All 4 Desk Calculators</span>
+                        <span>Open All 7 Desk Calculators</span>
                         <ArrowRight className="h-3 w-3" />
                       </Link>
                     </div>
