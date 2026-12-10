@@ -1103,6 +1103,27 @@ export const PRODUCTS: Product[] = [
       "High-Density EVA Anti-Slip Bottom Pads",
       "Universal C-Clamp & Grommet Compatibility"
     ]
+  },
+  {
+    "id": "anker-prime-tb5-docking-station",
+    "title": "Anker Prime Thunderbolt 5 Docking Station (14-in-1, 8K, Model A83B5)",
+    "category": "Gadgets",
+    "tagline": "120Gbps Bandwidth Boost, 140W PD 3.1 host charging, and built-in 250W GaN PSU.",
+    "description": "Flagship active-cooled 14-in-1 Thunderbolt 5 hub engineered for dual 6K/8K displays, 2.5Gbps Ethernet, 10Gbps USB-A/C arrays, and clean single-wall-cord power without external power bricks.",
+    "price": 399.99,
+    "compareAtPrice": 429.99,
+    "rating": 4.7,
+    "reviewsCount": 640,
+    "imageUrl": "/blog/anker-prime-tb5-docking-station-hero.jpg",
+    "amazonUrl": "https://www.amazon.com/s?k=Anker+Prime+TB5+Docking+Station+A83B5&tag=moderntren08b-20",
+    "badge": "TB5 Flagship",
+    "isBestSeller": false,
+    "specs": [
+      "120Gbps Bandwidth Boost + 140W PD 3.1 Host Charging",
+      "Internal 250W GaN Power Supply + Active Cooling Fan",
+      "Dual 6K/8K Output (TB5+TB5 or TB5+HDMI 2.1/DP 2.1)",
+      "2.5Gbps Ethernet, 3x 10Gbps USB-A, Dual 45W Front USB-C"
+    ]
   }
 ];
 

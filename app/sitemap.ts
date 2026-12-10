@@ -3,7 +3,7 @@ import { BLOG_POSTS } from '../data/blog-posts';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.moderntrendsnow.store';
-  const coreUpdateDate = new Date('2026-12-08T00:00:00Z');
+  const coreUpdateDate = new Date('2026-12-10T00:00:00Z');
   const legalUpdateDate = new Date('2026-11-01T00:00:00Z');
 
   const staticPages: MetadataRoute.Sitemap = [

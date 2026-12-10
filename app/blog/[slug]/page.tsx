@@ -135,6 +135,11 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       { name: 'Desk lamp', uri: 'https://www.wikidata.org/wiki/Q3216816' },
       { name: 'Computer monitor', uri: 'https://www.wikidata.org/wiki/Q5290' },
     ],
+    'anker-prime-tb5-docking-station-specs-display-guide': [
+      { name: 'Thunderbolt (interface)', uri: 'https://www.wikidata.org/wiki/Q329003' },
+      { name: 'Docking station', uri: 'https://www.wikidata.org/wiki/Q1233773' },
+      { name: 'USB-C', uri: 'https://www.wikidata.org/wiki/Q52635267' },
+    ],
   };
 
   const topicEntities = WIKIDATA_TOPICS[post.slug] || [
