@@ -7,9 +7,9 @@ import ErgonomicResearchClient from '../../../components/ErgonomicResearchClient
 import { ChevronRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: '2026 ISO 9241-5 Desk Height Benchmark & Dataset',
+  title: 'Ergonomic Desk Height Chart (In & Cm) — 2026 ISO 9241-5 Data',
   description:
-    'Open CC BY 4.0 dataset comparing sitting desk height, standing desk elevation, chair pan geometry, and 29-inch fixed desk wrist strain offsets from 152 cm to 193 cm.',
+    'Exact sitting desk height, standing elevation, and chair pan height table from 5ft 0in (152cm) to 6ft 4in (193cm). Verified ISO 9241-5, EN 527 & ANSI/BIFMA CSV/JSON dataset.',
   alternates: {
     canonical: 'https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards',
   },
@@ -35,7 +35,7 @@ export default function ErgonomicDeskStandardsResearchPage() {
         url: 'https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards',
         license: 'https://creativecommons.org/licenses/by/4.0/',
         isAccessibleForFree: true,
-        dateModified: '2026-12-07',
+        dateModified: '2026-12-10',
         creator: {
           '@type': 'Person',
           name: 'Muhammad Naveed Khatri',
@@ -64,7 +64,7 @@ export default function ErgonomicDeskStandardsResearchPage() {
         headline: '2026 ISO 9241-5 Desk Height & Ergonomics Anthropometric Benchmark',
         url: 'https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards',
         datePublished: '2026-11-27',
-        dateModified: '2026-12-07',
+        dateModified: '2026-12-10',
         author: {
           '@type': 'Person',
           name: 'Muhammad Naveed Khatri',

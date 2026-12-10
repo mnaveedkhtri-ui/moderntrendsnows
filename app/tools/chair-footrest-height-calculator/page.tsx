@@ -9,9 +9,9 @@ import { ChevronRight, BookOpen, ArrowRight, HelpCircle, Armchair } from 'lucide
 const PAGE_URL = 'https://www.moderntrendsnow.store/tools/chair-footrest-height-calculator';
 
 export const metadata: Metadata = {
-  title: 'Desk Chair & Footrest Height Calculator (2026 ISO Fit)',
+  title: 'Desk Chair Height & Footrest Calculator (Inches & Cm)',
   description:
-    'Free desk chair height calculator for fixed 29-inch desks. Calculate ideal chair seat height, 92-100 degree knee angle, and exact under-desk footrest lift.',
+    'Free desk chair height calculator for fixed 29-inch (74cm) desks. Get exact chair seat height in inches & cm, 95° knee clearance & under-desk footrest lift.',
   alternates: {
     canonical: PAGE_URL,
   },
@@ -64,7 +64,7 @@ export default function ChairFootrestCalculatorPage() {
     operatingSystem: 'Web',
     url: PAGE_URL,
     datePublished: '2026-11-28',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-10',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 
@@ -117,11 +117,17 @@ export default function ChairFootrestCalculatorPage() {
             </div>
 
             <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight mb-4">
-              Ergonomic Office Chair &amp; Footrest Height Calculator
+              Desk Chair &amp; Footrest Height Calculator (Inches &amp; Cm)
             </h1>
-            <p className="text-sm sm:text-base text-slate-300 max-w-3xl leading-relaxed font-light">
-              Stop guessing why your thighs ache or heels lift off the floor at a standard 29-inch desk. Calculate your exact popliteal seat height, desk-matched seat elevation, footrest lift height, and whether you need a built-in retractable footrest chair or a tilting under-desk footrest.
+            <p className="text-sm sm:text-base text-slate-300 max-w-3xl leading-relaxed font-light mb-5">
+              Stop guessing why your thighs ache or heels lift off the floor at a standard 29-inch (74 cm) desk. Calculate your exact popliteal seat height, desk-matched chair elevation, footrest lift thickness, and whether a built-in chair leg rest or floor footrest fits best.
             </p>
+            <div className="rounded-xl border border-amber-400/25 bg-amber-400/5 p-4 text-xs sm:text-sm text-slate-200 max-w-3xl leading-relaxed">
+              <strong className="text-amber-300 font-mono uppercase tracking-wider text-[11px] block mb-1">
+                Quick Answer (Chair &amp; Footrest Height)
+              </strong>
+              Your natural office chair seat height should match your back-of-knee height (<strong className="text-white">16.5&quot;–18.5&quot; / 42–47 cm</strong> for most adults). On fixed 29&quot; (74 cm) desks, raise your seat to <strong className="text-white">~19.5&quot; (49.5 cm)</strong> to keep elbows level and add a <strong className="text-white">1.5&quot;–3.8&quot;</strong> under-desk footrest.
+            </div>
           </div>
 
           <ChairFootrestCalculatorWidget />

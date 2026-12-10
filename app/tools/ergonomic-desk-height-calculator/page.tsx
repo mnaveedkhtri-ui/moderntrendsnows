@@ -9,9 +9,9 @@ import { ChevronRight, BookOpen, ArrowRight, HelpCircle, Calculator } from 'luci
 const PAGE_URL = 'https://www.moderntrendsnow.store/tools/ergonomic-desk-height-calculator';
 
 export const metadata: Metadata = {
-  title: 'Standing & Sitting Desk Height Calculator + Chart (2026)',
+  title: 'Ergonomic Desk Height Calculator (Sit & Stand in In/Cm)',
   description:
-    'Free ISO 9241-5 desk height calculator and standing desk height chart. Find your exact sitting desk height, standing height, and monitor elevation fast.',
+    'Free ergonomic desk height calculator in inches & cm (ISO 9241-5 & EN 527). Find your exact sitting desk height, standing height, chair height & monitor eye level.',
   alternates: {
     canonical: PAGE_URL,
   },
@@ -64,7 +64,7 @@ export default function ErgonomicDeskHeightToolPage() {
     operatingSystem: 'Web',
     url: PAGE_URL,
     datePublished: '2026-11-26',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-10',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 
@@ -112,11 +112,19 @@ export default function ErgonomicDeskHeightToolPage() {
         <section className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-10 text-left space-y-10">
           <div>
             <h1 className="text-3xl sm:text-4xl font-black text-white tracking-tight mb-3">
-              Standing &amp; Sitting Desk Height Calculator (2026 Chart)
+              Ergonomic Desk Height Calculator (Sit &amp; Stand in In/Cm)
             </h1>
-            <p className="text-sm sm:text-base text-slate-300 max-w-3xl font-light">
-              Calculate your exact seated desk height, motorized standing desk preset, chair seat elevation, and monitor riser clearance based on ISO 9241-5 and ANSI/BIFMA G1-2013 biomechanical proportions.
+            <p className="text-sm sm:text-base text-slate-300 max-w-3xl font-light mb-5">
+              Calculate your exact seated desk height, motorized standing desk preset, chair seat elevation, and monitor riser clearance based on ISO 9241-5, European EN 527, and ANSI/BIFMA G1 biomechanical proportions.
             </p>
+            <div className="rounded-xl border border-amber-400/25 bg-amber-400/5 p-4 text-xs sm:text-sm text-slate-200 max-w-3xl leading-relaxed">
+              <strong className="text-amber-300 font-mono uppercase tracking-wider text-[11px] block mb-1">
+                Quick Answer (ISO 9241-5 &amp; EN 527 Rule)
+              </strong>
+              For an average 5&apos;8&quot;–5&apos;10&quot; (173–178 cm) user, ideal sitting desk height is{' '}
+              <strong className="text-white">26.8&quot;–27.5&quot; (68–70 cm)</strong> and standing desk height is{' '}
+              <strong className="text-white">42.4&quot;–43.6&quot; (108–111 cm)</strong> so your forearms stay parallel at 90&deg; with relaxed shoulders.
+            </div>
           </div>
 
           <DeskHeightCalculatorWidget />

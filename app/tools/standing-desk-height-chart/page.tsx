@@ -9,9 +9,9 @@ import { ChevronRight, CheckCircle2, HelpCircle, Calculator, ArrowRight, ShieldC
 const PAGE_URL = 'https://www.moderntrendsnow.store/tools/standing-desk-height-chart';
 
 export const metadata: Metadata = {
-  title: 'Standing Desk Height Chart & UK HSE DSE Guide (2026)',
+  title: 'Standing Desk Height Chart (5ft 0in–6ft 4in in Cm & Inches)',
   description:
-    'Complete 2026 standing desk height chart from 5ft 0in to 6ft 5in (cm & inches) paired with UK HSE DSE workstation rules and an instant sit-stand height calculator.',
+    'Exact sitting & standing desk height chart from 5ft 0in (152cm) to 6ft 4in (193cm) in cm & inches, aligned with UK HSE DSE, EN 527 & Safe Work Australia posture rules.',
   alternates: {
     canonical: PAGE_URL,
   },
@@ -73,7 +73,7 @@ export default function StandingDeskHeightChartPage() {
     operatingSystem: 'Web',
     url: PAGE_URL,
     datePublished: '2026-12-07',
-    dateModified: '2026-12-08',
+    dateModified: '2026-12-10',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   };
 
