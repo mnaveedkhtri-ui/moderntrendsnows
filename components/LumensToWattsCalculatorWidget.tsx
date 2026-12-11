@@ -391,8 +391,12 @@ export default function LumensToWattsCalculatorWidget() {
                 <span>ScreenBar vs Desk Lamp Glare Guide</span>
                 <ArrowRight className="h-3 w-3" />
               </Link>
-              <Link href="/#product-curved-screenbar-light" className="text-cyan-300 hover:underline inline-flex items-center gap-1 font-bold">
+              <Link href="/#product-screenbar-monitor-light" className="text-cyan-300 hover:underline inline-flex items-center gap-1 font-bold">
                 <span>Shop Glare-Free ScreenBar</span>
+                <ArrowRight className="h-3 w-3" />
+              </Link>
+              <Link href="/#product-cri95-wireless-architect-lamp" className="text-emerald-300 hover:underline inline-flex items-center gap-1 font-bold">
+                <span>Shop Cordless 500 lm Architect Lamp</span>
                 <ArrowRight className="h-3 w-3" />
               </Link>
             </div>

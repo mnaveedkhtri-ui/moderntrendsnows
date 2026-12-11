@@ -392,8 +392,12 @@ export default function TypingSpeedTestWidget() {
             <strong className="text-emerald-300">{stats.accuracy}%</strong> ({stats.errorChars} errors).
           </p>
           <div className="pt-2 border-t border-white/10 flex flex-wrap gap-3 text-xs font-mono">
-            <Link href="/#product-gasket-wireless-mechanical-keyboard" className="text-amber-300 hover:underline inline-flex items-center gap-1 font-bold">
-              <span>Upgrade Switches: Gasket Mechanical Keyboard</span>
+            <Link href="/#product-cnc-low-profile-75-keyboard" className="text-amber-300 hover:underline inline-flex items-center gap-1 font-bold">
+              <span>Upgrade Switches: CNC Low-Profile 75% Keyboard</span>
+              <ArrowRight className="h-3 w-3" />
+            </Link>
+            <Link href="/#product-magnetic-pomodoro-flip-timer" className="text-emerald-300 hover:underline inline-flex items-center gap-1 font-bold">
+              <span>Pair With Flip Pomodoro Timer</span>
               <ArrowRight className="h-3 w-3" />
             </Link>
             <Link href="/tools/desk-mat-keyboard-fit-calculator" className="text-cyan-300 hover:underline inline-flex items-center gap-1 font-bold">
