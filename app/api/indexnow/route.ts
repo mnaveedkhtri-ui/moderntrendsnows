@@ -18,6 +18,7 @@ const STATIC_URLS = [
   `https://${HOST}/tools/standing-desk-height-chart`,
   `https://${HOST}/tools/ultrawide-vs-dual-monitor-calculator`,
   `https://${HOST}/tools/steps-to-miles-calculator`,
+  `https://${HOST}/tools/average-typing-speed-test`,
   `https://${HOST}/research/2026-ergonomic-desk-standards`,
   `https://${HOST}/blog`,
   `https://${HOST}/about`,

@@ -51,7 +51,8 @@ export default function Footer() {
               Tools &amp; Field Guides
             </h4>
             <ul className="space-y-2.5 text-xs text-slate-400">
-              <li><Link href="/tools" className="hover:text-amber-400 transition font-medium text-emerald-400">All 8 Workspace Calculators</Link></li>
+              <li><Link href="/tools" className="hover:text-amber-400 transition font-medium text-emerald-400">All 9 Workspace Calculators</Link></li>
+              <li><Link href="/tools/average-typing-speed-test" className="hover:text-amber-400 transition font-semibold text-amber-300">Average Typing Speed &amp; WPM Test</Link></li>
               <li><Link href="/tools/steps-to-miles-calculator" className="hover:text-amber-400 transition font-semibold text-white">10,000 Steps to Miles Tool</Link></li>
               <li><Link href="/tools/ultrawide-vs-dual-monitor-calculator" className="hover:text-amber-400 transition font-semibold text-white">34&quot; Ultrawide vs Dual 27&quot; Tool</Link></li>
               <li><Link href="/tools/standing-desk-height-chart" className="hover:text-amber-400 transition">Standing Desk Height Chart</Link></li>

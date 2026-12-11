@@ -209,6 +209,10 @@ export default function ErgonomicDeskHeightToolPage() {
                   <Calculator className="h-3 w-3" />
                   <span>10,000 Steps to Miles &amp; Walking Pad Burn Calculator</span>
                 </Link>
+                <Link href="/tools/average-typing-speed-test" className="text-cyan-300 hover:underline inline-flex items-center gap-1">
+                  <Calculator className="h-3 w-3" />
+                  <span>Average Typing Speed Chart &amp; Live WPM Test</span>
+                </Link>
                 <Link href="/tools/chair-footrest-height-calculator" className="text-emerald-300 hover:underline inline-flex items-center gap-1">
                   <Calculator className="h-3 w-3" />
                   <span>Desk Chair &amp; Footrest Lift Calculator</span>

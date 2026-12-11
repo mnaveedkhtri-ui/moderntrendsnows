@@ -15,6 +15,7 @@ import MonitorDistanceCalculatorWidget from '../../../components/MonitorDistance
 import DeskMatFitCalculatorWidget from '../../../components/DeskMatFitCalculatorWidget';
 import ChairFootrestCalculatorWidget from '../../../components/ChairFootrestCalculatorWidget';
 import StepsToMilesCalculatorWidget from '../../../components/StepsToMilesCalculatorWidget';
+import TypingSpeedTestWidget from '../../../components/TypingSpeedTestWidget';
 import {
   Clock,
   Calendar,
@@ -502,7 +503,12 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                   post.slug === 'can-you-use-a-walking-pad-on-carpet-guide') && <DeskHeightCalculatorWidget />}
                 {(post.slug === 'dual-monitor-desk-shelf-vs-monitor-arm-setup-blueprint' ||
                   post.slug === 'anker-prime-tb5-docking-station-specs-display-guide') && <MonitorDistanceCalculatorWidget />}
-                {post.slug === 'mechanical-keyboard-switch-types-acoustic-dampening-thock-guide' && <DeskMatFitCalculatorWidget />}
+                {post.slug === 'mechanical-keyboard-switch-types-acoustic-dampening-thock-guide' && (
+                  <>
+                    <TypingSpeedTestWidget />
+                    <DeskMatFitCalculatorWidget />
+                  </>
+                )}
                 {post.slug === 'office-chair-with-footrest-ergonomic-guide' && <ChairFootrestCalculatorWidget />}
                 {(post.slug === 'standing-desk-cable-management-tray-guide' || post.slug === 'under-desk-cable-management-steel-tray-vs-mesh-raceway-guide') && <CableSlackCalculator />}
                 {(post.slug === 'standing-desk-height-with-walking-pad-setup-guide' ||
@@ -744,7 +750,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                         href="/tools"
                         className="inline-flex items-center gap-1 text-xs font-mono font-bold text-emerald-300 hover:text-emerald-200"
                       >
-                        <span>Open All 8 Desk Calculators</span>
+                        <span>Open All 9 Desk Calculators</span>
                         <ArrowRight className="h-3 w-3" />
                       </Link>
                     </div>

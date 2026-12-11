@@ -346,6 +346,10 @@ export default function StepsToMilesCalculatorPage() {
                   <Calculator className="h-3 w-3" />
                   <span>Ergonomic Desk Height Calculator (Sit &amp; Stand In/Cm)</span>
                 </Link>
+                <Link href="/tools/average-typing-speed-test" className="text-cyan-300 hover:underline inline-flex items-center gap-1.5">
+                  <Calculator className="h-3 w-3" />
+                  <span>Average Typing Speed Test (Benchmark WPM While Walking)</span>
+                </Link>
               </div>
             </div>
           </div>

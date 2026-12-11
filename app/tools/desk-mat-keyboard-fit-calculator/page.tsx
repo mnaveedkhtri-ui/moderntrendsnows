@@ -173,6 +173,10 @@ export default function DeskMatFitToolPage() {
                   <Calculator className="h-3 w-3" />
                   <span>Ergonomic Desk Height Calculator</span>
                 </Link>
+                <Link href="/tools/average-typing-speed-test" className="text-cyan-300 hover:underline inline-flex items-center gap-1">
+                  <Calculator className="h-3 w-3" />
+                  <span>Average Typing Speed &amp; Live WPM Test</span>
+                </Link>
               </div>
             </div>
 

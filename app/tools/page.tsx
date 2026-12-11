@@ -8,7 +8,7 @@ import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, ArrowRight, Spar
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
   description:
-    'Free ISO 9241-5 desk height calculator, 10,000 steps to miles & calorie converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
+    'Free ISO 9241-5 desk height calculator, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
   alternates: {
     canonical: 'https://www.moderntrendsnow.store/tools',
   },
@@ -93,6 +93,15 @@ const TOOLS = [
     icon: Footprints,
     guideLink: '/blog/standing-desk-height-with-walking-pad-setup-guide',
     guideLabel: 'Read Walking Pad + Desk Setup Guide',
+  },
+  {
+    slug: '/tools/average-typing-speed-test',
+    badge: 'WPM & Switch Benchmark',
+    title: 'Average Typing Speed Chart & Live WPM Test',
+    desc: 'Compare your Net WPM and accuracy against the 40 WPM global average, 55–70 WPM office benchmark, and 75+ WPM coder speed in a live 15s/30s/60s test.',
+    icon: Keyboard,
+    guideLink: '/blog/mechanical-keyboard-switch-types-acoustic-dampening-thock-guide',
+    guideLabel: 'Read Mechanical Switch & Thock Guide',
   },
 ];
 
