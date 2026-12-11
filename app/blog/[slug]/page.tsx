@@ -16,6 +16,7 @@ import DeskMatFitCalculatorWidget from '../../../components/DeskMatFitCalculator
 import ChairFootrestCalculatorWidget from '../../../components/ChairFootrestCalculatorWidget';
 import StepsToMilesCalculatorWidget from '../../../components/StepsToMilesCalculatorWidget';
 import TypingSpeedTestWidget from '../../../components/TypingSpeedTestWidget';
+import LumensToWattsCalculatorWidget from '../../../components/LumensToWattsCalculatorWidget';
 import {
   Clock,
   Calendar,
@@ -513,6 +514,8 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 {(post.slug === 'standing-desk-cable-management-tray-guide' || post.slug === 'under-desk-cable-management-steel-tray-vs-mesh-raceway-guide') && <CableSlackCalculator />}
                 {(post.slug === 'standing-desk-height-with-walking-pad-setup-guide' ||
                   post.slug === 'can-you-run-on-a-walking-pad-speed-motor-guide') && <StepsToMilesCalculatorWidget />}
+                {(post.slug === 'monitor-light-bar-vs-desk-lamp-eye-strain-optical-guide' ||
+                  post.slug === 'curved-monitor-screenbar-vs-flat-monitor-light-bar-guide') && <LumensToWattsCalculatorWidget />}
                 {post.slug === 'leather-vs-suede-desk-mat-material-comparison-guide' && <MaterialQuizSelector />}
 
                 {/* Editorial Testing & E-E-A-T Rigor Badge */}
@@ -750,7 +753,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                         href="/tools"
                         className="inline-flex items-center gap-1 text-xs font-mono font-bold text-emerald-300 hover:text-emerald-200"
                       >
-                        <span>Open All 9 Desk Calculators</span>
+                        <span>Open All 10 Desk Calculators</span>
                         <ArrowRight className="h-3 w-3" />
                       </Link>
                     </div>

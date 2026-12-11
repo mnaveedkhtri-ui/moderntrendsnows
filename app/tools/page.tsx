@@ -3,12 +3,12 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
   description:
-    'Free ISO 9241-5 desk height calculator, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
+    'Free ISO 9241-5 desk height calculator, lumens to watts converter, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
   alternates: {
     canonical: 'https://www.moderntrendsnow.store/tools',
   },
@@ -102,6 +102,15 @@ const TOOLS = [
     icon: Keyboard,
     guideLink: '/blog/mechanical-keyboard-switch-types-acoustic-dampening-thock-guide',
     guideLabel: 'Read Mechanical Switch & Thock Guide',
+  },
+  {
+    slug: '/tools/lumens-to-watts-calculator',
+    badge: 'LED Power & Desk Lux',
+    title: 'Lumens to Watts Converter & Bulb Chart',
+    desc: 'Convert brightness in lumens (450, 800, 1000, 1600 lm) into LED, CFL, halogen, and old incandescent wattage plus desk lighting lux.',
+    icon: Lightbulb,
+    guideLink: '/blog/monitor-light-bar-vs-desk-lamp-eye-strain-optical-guide',
+    guideLabel: 'Read ScreenBar vs Desk Lamp Optics Guide',
   },
 ];
 

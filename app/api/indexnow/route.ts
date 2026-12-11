@@ -19,6 +19,7 @@ const STATIC_URLS = [
   `https://${HOST}/tools/ultrawide-vs-dual-monitor-calculator`,
   `https://${HOST}/tools/steps-to-miles-calculator`,
   `https://${HOST}/tools/average-typing-speed-test`,
+  `https://${HOST}/tools/lumens-to-watts-calculator`,
   `https://${HOST}/research/2026-ergonomic-desk-standards`,
   `https://${HOST}/blog`,
   `https://${HOST}/about`,

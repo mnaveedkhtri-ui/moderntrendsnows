@@ -346,6 +346,10 @@ export default function AverageTypingSpeedPage() {
                   <ArrowRight className="h-3 w-3" />
                   <span>Walking Pad Typing Speed &amp; Standing Desk Guide</span>
                 </Link>
+                <Link href="/tools/lumens-to-watts-calculator" className="text-amber-300 hover:underline inline-flex items-center gap-1.5">
+                  <ArrowRight className="h-3 w-3" />
+                  <span>Lumens to Watts &amp; Desk Lux Calculator</span>
+                </Link>
               </div>
             </div>
           </div>

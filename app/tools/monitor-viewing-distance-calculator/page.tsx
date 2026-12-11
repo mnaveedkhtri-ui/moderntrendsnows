@@ -174,6 +174,10 @@ export default function MonitorDistanceToolPage() {
                   <Calculator className="h-3 w-3" />
                   <span>Desk Width &amp; XXL Mat Fit Planner</span>
                 </Link>
+                <Link href="/tools/lumens-to-watts-calculator" className="text-cyan-300 hover:underline inline-flex items-center gap-1">
+                  <Calculator className="h-3 w-3" />
+                  <span>Lumens to Watts &amp; Desk Lux Calculator</span>
+                </Link>
               </div>
             </div>
 
