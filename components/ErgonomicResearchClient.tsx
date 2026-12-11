@@ -127,7 +127,11 @@ export default function ErgonomicResearchClient() {
           </tbody>
         </table>
         <div className="pt-4 text-xs text-slate-400">
-          Need millimeter monitor viewing distance or cable slack modeling? Open our full{' '}
+          Need millimeter monitor viewing distance, cable slack modeling, or{' '}
+          <Link href="/tools/steps-to-miles-calculator" className="text-emerald-300 underline font-semibold">
+            10,000 steps to miles walking pad burn
+          </Link>
+          ? Open our full{' '}
           <Link href="/tools" className="text-amber-400 underline font-semibold">
             Workspace Engineering Calculators
           </Link>

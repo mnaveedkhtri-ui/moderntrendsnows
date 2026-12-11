@@ -135,6 +135,12 @@ export default function ErgonomicDeskStandardsResearchPage() {
               >
                 Open Interactive Calculator
               </Link>
+              <Link
+                href="/tools/steps-to-miles-calculator"
+                className="rounded-xl border border-emerald-400/30 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-300 px-4 py-2.5 transition"
+              >
+                10,000 Steps to Miles Tool
+              </Link>
             </div>
           </div>
 

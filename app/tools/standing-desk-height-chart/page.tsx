@@ -218,6 +218,10 @@ export default function StandingDeskHeightChartPage() {
                   <span>Standing Desk + Walking Pad Height Guide (+4–6&quot;)</span>
                   <ArrowRight className="h-3 w-3" />
                 </Link>
+                <Link href="/tools/steps-to-miles-calculator" className="text-emerald-300 hover:underline inline-flex items-center gap-1 font-bold">
+                  <span>10,000 Steps to Miles &amp; Walking Pad Burn Calculator</span>
+                  <ArrowRight className="h-3 w-3" />
+                </Link>
                 <Link href="/tools/ultrawide-vs-dual-monitor-calculator" className="hover:underline inline-flex items-center gap-1">
                   <span>34&quot; Ultrawide vs Dual 27&quot; Size Calculator</span>
                   <ArrowRight className="h-3 w-3" />
