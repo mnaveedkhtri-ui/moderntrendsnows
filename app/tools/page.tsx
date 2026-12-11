@@ -3,12 +3,12 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Ergonomic Desk Calculators & Setup Tools (2026)',
+  title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
   description:
-    'Free ISO 9241-5 desk height calculator, standing desk height chart, chair footrest lift tool, monitor PPI distance, and cable slack calculators.',
+    'Free ISO 9241-5 desk height calculator, 10,000 steps to miles & calorie converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
   alternates: {
     canonical: 'https://www.moderntrendsnow.store/tools',
   },
@@ -84,6 +84,15 @@ const TOOLS = [
     icon: Ruler,
     guideLink: '/research/2026-ergonomic-desk-standards',
     guideLabel: 'Inspect 2026 Open Ergonomics Dataset',
+  },
+  {
+    slug: '/tools/steps-to-miles-calculator',
+    badge: '10,000 Steps & Walking Pad',
+    title: 'Steps to Miles, Walking Time & Calorie Calculator',
+    desc: 'Convert 10,000 steps to exact miles, km, walking duration, and MET calories burned by height, stride length, body weight, and walking pad speed.',
+    icon: Footprints,
+    guideLink: '/blog/standing-desk-height-with-walking-pad-setup-guide',
+    guideLabel: 'Read Walking Pad + Desk Setup Guide',
   },
 ];
 

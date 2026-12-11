@@ -14,6 +14,7 @@ import DeskHeightCalculatorWidget from '../../../components/DeskHeightCalculator
 import MonitorDistanceCalculatorWidget from '../../../components/MonitorDistanceCalculatorWidget';
 import DeskMatFitCalculatorWidget from '../../../components/DeskMatFitCalculatorWidget';
 import ChairFootrestCalculatorWidget from '../../../components/ChairFootrestCalculatorWidget';
+import StepsToMilesCalculatorWidget from '../../../components/StepsToMilesCalculatorWidget';
 import {
   Clock,
   Calendar,
@@ -504,6 +505,8 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 {post.slug === 'mechanical-keyboard-switch-types-acoustic-dampening-thock-guide' && <DeskMatFitCalculatorWidget />}
                 {post.slug === 'office-chair-with-footrest-ergonomic-guide' && <ChairFootrestCalculatorWidget />}
                 {(post.slug === 'standing-desk-cable-management-tray-guide' || post.slug === 'under-desk-cable-management-steel-tray-vs-mesh-raceway-guide') && <CableSlackCalculator />}
+                {(post.slug === 'standing-desk-height-with-walking-pad-setup-guide' ||
+                  post.slug === 'can-you-run-on-a-walking-pad-speed-motor-guide') && <StepsToMilesCalculatorWidget />}
                 {post.slug === 'leather-vs-suede-desk-mat-material-comparison-guide' && <MaterialQuizSelector />}
 
                 {/* Editorial Testing & E-E-A-T Rigor Badge */}
@@ -741,7 +744,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                         href="/tools"
                         className="inline-flex items-center gap-1 text-xs font-mono font-bold text-emerald-300 hover:text-emerald-200"
                       >
-                        <span>Open All 7 Desk Calculators</span>
+                        <span>Open All 8 Desk Calculators</span>
                         <ArrowRight className="h-3 w-3" />
                       </Link>
                     </div>
