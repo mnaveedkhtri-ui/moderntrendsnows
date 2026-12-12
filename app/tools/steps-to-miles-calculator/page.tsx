@@ -99,6 +99,10 @@ const FAQS = [
     q: 'How do I measure my personal step length manually?',
     a: 'Walk a known 50-foot or 100-foot distance at your normal pace while counting total steps. Divide total inches (e.g., 1,200 inches for 100 ft) by your step count to find exact personal step length, then toggle Custom Stride inside the calculator above.',
   },
+  {
+    q: 'How many city blocks is 10,000 steps?',
+    a: 'Using the standard 20 short city blocks per mile grid, 10,000 steps equals roughly 80 to 100 city blocks (averaging ~90 blocks at 4.5 miles). In suburban neighborhoods with longer 12-blocks-per-mile streets, 10k steps covers around 50 to 58 blocks.',
+  },
 ];
 
 export default function StepsToMilesCalculatorPage() {
@@ -209,9 +213,9 @@ export default function StepsToMilesCalculatorPage() {
                 Quick Answer: How Far &amp; How Long Is 10,000 Steps?
               </strong>
               For most adults, <strong className="text-white">10,000 steps equals 4.0 to 5.0 miles (6.4 to 8.0 km)</strong>—averaging{' '}
-              <strong className="text-white">~4.5 miles (7.2 km)</strong> at roughly 2,200 steps per mile. Walking 10,000 steps takes{' '}
-              <strong className="text-white">1 hr 40 min–1 hr 50 min</strong> at a moderate 2.5 mph pace (<strong className="text-white">1 hr 18 min</strong> brisk at 3.5 mph) and burns{' '}
-              <strong className="text-white">300–500 calories</strong>.
+              <strong className="text-white">~4.5 miles (7.2 km or ~90 city blocks)</strong> at roughly 2,200 steps per mile. Walking 10,000 steps takes{' '}
+              <strong className="text-white">1 hr 40 min to 1 hr 50 min</strong> at a moderate 2.5 mph pace (<strong className="text-white">1 hr 18 min</strong> brisk at 3.5 mph) and burns{' '}
+              <strong className="text-white">300 to 500 calories</strong>.
             </div>
           </div>
 

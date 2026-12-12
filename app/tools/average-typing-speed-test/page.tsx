@@ -101,7 +101,11 @@ const FAQS = [
   },
   {
     q: 'Can you keep your normal typing speed while walking on a walking pad?',
-    a: 'Yes—if you keep your under-desk walking pad between 1.0 and 1.8 mph and raise your standing desk +4 to +6 inches to restore a neutral 90-degree forearm angle, most workers retain 90%–95% of their seated WPM.',
+    a: 'Yes, if you keep your under-desk walking pad between 1.0 and 1.8 mph and raise your standing desk +4 to +6 inches to restore a neutral 90-degree forearm angle, most workers retain 90% to 95% of their seated WPM.',
+  },
+  {
+    q: 'What does the typing speed bell curve look like?',
+    a: 'Adult typing speeds follow a classic right-skewed bell curve peaking around 38 to 45 WPM (roughly 40% of all people cluster in this middle band). About 25% score under 35 WPM, roughly 25% reach 55 to 74 WPM, 9% sustain 75 to 95 WPM, and only the top 1% type over 100 WPM.',
   },
 ];
 
@@ -211,7 +215,7 @@ export default function AverageTypingSpeedPage() {
               <span>Direct Answer: What Is the Average Typing Speed?</span>
             </div>
             <p className="text-sm sm:text-base text-slate-200 leading-relaxed font-light">
-              The global <strong className="text-white">average typing speed is 40 words per minute (WPM)</strong>—roughly 200 characters per minute at 92% accuracy. A <strong className="text-emerald-300">good typing speed</strong> for remote office work and jobs is <strong className="text-emerald-300">55 to 70 WPM</strong>, while programmers and fast touch-typists typically sustain <strong className="text-amber-300">75 to 95+ WPM</strong>.
+              The global <strong className="text-white">average typing speed is 40 words per minute (WPM)</strong>, or roughly 200 characters per minute at 92% accuracy. A <strong className="text-emerald-300">good typing speed</strong> for remote office work and jobs is <strong className="text-emerald-300">55 to 70 WPM</strong>, while programmers and fast touch-typists typically sustain <strong className="text-amber-300">75 to 95+ WPM</strong>.
             </p>
           </div>
 
@@ -265,6 +269,36 @@ export default function AverageTypingSpeedPage() {
                   ))}
                 </tbody>
               </table>
+            </div>
+          </div>
+
+          {/* Typing Speed Bell Curve Distribution (Percentiles) */}
+          <div className="rounded-2xl border border-white/10 bg-[#0c0f18] p-6 sm:p-8 space-y-4">
+            <h2 className="text-xl sm:text-2xl font-black text-white">
+              2026 Typing Speed Bell Curve Distribution (Where Most People Fall)
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-400 font-light">
+              Typing speeds form a right-skewed normal bell curve centered right around 40 WPM, with a long tail of fast touch-typists above 75 WPM:
+            </p>
+            <div className="space-y-3 pt-1">
+              {[
+                { band: 'Under 25 WPM (Hunt & Peck)', pct: '8%', bar: 'w-[18%] bg-slate-500' },
+                { band: '25 to 34 WPM (Casual Beginner)', pct: '17%', bar: 'w-[38%] bg-cyan-500/60' },
+                { band: '35 to 50 WPM (Bell Curve Peak / 40 WPM Median)', pct: '40%', bar: 'w-[85%] bg-amber-400' },
+                { band: '51 to 74 WPM (Office & Remote Writers)', pct: '25%', bar: 'w-[56%] bg-emerald-400/80' },
+                { band: '75 to 99 WPM (Developers & Fast Touch-Typists)', pct: '9%', bar: 'w-[22%] bg-emerald-400' },
+                { band: '100+ WPM (Elite Top 1% Speed Typists)', pct: '1%', bar: 'w-[6%] bg-cyan-300' },
+              ].map((b) => (
+                <div key={b.band} className="space-y-1 text-xs font-mono">
+                  <div className="flex justify-between text-slate-300">
+                    <span>{b.band}</span>
+                    <strong className="text-white">{b.pct} of typists</strong>
+                  </div>
+                  <div className="h-2.5 w-full rounded-full bg-[#07090f] overflow-hidden border border-white/10">
+                    <div className={`h-full rounded-full ${b.bar}`} />
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
 

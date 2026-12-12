@@ -15,7 +15,7 @@ const BULB_EFFICACY: Record<BulbKey, { label: string; lmPerWatt: number; lifespa
   incandescent: { label: 'Old Incandescent (13.3 lm/W)', lmPerWatt: 13.33, lifespanHrs: '1,000 hrs' },
 };
 
-const LUMEN_PRESETS = [300, 450, 500, 800, 1000, 1100, 1500, 1600, 2000, 3000];
+const LUMEN_PRESETS = [150, 300, 450, 500, 800, 850, 1000, 1100, 1500, 1600, 2000, 3000];
 
 const ZONES = [
   { id: 'desk', label: 'Desk Task Zone (12 sq ft / 1.1 m2)', areaM2: 1.11, targetNote: 'IES RP-1 target for keyboard & notes is 300 to 500 Lux.' },

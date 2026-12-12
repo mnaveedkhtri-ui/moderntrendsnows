@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 };
 
 const CONVERSION_ROWS = [
+  { lm: '150 lumens', led: '1.8 - 2 W', cfl: '2.5 W', hal: '7.5 W', inc: '10 - 15 W', fit: 'Low accent strips, cabinet and night glow' },
   { lm: '200 lumens', led: '2 - 3 W', cfl: '3 - 4 W', hal: '10 W', inc: '15 W', fit: 'Nightlights, small bias glow' },
   { lm: '300 lumens', led: '3.5 - 4 W', cfl: '5 W', hal: '15 W', inc: '22 - 25 W', fit: 'Monitor backlighting, decorative lamps' },
   { lm: '450 lumens', led: '5 - 6 W', cfl: '7 - 8 W', hal: '22 - 25 W', inc: '40 W', fit: 'ScreenBar light bars, bedside sconces' },
@@ -67,6 +68,7 @@ const CONVERSION_ROWS = [
   { lm: '600 lumens', led: '7 W', cfl: '10 W', hal: '30 W', inc: '45 - 50 W', fit: 'Compact study desks, vanity accents' },
   { lm: '750 - 760 lumens', led: '9 W', cfl: '12 - 13 W', hal: '38 W', inc: '55 - 60 W', fit: 'Pendant lamps, warm office lamps' },
   { lm: '800 lumens', led: '9 - 10 W', cfl: '13 - 14 W', hal: '40 - 43 W', inc: '60 W (Standard)', fit: 'Everyday table lamps and ceiling fixtures' },
+  { lm: '850 lumens', led: '10 W', cfl: '14 W', hal: '42 - 45 W', inc: '65 W', fit: 'Flood BR30 cans, bright desk floor lamps' },
   { lm: '900 lumens', led: '10.5 - 11 W', cfl: '15 W', hal: '45 W', inc: '65 - 70 W', fit: 'Recessed downlights, kitchen corners' },
   { lm: '1,000 - 1,100 lumens', led: '12 - 13 W', cfl: '17 - 18 W', hal: '50 - 55 W', inc: '75 W', fit: 'Bright home offices, workbenches' },
   { lm: '1,200 lumens', led: '14 W', cfl: '20 W', hal: '60 W', inc: '85 - 90 W', fit: 'Large dual-monitor room ceiling light' },

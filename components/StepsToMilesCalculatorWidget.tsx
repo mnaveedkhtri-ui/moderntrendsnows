@@ -342,7 +342,9 @@ export default function StepsToMilesCalculatorWidget() {
           <div className="text-2xl sm:text-3xl font-black text-white font-mono">
             {miles.toFixed(2)} <span className="text-sm text-emerald-300">mi</span>
           </div>
-          <div className="text-xs font-mono text-slate-300 mt-0.5">{km.toFixed(2)} kilometers</div>
+          <div className="text-xs font-mono text-slate-300 mt-0.5">
+            {km.toFixed(2)} km &bull; ~{Math.round(miles * 20).toLocaleString()} city blocks
+          </div>
         </div>
 
         <div className="p-4 rounded-2xl bg-cyan-500/10 border border-cyan-400/35">

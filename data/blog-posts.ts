@@ -1994,8 +1994,8 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "how-to-lubricate-and-oil-a-walking-pad-guide",
     "title": "How to Lubricate & Oil a Walking Pad (30-Hour Rule, 100% Silicone & Exact Steps)",
-    "metaTitle": "How to Lubricate a Walking Pad (Exact Oil & Steps Guide)",
-    "metaDescription": "Step-by-step guide on how to lubricate & oil a walking pad safely. Exact 5–10 mL 100% silicone oil rule, 30-hour finger test, no-WD-40 warning & belt slip fix.",
+    "metaTitle": "Where & How to Oil a Walking Pad (Exact Spots + 30-Hr Rule)",
+    "metaDescription": "Exact spots where to oil a walking pad and when to lubricate (every 30 to 40 walking hours). Apply 5 to 10 mL 100% silicone oil cleanly without belt slip or WD-40 damage.",
     "category": "Workspace Architecture",
     "tagline": "Complete walking pad belt maintenance protocol: exact polydimethylsiloxane oil volume, finger-dryness check frequency, and preventing costly E02 motor friction burnouts.",
     "publishedDate": "2026-12-10",
@@ -2008,12 +2008,12 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     "coverImage": "https://www.moderntrendsnow.store/blog/how-to-lubricate-walking-pad-hero.jpg",
     "coverImageAlt": "Matte black walking pad deck with belt edge lifted beside an unbranded bottle of 100 percent pure silicone treadmill lubricant and microfiber cloth",
-    "aiOverviewSnippet": "To lubricate a walking pad safely, turn off and unplug the unit, run a finger test under the center of the belt, and apply 5 to 10 mL of 100% pure silicone treadmill oil in a thin zig-zag along the middle deck using an applicator tube. Plug it in and run the belt empty at 1.5 mph for 3 minutes. Never use WD-40 or cooking oil.",
+    "aiOverviewSnippet": "Apply 100% pure silicone oil directly onto the wooden running deck underneath the center third of the walking pad belt (4 to 5 inches in from each edge where heels land), or pour through a built-in front rail fill port. Lubricate every 30 to 40 hours of walking using 5 to 10 mL, then run the belt empty at 1.5 mph for 3 minutes.",
     "focusKeywords": [
       "how to lubricate a walking pad",
-      "how to lubricate walking pad",
+      "where to oil walking pad",
+      "when to lubricate walking pad",
       "how to oil a walking pad",
-      "how to oil walking pad",
       "best oil for walking pad silicone lubricant"
     ],
     "inArticleImages": [
