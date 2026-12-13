@@ -8,7 +8,7 @@ import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Cross
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
   description:
-    'Free ISO 9241-5 desk height calculator, lumens to watts converter, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
+    'Free ISO 9241-5 desk height calculator, eDPI mouse sensitivity & cm/360 converter, lumens to watts converter, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
   alternates: {
     canonical: 'https://www.moderntrendsnow.store/tools',
   },

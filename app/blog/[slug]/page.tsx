@@ -157,6 +157,10 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       { name: 'Standing desk', uri: 'https://www.wikidata.org/wiki/Q3416733' },
       { name: 'Ergonomics', uri: 'https://www.wikidata.org/wiki/Q1750812' },
     ],
+    'how-to-clean-desk-mat-and-mousepad-guide': [
+      { name: 'Computer mouse', uri: 'https://www.wikidata.org/wiki/Q7987' },
+      { name: 'Ergonomics', uri: 'https://www.wikidata.org/wiki/Q1750812' },
+    ],
   };
 
   const topicEntities = WIKIDATA_TOPICS[post.slug] || [

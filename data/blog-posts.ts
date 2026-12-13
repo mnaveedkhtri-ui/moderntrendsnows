@@ -2253,9 +2253,9 @@ export const BLOG_POSTS: BlogPost[] = [
         "verdict": "Zero-fray dual-zone pad that wipes clean in seconds and keeps wrist sweep smooth."
       },
       {
-        "productId": "ergonomic-vertical-wireless-mouse",
-        "badge": "Optical Sensor Match",
-        "verdict": "Low-friction PTFE skates perform noticeably faster once skin oils are washed off your pad."
+        "productId": "brushless-air-duster",
+        "badge": "Dry Pre-Clean",
+        "verdict": "Clears crumbs and dust out of wool felt fibers and stitching before any damp wipe."
       },
       {
         "productId": "cnc-low-profile-75-keyboard",
