@@ -3,7 +3,7 @@ import { BLOG_POSTS } from '../data/blog-posts';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.moderntrendsnow.store';
-  const coreUpdateDate = new Date('2026-12-11T00:00:00Z');
+  const coreUpdateDate = new Date('2026-12-13T00:00:00Z');
   const legalUpdateDate = new Date('2026-11-01T00:00:00Z');
 
   const staticPages: MetadataRoute.Sitemap = [
@@ -75,6 +75,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/tools/lumens-to-watts-calculator`,
+      lastModified: coreUpdateDate,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
+      url: `${baseUrl}/tools/edpi-calculator`,
       lastModified: coreUpdateDate,
       changeFrequency: 'weekly',
       priority: 0.95,

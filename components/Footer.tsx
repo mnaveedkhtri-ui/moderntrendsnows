@@ -52,7 +52,7 @@ export default function Footer() {
               Desk Calculators
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
-              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 10 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 11 Workspace Calculators &rarr;</Link></li>
               <li><Link href="/tools/lumens-to-watts-calculator" className="hover:text-amber-400 transition">Lumens to Watts Converter</Link></li>
               <li><Link href="/tools/average-typing-speed-test" className="hover:text-amber-400 transition">Average Typing Speed &amp; WPM Test</Link></li>
               <li><Link href="/tools/steps-to-miles-calculator" className="hover:text-amber-400 transition">10,000 Steps to Miles Calculator</Link></li>

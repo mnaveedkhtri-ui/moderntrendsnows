@@ -381,6 +381,52 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
         text: 'Wipe away any excess silicone near side rails with a microfiber cloth and vacuum lint around the front motor cowling before walking.',
       },
     ],
+  } : post.slug === 'how-to-clean-desk-mat-and-mousepad-guide' ? {
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: 'How to Deep Clean a Cloth Desk Mat and Extended Mousepad Safely',
+    description: 'Step-by-step cool water hand wash protocol to lift skin oils and dust from desk mats without warping rubber backing or peeling leather.',
+    totalTime: 'PT15M',
+    tool: [
+      { '@type': 'HowToTool', name: 'Soft microfiber cleaning cloths (2x)' },
+      { '@type': 'HowToTool', name: 'Dry cotton bath towels' },
+    ],
+    supply: [
+      { '@type': 'HowToSupply', name: 'Mild clear liquid dish soap (2 to 3 drops)' },
+      { '@type': 'HowToSupply', name: 'Cool or lukewarm water under 85 F (30 C)' },
+    ],
+    step: [
+      {
+        '@type': 'HowToStep',
+        position: 1,
+        name: 'Dry Dust and Lint Sweep First',
+        text: 'Run a sticky lint roller or dry microfiber towel across the entire mat to lift loose crumbs, dust, and hair before wetting.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 2,
+        name: 'Prepare a Cool Soapy Bath Under 85 F',
+        text: 'Lay cloth pads flat in cool or lukewarm water mixed with two drops of mild dish soap. Keep leather, wool felt, and RGB mats out of submerged water.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 3,
+        name: 'Gently Wipe With a Soft Microfiber Cloth',
+        text: 'Let soak for 10 minutes, then glide a wet microfiber cloth in gentle circles over oily mouse and wrist zones without scrubbing stitched edges.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 4,
+        name: 'Rinse Thoroughly With Cool Water',
+        text: 'Flush both sides with cool water while pressing flat until zero detergent suds remain inside the foam layer.',
+      },
+      {
+        '@type': 'HowToStep',
+        position: 5,
+        name: 'Towel Press and Air Dry Flat for 12 to 24 Hours',
+        text: 'Sandwich the mat between dry cotton towels to blot water without twisting or wringing, then air dry flat away from direct heat or sunlight.',
+      },
+    ],
   } : null;
 
   return (
@@ -753,7 +799,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                         href="/tools"
                         className="inline-flex items-center gap-1 text-xs font-mono font-bold text-emerald-300 hover:text-emerald-200"
                       >
-                        <span>Open All 10 Desk Calculators</span>
+                        <span>Open All 11 Desk Calculators</span>
                         <ArrowRight className="h-3 w-3" />
                       </Link>
                     </div>

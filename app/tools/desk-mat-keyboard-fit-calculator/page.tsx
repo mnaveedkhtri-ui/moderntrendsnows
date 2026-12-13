@@ -165,9 +165,17 @@ export default function DeskMatFitToolPage() {
                   <span>Leather vs Suede Desk Mat Material Guide</span>
                   <ArrowRight className="h-3 w-3" />
                 </Link>
+                <Link href="/blog/how-to-clean-desk-mat-and-mousepad-guide" className="text-emerald-300 hover:underline inline-flex items-center gap-1">
+                  <span>How to Clean a Desk Mat &amp; Mousepad Safely</span>
+                  <ArrowRight className="h-3 w-3" />
+                </Link>
                 <Link href="/blog/mechanical-keyboard-switch-types-acoustic-dampening-thock-guide" className="hover:underline inline-flex items-center gap-1">
                   <span>Mechanical Switch Acoustic Thock Guide</span>
                   <ArrowRight className="h-3 w-3" />
+                </Link>
+                <Link href="/tools/edpi-calculator" className="text-emerald-300 hover:underline inline-flex items-center gap-1">
+                  <Calculator className="h-3 w-3" />
+                  <span>eDPI Calculator &amp; Mouse cm/360 Desk Sweep</span>
                 </Link>
                 <Link href="/tools/ergonomic-desk-height-calculator" className="text-emerald-300 hover:underline inline-flex items-center gap-1">
                   <Calculator className="h-3 w-3" />

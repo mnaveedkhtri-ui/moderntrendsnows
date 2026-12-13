@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
@@ -111,6 +111,15 @@ const TOOLS = [
     icon: Lightbulb,
     guideLink: '/blog/monitor-light-bar-vs-desk-lamp-eye-strain-optical-guide',
     guideLabel: 'Read ScreenBar vs Desk Lamp Optics Guide',
+  },
+  {
+    slug: '/tools/edpi-calculator',
+    badge: 'Mouse eDPI & cm/360 Sweep',
+    title: 'eDPI Calculator & Mouse cm/360 Desk Converter',
+    desc: 'Compute true effective DPI (eDPI), physical cm/360 turn distance, cross-game sensitivity parity, and clear desk mat sweep width for Valorant, CS2, Overwatch 2, Apex, and Fortnite.',
+    icon: Crosshair,
+    guideLink: '/blog/how-to-clean-desk-mat-and-mousepad-guide',
+    guideLabel: 'Read How to Clean a Desk Mat & Mousepad Guide',
   },
 ];
 
