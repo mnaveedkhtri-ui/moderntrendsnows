@@ -2212,9 +2212,9 @@ export const BLOG_POSTS: BlogPost[] = [
     "updatedDate": "2026-12-13",
     "readTime": "7 min read",
     "author": {
-      "name": "Naveed Khatri",
-      "role": "Lead Ergonomics & Workspace Architect",
-      "avatar": "/brand/founder-avatar.jpg"
+      "name": "Muhammad Naveed Khatri",
+      "role": "Principal Spatial Curator & Software Architect",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
     },
     "coverImage": "https://www.moderntrendsnow.store/blog/clean-desk-mat-hero.jpg",
     "coverImageAlt": "Charcoal wool felt and cloth desk mat being gently cleaned with a dry microfiber cloth and mild soapy water",
