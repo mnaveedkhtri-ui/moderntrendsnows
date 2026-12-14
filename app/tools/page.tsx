@@ -3,12 +3,12 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
   description:
-    'Free ISO 9241-5 desk height calculator, eDPI mouse sensitivity & cm/360 converter, lumens to watts converter, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
+    'Free ISO 9241-5 desk height calculator, CPS test (mouse, spacebar, right click & keyboard), eDPI mouse sensitivity & cm/360 converter, lumens to watts converter, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
   alternates: {
     canonical: 'https://www.moderntrendsnow.store/tools',
   },
@@ -120,6 +120,15 @@ const TOOLS = [
     icon: Crosshair,
     guideLink: '/blog/how-to-clean-desk-mat-and-mousepad-guide',
     guideLabel: 'Read How to Clean a Desk Mat & Mousepad Guide',
+  },
+  {
+    slug: '/tools/cps-test',
+    badge: 'Mouse & Spacebar CPS',
+    title: 'CPS Test — Spacebar, Right Click & Keyboard Speed',
+    desc: 'Measure real clicks per second (1s, 5s, 10s, 30s, 60s) across Left Click, Right Click, Spacebar CPS, and Any Key modes with anti-repeat guard, live burst curve, and consistency telemetry.',
+    icon: MousePointerClick,
+    guideLink: '/blog/good-cps-score-benchmarks-mouse-vs-spacebar-guide',
+    guideLabel: 'Read Good CPS Score Benchmarks Guide',
   },
 ];
 

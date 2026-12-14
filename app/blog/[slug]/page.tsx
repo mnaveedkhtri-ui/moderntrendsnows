@@ -161,6 +161,11 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       { name: 'Computer mouse', uri: 'https://www.wikidata.org/wiki/Q7987' },
       { name: 'Ergonomics', uri: 'https://www.wikidata.org/wiki/Q1750812' },
     ],
+    'good-cps-score-benchmarks-mouse-vs-spacebar-guide': [
+      { name: 'Computer mouse', uri: 'https://www.wikidata.org/wiki/Q7987' },
+      { name: 'Computer keyboard', uri: 'https://www.wikidata.org/wiki/Q250' },
+      { name: 'Ergonomics', uri: 'https://www.wikidata.org/wiki/Q1750812' },
+    ],
   };
 
   const topicEntities = WIKIDATA_TOPICS[post.slug] || [

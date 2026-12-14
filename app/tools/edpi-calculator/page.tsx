@@ -289,6 +289,10 @@ export default function EdpiCalculatorPage() {
                   <ArrowRight className="h-3 w-3" />
                   <span>Average Typing Speed &amp; Live 60s WPM Test</span>
                 </Link>
+                <Link href="/tools/cps-test" className="text-emerald-300 hover:underline inline-flex items-center gap-1.5">
+                  <ArrowRight className="h-3 w-3" />
+                  <span>CPS Test (Mouse, Spacebar &amp; Right Click Speed)</span>
+                </Link>
                 <Link href="/blog/leather-vs-suede-desk-mat-material-comparison-guide" className="text-slate-300 hover:underline inline-flex items-center gap-1.5">
                   <ArrowRight className="h-3 w-3" />
                   <span>Leather vs Suede Mousepad Glide Comparison</span>
