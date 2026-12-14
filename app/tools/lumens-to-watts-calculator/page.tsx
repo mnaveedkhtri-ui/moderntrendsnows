@@ -60,6 +60,7 @@ export const metadata: Metadata = {
 };
 
 const CONVERSION_ROWS = [
+  { lm: '120 lumens', led: '1.4 - 1.5 W', cfl: '2 W', hal: '6 W', inc: '10 W', fit: 'Nightlights, drawer & subtle bias LEDs' },
   { lm: '150 lumens', led: '1.8 - 2 W', cfl: '2.5 W', hal: '7.5 W', inc: '10 - 15 W', fit: 'Low accent strips, cabinet and night glow' },
   { lm: '200 lumens', led: '2 - 3 W', cfl: '3 - 4 W', hal: '10 W', inc: '15 W', fit: 'Nightlights, small bias glow' },
   { lm: '300 lumens', led: '3.5 - 4 W', cfl: '5 W', hal: '15 W', inc: '22 - 25 W', fit: 'Monitor backlighting, decorative lamps' },
@@ -70,7 +71,8 @@ const CONVERSION_ROWS = [
   { lm: '800 lumens', led: '9 - 10 W', cfl: '13 - 14 W', hal: '40 - 43 W', inc: '60 W (Standard)', fit: 'Everyday table lamps and ceiling fixtures' },
   { lm: '850 lumens', led: '10 W', cfl: '14 W', hal: '42 - 45 W', inc: '65 W', fit: 'Flood BR30 cans, bright desk floor lamps' },
   { lm: '900 lumens', led: '10.5 - 11 W', cfl: '15 W', hal: '45 W', inc: '65 - 70 W', fit: 'Recessed downlights, kitchen corners' },
-  { lm: '1,000 - 1,100 lumens', led: '12 - 13 W', cfl: '17 - 18 W', hal: '50 - 55 W', inc: '75 W', fit: 'Bright home offices, workbenches' },
+  { lm: '1,000 lumens', led: '12 W', cfl: '16 - 17 W', hal: '50 W', inc: '70 - 75 W', fit: 'Bright home offices, workbenches' },
+  { lm: '1,100 lumens', led: '13 W', cfl: '18 W', hal: '55 W', inc: '75 W (Standard)', fit: 'Standard bright kitchen & study ceilings' },
   { lm: '1,200 lumens', led: '14 W', cfl: '20 W', hal: '60 W', inc: '85 - 90 W', fit: 'Large dual-monitor room ceiling light' },
   { lm: '1,500 - 1,600 lumens', led: '17 - 19 W', cfl: '25 - 27 W', hal: '75 - 80 W', inc: '100 W', fit: 'High-ceiling studios, bright task rooms' },
   { lm: '2,000 lumens', led: '22 - 24 W', cfl: '33 W', hal: '100 W', inc: '150 W', fit: 'Garages, wide loft workspaces' },

@@ -128,6 +128,11 @@ export default function StandingDeskHeightChartPage() {
             </p>
           </div>
 
+          <div className="rounded-2xl border border-emerald-400/25 bg-emerald-500/5 p-5 text-sm text-slate-200 leading-relaxed">
+            <strong className="text-emerald-300 font-mono text-xs uppercase tracking-wider block mb-1">Standard Desk Height UK (BS EN 527 &amp; HSE DSE Quick Answer)</strong>
+            The standard fixed office <strong>desk height in the UK is 72 to 76 cm (28.3 to 30 in)</strong>, with 74 cm being the most common commercial desk height. Height-adjustable UK sit-stand desks typically range from <strong>65 cm to 125 cm</strong> to support users from 5&apos;0&quot; to 6&apos;4&quot; with knees and elbows at 90 degrees.
+          </div>
+
           {/* Complete 10-Point Height Matrix First for Instant Snippet Visibility */}
           <div className="rounded-2xl border border-white/10 bg-[#0c0f18] p-6 sm:p-8">
             <h2 className="text-xl sm:text-2xl font-black text-white mb-2">

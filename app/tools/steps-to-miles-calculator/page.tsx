@@ -103,6 +103,10 @@ const FAQS = [
     q: 'How many city blocks is 10,000 steps?',
     a: 'Using the standard 20 short city blocks per mile grid, 10,000 steps equals roughly 80 to 100 city blocks (averaging ~90 blocks at 4.5 miles). In suburban neighborhoods with longer 12-blocks-per-mile streets, 10k steps covers around 50 to 58 blocks.',
   },
+  {
+    q: 'How many miles is 8,500 steps or 26,000 steps?',
+    a: 'For an average adult (~2,200 steps per mile), 8,500 steps equals about 3.8 miles (6.1 km) and takes roughly 1 hour 15 minutes at 3 mph. Walking 26,000 steps covers roughly 11.7 miles (18.8 km), close to a half-marathon day.',
+  },
 ];
 
 export default function StepsToMilesCalculatorPage() {
