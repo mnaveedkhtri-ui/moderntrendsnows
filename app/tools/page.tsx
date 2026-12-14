@@ -124,7 +124,7 @@ const TOOLS = [
   {
     slug: '/tools/cps-test',
     badge: 'Mouse & Spacebar CPS',
-    title: 'CPS Test — Spacebar, Right Click & Keyboard Speed',
+    title: 'CPS Test: Spacebar, Right Click & Keyboard Speed',
     desc: 'Measure real clicks per second (1s, 5s, 10s, 30s, 60s) across Left Click, Right Click, Spacebar CPS, and Any Key modes with anti-repeat guard, live burst curve, and consistency telemetry.',
     icon: MousePointerClick,
     guideLink: '/blog/good-cps-score-benchmarks-mouse-vs-spacebar-guide',

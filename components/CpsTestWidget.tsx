@@ -29,7 +29,7 @@ const MODES: { id: CpsMode; label: string; short: string; hint: string; icon: 'm
     id: 'spacebar',
     label: 'Spacebar CPS',
     short: 'Spacebar',
-    hint: 'Tap your Spacebar rapidly — holding the key is blocked by our anti-repeat guard.',
+    hint: 'Tap your Spacebar rapidly. Holding the key down is blocked so every press is real.',
     icon: 'keyboard',
   },
   {
@@ -69,7 +69,7 @@ function getSkillTier(cps: number): { label: string; badge: string; note: string
     return {
       label: 'Butterfly / Elite Alt',
       badge: 'text-amber-300 border-amber-400/40 bg-amber-500/10',
-      note: 'Competitive Minecraft/rhythm tier — take short wrist breaks between bursts.',
+      note: 'Competitive rhythm tier. Shake out your wrist between short bursts.',
     };
   }
   if (cps >= 9.5) {
@@ -96,7 +96,7 @@ function getSkillTier(cps: number): { label: string; badge: string; note: string
   return {
     label: 'Warm-Up Pace',
     badge: 'text-slate-400 border-white/10 bg-white/[0.03]',
-    note: 'Ease in and tap consistently — rhythm beats tense muscles every time.',
+    note: 'Easy warm-up pace. Keep your hand loose; steady rhythm beats tense muscles.',
   };
 }
 
@@ -352,6 +352,7 @@ export default function CpsTestWidget() {
       registerClick(e.clientX, e.clientY);
     } else if (mode === 'right' && e.button === 2) {
       e.preventDefault();
+      e.stopPropagation();
       registerClick(e.clientX, e.clientY);
     }
   };
@@ -371,7 +372,7 @@ export default function CpsTestWidget() {
   const tier = getSkillTier(currentCps);
 
   const handleCopyScore = async () => {
-    const text = `My ${activeModeMeta.label} (${duration}s) score: ${currentCps.toFixed(2)} CPS (${clicks} clicks, ${tier.label}) — tested on https://www.moderntrendsnow.store/tools/cps-test`;
+    const text = `My ${activeModeMeta.label} (${duration}s) score: ${currentCps.toFixed(2)} CPS (${clicks} clicks, ${tier.label}) on https://www.moderntrendsnow.store/tools/cps-test`;
     try {
       await navigator.clipboard.writeText(text);
       setCopied(true);
@@ -407,7 +408,10 @@ export default function CpsTestWidget() {
               <button
                 key={m.id}
                 type="button"
-                onClick={() => handleModeChange(m.id)}
+                onClick={(e) => {
+                  e.currentTarget.blur();
+                  handleModeChange(m.id);
+                }}
                 className={`inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-xl text-xs font-mono font-bold transition border ${
                   active
                     ? 'bg-emerald-400/15 border-emerald-400/60 text-emerald-300 shadow-[0_0_20px_rgba(52,211,153,0.15)]'
@@ -434,7 +438,10 @@ export default function CpsTestWidget() {
               <button
                 key={d}
                 type="button"
-                onClick={() => handleDurationChange(d)}
+                onClick={(e) => {
+                  e.currentTarget.blur();
+                  handleDurationChange(d);
+                }}
                 className={`px-3 py-1.5 rounded-lg text-xs font-mono font-bold transition border ${
                   active
                     ? 'bg-amber-400/15 border-amber-400/60 text-amber-300'
@@ -553,7 +560,7 @@ export default function CpsTestWidget() {
               {currentCps.toFixed(2)} <span className="text-xl text-emerald-300">CPS</span>
             </div>
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-              {clicks} clicks in {duration}s — {tier.note}
+              {clicks} clicks in {duration}s. {tier.note}
             </p>
             <div className="flex items-center justify-center gap-3 pt-1 flex-wrap">
               <button

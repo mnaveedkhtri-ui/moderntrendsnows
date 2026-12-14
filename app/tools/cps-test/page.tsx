@@ -19,7 +19,7 @@ const PAGE_URL = 'https://www.moderntrendsnow.store/tools/cps-test';
 const CHART_URL = 'https://www.moderntrendsnow.store/tools/cps-test-benchmarks-2026.png';
 
 export const metadata: Metadata = {
-  title: 'CPS Test — Spacebar, Right Click & Keyboard Clicks Per Second (2026)',
+  title: 'CPS Test: Spacebar, Right Click & Keyboard Clicks Per Second (2026)',
   description:
     'Free online CPS test (clicks per second) with Spacebar CPS, Right Click CPS, Left Click Mouse, and Any Key Keyboard modes. Test 1s, 5s, 10s, 30s & 60s with anti-repeat accuracy and live burst telemetry.',
   keywords: [
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'CPS Test — Spacebar, Right Click & Keyboard (2026)',
+    title: 'CPS Test: Spacebar, Right Click & Keyboard (2026)',
     description: 'Test 1s, 5s, 10s, 30s & 60s clicks per second with real-time telemetry and anti-hold key protection.',
     images: [CHART_URL],
   },
@@ -105,7 +105,7 @@ export default function CpsTestPage() {
     '@graph': [
       {
         '@type': 'SoftwareApplication',
-        name: 'CPS Test — Mouse, Spacebar, Right Click & Keyboard Clicks Per Second',
+        name: 'CPS Test: Mouse, Spacebar, Right Click & Keyboard Clicks Per Second',
         applicationCategory: 'UtilityApplication',
         operatingSystem: 'Any (Web Browser)',
         url: PAGE_URL,
@@ -178,7 +178,7 @@ export default function CpsTestPage() {
             CPS Test: Mouse, <span className="text-emerald-300">Spacebar</span>, Right Click &amp; Keyboard
           </h1>
           <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl font-light">
-            Measure your true <strong className="text-white font-semibold">clicks per second (CPS)</strong> across four dedicated modes — Left Click, <strong className="text-white font-semibold">Spacebar CPS test</strong>, <strong className="text-white font-semibold">Right Click CPS test</strong>, and <strong className="text-white font-semibold">Any Key keyboard CPS</strong> — with 1s, 5s, 10s, 30s, and 60s timers plus real-time burst telemetry.
+            Measure your real <strong className="text-white font-semibold">clicks per second (CPS)</strong> in four clean modes: Left Click, <strong className="text-white font-semibold">Spacebar CPS test</strong>, <strong className="text-white font-semibold">Right Click CPS test</strong>, and <strong className="text-white font-semibold">Any Key keyboard CPS</strong>. Pick a 1s, 5s, 10s, 30s, or 60s timer and see your live burst curve as you tap.
           </p>
         </header>
 
@@ -265,7 +265,7 @@ export default function CpsTestPage() {
               Right Click &amp; 1 Second CPS Test
             </h2>
             <p className="text-sm text-slate-300 leading-relaxed font-light">
-              On a <strong className="text-white">right click cps test</strong>, your middle finger typically clicks 5%–10% slower than your index finger at first — pairing it with a crisp micro-switch mouse helps equalize left/right click feel. Use the <strong className="text-white">1s timer</strong> to measure raw acceleration cleanly.
+              Your middle finger shares tendon control with your ring finger, so a <strong className="text-white">right click cps test</strong> usually lands 5% to 10% below your left click score at first. A crisp micro-switch helps even them out. Use the <strong className="text-white">1s timer</strong> when you just want raw burst speed without fatigue.
             </p>
           </div>
         </section>
