@@ -52,7 +52,8 @@ export default function Footer() {
               Desk Calculators
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
-              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 12 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 13 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools/fps-calculator" className="hover:text-amber-400 transition">PC FPS Calculator</Link></li>
               <li><Link href="/tools/cps-test" className="hover:text-amber-400 transition">CPS Test (Mouse &amp; Spacebar)</Link></li>
               <li><Link href="/tools/edpi-calculator" className="hover:text-amber-400 transition">eDPI &amp; cm/360&deg; Calculator</Link></li>
               <li><Link href="/tools/lumens-to-watts-calculator" className="hover:text-amber-400 transition">Lumens to Watts Converter</Link></li>
@@ -76,6 +77,7 @@ export default function Footer() {
               <li><Link href="/blog/anker-prime-tb5-docking-station-specs-display-guide" className="hover:text-amber-400 transition">Anker Prime TB5 Guide</Link></li>
               <li><Link href="/blog/how-to-clean-desk-mat-and-mousepad-guide" className="hover:text-amber-400 transition">How to Clean a Desk Mat</Link></li>
               <li><Link href="/blog/good-cps-score-benchmarks-mouse-vs-spacebar-guide" className="hover:text-amber-400 transition">Good CPS Score Guide</Link></li>
+              <li><Link href="/blog/cable-management-box-vs-under-desk-tray-guide" className="hover:text-amber-400 transition">Cable Box vs Tray Guide</Link></li>
               <li><Link href="/tools/chair-footrest-height-calculator" className="hover:text-amber-400 transition">Chair &amp; Footrest Tool</Link></li>
               <li><Link href="/tools/monitor-viewing-distance-calculator" className="hover:text-amber-400 transition">Monitor Distance Tool</Link></li>
             </ul>

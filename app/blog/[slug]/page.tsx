@@ -166,6 +166,11 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       { name: 'Computer keyboard', uri: 'https://www.wikidata.org/wiki/Q250' },
       { name: 'Ergonomics', uri: 'https://www.wikidata.org/wiki/Q1750812' },
     ],
+    'cable-management-box-vs-under-desk-tray-guide': [
+      { name: 'Cable management', uri: 'https://www.wikidata.org/wiki/Q3104537' },
+      { name: 'Electrical cable', uri: 'https://www.wikidata.org/wiki/Q188447' },
+      { name: 'Ergonomics', uri: 'https://www.wikidata.org/wiki/Q1750812' },
+    ],
   };
 
   const topicEntities = WIKIDATA_TOPICS[post.slug] || [

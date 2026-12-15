@@ -3,12 +3,12 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
   description:
-    'Free ISO 9241-5 desk height calculator, CPS test (mouse, spacebar, right click & keyboard), eDPI mouse sensitivity & cm/360 converter, lumens to watts converter, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
+    'Free ISO 9241-5 desk height calculator, PC FPS calculator, CPS test (mouse, spacebar, right click & keyboard), eDPI mouse sensitivity & cm/360 converter, lumens to watts converter, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
   alternates: {
     canonical: 'https://www.moderntrendsnow.store/tools',
   },
@@ -129,6 +129,15 @@ const TOOLS = [
     icon: MousePointerClick,
     guideLink: '/blog/good-cps-score-benchmarks-mouse-vs-spacebar-guide',
     guideLabel: 'Read Good CPS Score Benchmarks Guide',
+  },
+  {
+    slug: '/tools/fps-calculator',
+    badge: 'PC & Laptop FPS Ranges',
+    title: 'PC FPS Calculator & Monitor Hz Matcher',
+    desc: 'Estimate honest Low, Average, and 1% Low FPS ranges for Valorant, CS2, Fortnite, Rust, Apex, and Cyberpunk 2077 across 1080p, 1440p, and 4K with CPU/GPU bottleneck verdicts.',
+    icon: Cpu,
+    guideLink: '/blog/cable-management-box-vs-under-desk-tray-guide',
+    guideLabel: 'Read Cable Box vs Under-Desk Tray Guide',
   },
 ];
 
