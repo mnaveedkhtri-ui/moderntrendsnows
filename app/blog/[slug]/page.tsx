@@ -171,6 +171,11 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       { name: 'Electrical cable', uri: 'https://www.wikidata.org/wiki/Q188447' },
       { name: 'Ergonomics', uri: 'https://www.wikidata.org/wiki/Q1750812' },
     ],
+    'pc-cable-management-guide': [
+      { name: 'Cable management', uri: 'https://www.wikidata.org/wiki/Q3104537' },
+      { name: 'Personal computer', uri: 'https://www.wikidata.org/wiki/Q16338' },
+      { name: 'Power supply unit (computer)', uri: 'https://www.wikidata.org/wiki/Q212016' },
+    ],
   };
 
   const topicEntities = WIKIDATA_TOPICS[post.slug] || [
