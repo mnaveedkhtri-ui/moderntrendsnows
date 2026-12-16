@@ -3,12 +3,12 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
   description:
-    'Free ISO 9241-5 desk height calculator, PC FPS calculator, CPS test (mouse, spacebar, right click & keyboard), eDPI mouse sensitivity & cm/360 converter, lumens to watts converter, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
+    'Free ISO 9241-5 desk height calculator, VRAM calculator (AI LLM & gaming), PC FPS calculator, CPS test (mouse, spacebar, right click & keyboard), eDPI mouse sensitivity & cm/360 converter, lumens to watts converter, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
   alternates: {
     canonical: 'https://www.moderntrendsnow.store/tools',
   },
@@ -138,6 +138,15 @@ const TOOLS = [
     icon: Cpu,
     guideLink: '/blog/cable-management-box-vs-under-desk-tray-guide',
     guideLabel: 'Read Cable Box vs Under-Desk Tray Guide',
+  },
+  {
+    slug: '/tools/vram-calculator',
+    badge: 'Local AI + Gaming VRAM',
+    title: 'VRAM Calculator & Windows 11 GPU Checker',
+    desc: 'Calculate exact GPU memory needed for DeepSeek R1 14B, Llama, Qwen, and 4K gaming, compare RTX 5090, 5080, 5070, and 4090 specs, and detect your browser GPU.',
+    icon: HardDrive,
+    guideLink: '/blog/pc-cable-management-guide',
+    guideLabel: 'Read PC Cable Management Guide',
   },
 ];
 

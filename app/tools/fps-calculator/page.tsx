@@ -305,6 +305,18 @@ export default function FpsCalculatorPage() {
               </div>
             </Link>
             <Link
+              href="/tools/vram-calculator"
+              className="group rounded-2xl border border-emerald-400/25 bg-emerald-500/[0.04] p-5 hover:border-emerald-400/60 transition"
+            >
+              <div className="text-[10px] font-mono uppercase text-emerald-300 mb-1">Tool #14</div>
+              <div className="font-bold text-white text-sm sm:text-base mb-1 group-hover:text-emerald-300 transition">
+                VRAM Calculator (AI LLM &amp; 4K Gaming)
+              </div>
+              <div className="text-xs text-slate-400 inline-flex items-center gap-1">
+                Check 12 GB vs 16 GB vs 24 GB fit <ArrowRight className="h-3.5 w-3.5" />
+              </div>
+            </Link>
+            <Link
               href="/blog/cable-management-box-vs-under-desk-tray-guide"
               className="group rounded-2xl border border-amber-400/25 bg-amber-500/[0.04] p-5 hover:border-amber-400/60 transition"
             >
