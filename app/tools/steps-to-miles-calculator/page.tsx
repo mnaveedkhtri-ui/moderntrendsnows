@@ -19,9 +19,9 @@ const PAGE_URL = 'https://www.moderntrendsnow.store/tools/steps-to-miles-calcula
 const OG_IMAGE = 'https://www.moderntrendsnow.store/tools/steps-to-miles-chart-2026.png';
 
 export const metadata: Metadata = {
-  title: '10,000 Steps to Miles, Time & Calories Calculator (2026)',
+  title: '10,000 Steps to Miles Calculator (4.0-5.0 Mi, Time & Calories)',
   description:
-    'Convert 10,000 steps (or any step goal) into exact miles, km, walking time, and calories burned by height, stride length, and walking pad speed (mph/kmh).',
+    'How many miles is 10,000 steps? Convert 8.5k, 10k, 17,300, or 26k steps into exact miles, km, city blocks, walking time, and calories by height & gender.',
   alternates: {
     canonical: PAGE_URL,
   },
@@ -104,8 +104,8 @@ const FAQS = [
     a: 'Using the standard 20 short city blocks per mile grid, 10,000 steps equals roughly 80 to 100 city blocks (averaging ~90 blocks at 4.5 miles). In suburban neighborhoods with longer 12-blocks-per-mile streets, 10k steps covers around 50 to 58 blocks.',
   },
   {
-    q: 'How many miles is 8,500 steps or 26,000 steps?',
-    a: 'For an average adult (~2,200 steps per mile), 8,500 steps equals about 3.8 miles (6.1 km) and takes roughly 1 hour 15 minutes at 3 mph. Walking 26,000 steps covers roughly 11.7 miles (18.8 km), close to a half-marathon day.',
+    q: 'How many miles is 8,500 steps, 17,300 steps, or 26,000 steps?',
+    a: 'For an average adult (~2,200 steps per mile), 8,500 steps equals about 3.8 miles (6.1 km), 17,300 steps equals roughly 7.8 miles (12.6 km), and 26,000 steps covers roughly 11.7 miles (18.8 km), close to a half-marathon day.',
   },
 ];
 

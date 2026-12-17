@@ -19,9 +19,9 @@ const PAGE_URL = 'https://www.moderntrendsnow.store/tools/average-typing-speed-t
 const CHART_URL = 'https://www.moderntrendsnow.store/tools/average-typing-speed-chart-2026.png';
 
 export const metadata: Metadata = {
-  title: 'Average Typing Speed in 2026 (WPM Chart + Live Typing Test)',
+  title: 'Average Typing Speed Chart (40 WPM) + Free 60s WPM Test',
   description:
-    'What is the average typing speed? Global average is 40 WPM (200 CPM), while a good job typing speed is 55–70 WPM. Take our live 30s/60s WPM test and check age, coder & keyboard benchmarks.',
+    'Is 34, 40, or 54 WPM fast? Check the 2026 adult typing speed chart (40 WPM avg, 55-70 WPM good) and take our live 30s/60s WPM test.',
   keywords: [
     'average typing speed',
     'what is the average typing speed',
@@ -106,6 +106,10 @@ const FAQS = [
   {
     q: 'What does the typing speed bell curve look like?',
     a: 'Adult typing speeds follow a classic right-skewed bell curve peaking around 38 to 45 WPM (roughly 40% of all people cluster in this middle band). About 25% score under 35 WPM, roughly 25% reach 55 to 74 WPM, 9% sustain 75 to 95 WPM, and only the top 1% type over 100 WPM.',
+  },
+  {
+    q: 'Is 34 WPM or 54 WPM a good typing speed?',
+    a: '34 WPM sits just below the 40 WPM adult average (typical for two-finger or casual typists), while 54 WPM is faster than roughly 65% of computer users and is solid for everyday office work and remote roles.',
   },
 ];
 

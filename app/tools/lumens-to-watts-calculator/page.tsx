@@ -19,9 +19,9 @@ const PAGE_URL = 'https://www.moderntrendsnow.store/tools/lumens-to-watts-calcul
 const CHART_URL = 'https://www.moderntrendsnow.store/tools/lumens-to-watts-chart-2026.png';
 
 export const metadata: Metadata = {
-  title: 'Lumens to Watts Converter & Chart (800, 1000, 1600 Lumens)',
+  title: 'Lumens to Watts Converter (800lm = 9.5W LED, 1000, 1600 Chart)',
   description:
-    'Convert lumens to watts for LED, CFL, halogen, and old incandescent bulbs. Includes exact answers for 800, 450, 1000, 1100, and 1600 lumens plus an interactive desk lux estimator.',
+    'Instant lumens to watts conversion for LED, CFL, halogen, and old bulbs. Exact wattage for 65, 120, 480, 800, 806, 1000, 1055, and 1600 lumens plus desk lux.',
   keywords: [
     'lumens to watts',
     '800 lumens to watts',
@@ -60,20 +60,23 @@ export const metadata: Metadata = {
 };
 
 const CONVERSION_ROWS = [
+  { lm: '65 lumens', led: '0.8 W', cfl: '1 W', hal: '3.5 W', inc: '5 - 7 W', fit: 'Tiny indicator LEDs, nightlight glow' },
   { lm: '120 lumens', led: '1.4 - 1.5 W', cfl: '2 W', hal: '6 W', inc: '10 W', fit: 'Nightlights, drawer & subtle bias LEDs' },
   { lm: '150 lumens', led: '1.8 - 2 W', cfl: '2.5 W', hal: '7.5 W', inc: '10 - 15 W', fit: 'Low accent strips, cabinet and night glow' },
   { lm: '200 lumens', led: '2 - 3 W', cfl: '3 - 4 W', hal: '10 W', inc: '15 W', fit: 'Nightlights, small bias glow' },
   { lm: '300 lumens', led: '3.5 - 4 W', cfl: '5 W', hal: '15 W', inc: '22 - 25 W', fit: 'Monitor backlighting, decorative lamps' },
   { lm: '450 lumens', led: '5 - 6 W', cfl: '7 - 8 W', hal: '22 - 25 W', inc: '40 W', fit: 'ScreenBar light bars, bedside sconces' },
+  { lm: '480 lumens', led: '5.5 - 6 W', cfl: '8 W', hal: '24 W', inc: '40 W', fit: 'UK/EU 40W equivalent warm LED bulbs' },
   { lm: '500 lumens', led: '6 W', cfl: '8 - 9 W', hal: '25 W', inc: '40 - 45 W', fit: 'Focused keyboard and notebook reading' },
   { lm: '600 lumens', led: '7 W', cfl: '10 W', hal: '30 W', inc: '45 - 50 W', fit: 'Compact study desks, vanity accents' },
   { lm: '750 - 760 lumens', led: '9 W', cfl: '12 - 13 W', hal: '38 W', inc: '55 - 60 W', fit: 'Pendant lamps, warm office lamps' },
-  { lm: '800 lumens', led: '9 - 10 W', cfl: '13 - 14 W', hal: '40 - 43 W', inc: '60 W (Standard)', fit: 'Everyday table lamps and ceiling fixtures' },
+  { lm: '800 - 806 lumens', led: '9 - 10 W', cfl: '13 - 14 W', hal: '40 - 43 W', inc: '60 W (Standard)', fit: 'Everyday table lamps, EU/UK 60W standard' },
   { lm: '850 lumens', led: '10 W', cfl: '14 W', hal: '42 - 45 W', inc: '65 W', fit: 'Flood BR30 cans, bright desk floor lamps' },
   { lm: '900 lumens', led: '10.5 - 11 W', cfl: '15 W', hal: '45 W', inc: '65 - 70 W', fit: 'Recessed downlights, kitchen corners' },
   { lm: '1,000 lumens', led: '12 W', cfl: '16 - 17 W', hal: '50 W', inc: '70 - 75 W', fit: 'Bright home offices, workbenches' },
+  { lm: '1,055 lumens', led: '12.5 W', cfl: '17 - 18 W', hal: '53 W', inc: '75 W (EU/UK)', fit: 'Official EU/UK 75W equivalent LED' },
   { lm: '1,100 lumens', led: '13 W', cfl: '18 W', hal: '55 W', inc: '75 W (Standard)', fit: 'Standard bright kitchen & study ceilings' },
-  { lm: '1,200 lumens', led: '14 W', cfl: '20 W', hal: '60 W', inc: '85 - 90 W', fit: 'Large dual-monitor room ceiling light' },
+  { lm: '1,200 - 1,300 lumens', led: '14 - 15 W', cfl: '20 - 22 W', hal: '60 - 65 W', inc: '85 - 90 W', fit: 'Large dual-monitor room ceiling light' },
   { lm: '1,500 - 1,600 lumens', led: '17 - 19 W', cfl: '25 - 27 W', hal: '75 - 80 W', inc: '100 W', fit: 'High-ceiling studios, bright task rooms' },
   { lm: '2,000 lumens', led: '22 - 24 W', cfl: '33 W', hal: '100 W', inc: '150 W', fit: 'Garages, wide loft workspaces' },
   { lm: '3,000 lumens', led: '33 - 36 W', cfl: '50 W', hal: '150 W', inc: '200 - 225 W', fit: 'Shop lights, multi-fixture flood rooms' },

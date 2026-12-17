@@ -2204,8 +2204,8 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "how-to-clean-desk-mat-and-mousepad-guide",
     "title": "How to Clean a Desk Mat & Extended Mousepad: Cloth, Felt, Leather & Washing Machine Rules",
-    "metaTitle": "How to Clean a Desk Mat & Mousepad Safely (2026 Material Guide)",
-    "metaDescription": "Step-by-step guide on how to clean a desk mat and extended mousepad without ruining mouse glide. Covers cloth, wool felt, PU leather, RGB mats, and washing machine risks.",
+    "metaTitle": "How to Clean a Desk Mat & Mousepad (Washer & Stain Rules)",
+    "metaDescription": "Can you wash computer desk mats? Follow our 5-step soap wash and stain removal guide for cloth, wool felt, PU leather, and RGB mats without ruining mouse glide.",
     "category": "Workspace Maintenance",
     "tagline": "Restore factory mouse sensor tracking and remove skin oils without warping stitched edges or rubber bases",
     "publishedDate": "2026-12-13",
@@ -2295,6 +2295,10 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         "question": "Why does my mousepad feel slower and muddy even after wiping it?",
         "answer": "Dry wiping only pushes skin oils and humidity deeper into the micro-weave. Once oils oxidize inside the yarn around your main flick zone, static friction spikes. Only dissolving those oils in cool dish-soap water and rinsing thoroughly restores uniform glide."
+      },
+      {
+        "question": "Can you wash computer desk mats and remove tough stains?",
+        "answer": "Yes. Standard cloth computer desk mats wash cleanly by hand in cool water with 2 to 3 drops of clear liquid dish soap. For coffee or ink stains, pre-dab the spot gently with cool soapy water using a soft microfiber cloth before rinsing and air drying flat."
       },
       {
         "question": "Can I use a hair dryer or put my desk mat in the sun to dry faster?",
