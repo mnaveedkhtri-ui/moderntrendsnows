@@ -176,6 +176,11 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       { name: 'Personal computer', uri: 'https://www.wikidata.org/wiki/Q16338' },
       { name: 'Power supply unit (computer)', uri: 'https://www.wikidata.org/wiki/Q212016' },
     ],
+    'how-to-fix-mouse-double-clicking-guide': [
+      { name: 'Computer mouse', uri: 'https://www.wikidata.org/wiki/Q7987' },
+      { name: 'Switch', uri: 'https://www.wikidata.org/wiki/Q140595' },
+      { name: 'Ergonomics', uri: 'https://www.wikidata.org/wiki/Q1750812' },
+    ],
   };
 
   const topicEntities = WIKIDATA_TOPICS[post.slug] || [

@@ -81,6 +81,7 @@ export default function Footer() {
               <li><Link href="/blog/good-cps-score-benchmarks-mouse-vs-spacebar-guide" className="hover:text-amber-400 transition">Good CPS Score Guide</Link></li>
               <li><Link href="/blog/cable-management-box-vs-under-desk-tray-guide" className="hover:text-amber-400 transition">Cable Box vs Tray Guide</Link></li>
               <li><Link href="/blog/pc-cable-management-guide" className="hover:text-amber-400 transition">PC Cable Management Guide</Link></li>
+              <li><Link href="/blog/how-to-fix-mouse-double-clicking-guide" className="hover:text-amber-400 transition">Fix Mouse Double Clicking</Link></li>
               <li><Link href="/tools/chair-footrest-height-calculator" className="hover:text-amber-400 transition">Chair &amp; Footrest Tool</Link></li>
               <li><Link href="/tools/monitor-viewing-distance-calculator" className="hover:text-amber-400 transition">Monitor Distance Tool</Link></li>
             </ul>
