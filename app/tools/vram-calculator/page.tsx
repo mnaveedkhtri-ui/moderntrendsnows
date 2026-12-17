@@ -315,6 +315,18 @@ export default function VramCalculatorPage() {
               </div>
             </Link>
             <Link
+              href="/tools/bottleneck-calculator"
+              className="group rounded-2xl border border-sky-400/25 bg-sky-500/[0.04] p-5 hover:border-sky-400/60 transition"
+            >
+              <div className="text-[10px] font-mono uppercase text-sky-300 mb-1">Tool #15</div>
+              <div className="font-bold text-white text-sm sm:text-base mb-1 group-hover:text-sky-300 transition">
+                CPU &amp; GPU Bottleneck Calculator
+              </div>
+              <div className="text-xs text-slate-400 inline-flex items-center gap-1">
+                Check CPU vs GPU balance <ArrowRight className="h-3.5 w-3.5" />
+              </div>
+            </Link>
+            <Link
               href="/blog/pc-cable-management-guide"
               className="group rounded-2xl border border-amber-400/25 bg-amber-500/[0.04] p-5 hover:border-amber-400/60 transition"
             >

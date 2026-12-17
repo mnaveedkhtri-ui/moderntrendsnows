@@ -8,7 +8,7 @@ import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Cross
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
   description:
-    'Free ISO 9241-5 desk height calculator, VRAM calculator (AI LLM & gaming), PC FPS calculator, CPS test (mouse, spacebar, right click & keyboard), eDPI mouse sensitivity & cm/360 converter, lumens to watts converter, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
+    'Free ISO 9241-5 desk height calculator, CPU & GPU bottleneck calculator, VRAM calculator (AI LLM & gaming), PC FPS calculator, CPS test (mouse, spacebar, right click & keyboard), eDPI mouse sensitivity & cm/360 converter, lumens to watts converter, average typing speed WPM test, 10,000 steps to miles converter, standing desk height chart, chair footrest lift, monitor PPI, and cable slack tools.',
   alternates: {
     canonical: 'https://www.moderntrendsnow.store/tools',
   },
@@ -145,6 +145,15 @@ const TOOLS = [
     title: 'VRAM Calculator & Windows 11 GPU Checker',
     desc: 'Calculate exact GPU memory needed for DeepSeek R1 14B, Llama, Qwen, and 4K gaming, compare RTX 5090, 5080, 5070, and 4090 specs, and detect your browser GPU.',
     icon: HardDrive,
+    guideLink: '/blog/pc-cable-management-guide',
+    guideLabel: 'Read PC Cable Management Guide',
+  },
+  {
+    slug: '/tools/bottleneck-calculator',
+    badge: 'CPU + GPU Balance',
+    title: 'CPU & GPU Bottleneck Calculator (1080p-4K)',
+    desc: 'Test Ryzen 5600X, 9600X, 9800X3D, RTX 5090, 5070, and RX 9070 XT pairings with honest under-10% guidance and practical upgrade advice.',
+    icon: Cpu,
     guideLink: '/blog/pc-cable-management-guide',
     guideLabel: 'Read PC Cable Management Guide',
   },
