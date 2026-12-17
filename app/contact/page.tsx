@@ -72,8 +72,8 @@ export default function ContactPage() {
                       <Mail className="h-4 w-4 text-amber-400 shrink-0 mt-0.5" />
                       <div>
                         <div className="font-mono text-slate-400 text-[11px]">Primary Editorial Desk</div>
-                        <a href="mailto:support@moderntrendsnow.store" className="text-white hover:text-amber-300 transition font-mono">
-                          support@moderntrendsnow.store
+                        <a href="mailto:moderntrendz98@gmail.com" className="text-white hover:text-amber-300 transition font-mono">
+                          moderntrendz98@gmail.com
                         </a>
                       </div>
                     </div>
@@ -82,8 +82,8 @@ export default function ContactPage() {
                       <Mail className="h-4 w-4 text-amber-400 shrink-0 mt-0.5" />
                       <div>
                         <div className="font-mono text-slate-400 text-[11px]">Editorial &amp; Partnerships</div>
-                        <a href="mailto:support@moderntrendsnow.store" className="text-white hover:text-amber-300 transition font-mono">
-                          support@moderntrendsnow.store
+                        <a href="mailto:moderntrendz98@gmail.com" className="text-white hover:text-amber-300 transition font-mono">
+                          moderntrendz98@gmail.com
                         </a>
                       </div>
                     </div>
