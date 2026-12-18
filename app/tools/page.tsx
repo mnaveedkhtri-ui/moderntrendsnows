@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
@@ -156,6 +156,15 @@ const TOOLS = [
     icon: Cpu,
     guideLink: '/blog/pc-cable-management-guide',
     guideLabel: 'Read PC Cable Management Guide',
+  },
+  {
+    slug: '/tools/speaker-test',
+    badge: 'Left/Right + Polarity + Hz',
+    title: 'Online Speaker Test & Stereo Polarity Tester',
+    desc: 'Test left and right speaker channels, check in-phase vs out-of-phase wiring, sweep 20 Hz to 20,000 Hz bass and treble, and run a 4-point blown speaker health check.',
+    icon: Volume2,
+    guideLink: '/blog/how-to-test-speaker-with-multimeter-and-blown-voice-coil-guide',
+    guideLabel: 'Read Multimeter Speaker Test Guide',
   },
 ];
 

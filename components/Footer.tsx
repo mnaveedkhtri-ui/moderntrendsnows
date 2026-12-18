@@ -52,7 +52,8 @@ export default function Footer() {
               Desk Calculators
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
-              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 15 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 16 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools/speaker-test" className="hover:text-amber-400 transition">Online Speaker &amp; Polarity Test</Link></li>
               <li><Link href="/tools/bottleneck-calculator" className="hover:text-amber-400 transition">CPU &amp; GPU Bottleneck Tool</Link></li>
               <li><Link href="/tools/vram-calculator" className="hover:text-amber-400 transition">VRAM Calculator (AI &amp; Gaming)</Link></li>
               <li><Link href="/tools/fps-calculator" className="hover:text-amber-400 transition">PC FPS Calculator</Link></li>

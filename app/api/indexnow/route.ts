@@ -25,6 +25,7 @@ const STATIC_URLS = [
   `https://${HOST}/tools/fps-calculator`,
   `https://${HOST}/tools/vram-calculator`,
   `https://${HOST}/tools/bottleneck-calculator`,
+  `https://${HOST}/tools/speaker-test`,
   `https://${HOST}/research/2026-ergonomic-desk-standards`,
   `https://${HOST}/blog`,
   `https://${HOST}/about`,
