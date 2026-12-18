@@ -181,6 +181,11 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       { name: 'Multimeter', uri: 'https://www.wikidata.org/wiki/Q189996' },
       { name: 'Electrical impedance', uri: 'https://www.wikidata.org/wiki/Q179043' },
     ],
+    'invisible-character-discord-fortnite-roblox-ai-guide': [
+      { name: 'Unicode', uri: 'https://www.wikidata.org/wiki/Q8819' },
+      { name: 'Whitespace character', uri: 'https://www.wikidata.org/wiki/Q380876' },
+      { name: 'Zero-width space', uri: 'https://www.wikidata.org/wiki/Q1054107' },
+    ],
     'how-to-fix-mouse-double-clicking-guide': [
       { name: 'Computer mouse', uri: 'https://www.wikidata.org/wiki/Q7987' },
       { name: 'Switch', uri: 'https://www.wikidata.org/wiki/Q140595' },

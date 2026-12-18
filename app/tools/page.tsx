@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, ArrowRight, Sparkles, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
@@ -165,6 +165,15 @@ const TOOLS = [
     icon: Volume2,
     guideLink: '/blog/how-to-test-speaker-with-multimeter-and-blown-voice-coil-guide',
     guideLabel: 'Read Multimeter Speaker Test Guide',
+  },
+  {
+    slug: '/tools/invisible-character',
+    badge: 'Blank Copy + AI Detector',
+    title: 'Invisible Character Copy Paste & AI Remover',
+    desc: 'Copy blank Unicode text (U+3164, U+2800, U+200B) for Discord, Fortnite, Roblox, and Instagram bios, plus detect and strip hidden ChatGPT/AI characters.',
+    icon: Sparkles,
+    guideLink: '/blog/invisible-character-discord-fortnite-roblox-ai-guide',
+    guideLabel: 'Read Invisible Character Games & AI Guide',
   },
 ];
 
