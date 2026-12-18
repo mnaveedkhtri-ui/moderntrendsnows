@@ -59,13 +59,8 @@ export default function Footer() {
               <li><Link href="/tools/vram-calculator" className="hover:text-amber-400 transition">VRAM Calculator (AI &amp; Gaming)</Link></li>
               <li><Link href="/tools/fps-calculator" className="hover:text-amber-400 transition">PC FPS Calculator</Link></li>
               <li><Link href="/tools/cps-test" className="hover:text-amber-400 transition">CPS Test (Mouse &amp; Spacebar)</Link></li>
-              <li><Link href="/tools/edpi-calculator" className="hover:text-amber-400 transition">eDPI &amp; cm/360&deg; Calculator</Link></li>
               <li><Link href="/tools/lumens-to-watts-calculator" className="hover:text-amber-400 transition">Lumens to Watts Converter</Link></li>
-              <li><Link href="/tools/average-typing-speed-test" className="hover:text-amber-400 transition">Average Typing Speed &amp; WPM Test</Link></li>
-              <li><Link href="/tools/steps-to-miles-calculator" className="hover:text-amber-400 transition">10,000 Steps to Miles Calculator</Link></li>
-              <li><Link href="/tools/ultrawide-vs-dual-monitor-calculator" className="hover:text-amber-400 transition">34&quot; Ultrawide vs Dual 27&quot; Tool</Link></li>
-              <li><Link href="/tools/ergonomic-desk-height-calculator" className="hover:text-amber-400 transition">Ergonomic Desk Height Calculator</Link></li>
-              <li><Link href="/tools/standing-desk-height-chart" className="hover:text-amber-400 transition">Standing Desk Height Chart</Link></li>
+              <li><Link href="/tools/ergonomic-desk-height-calculator" className="hover:text-amber-400 transition">Ergonomic Desk Height Tool</Link></li>
             </ul>
           </div>
 
@@ -77,15 +72,13 @@ export default function Footer() {
             <ul className="space-y-2 text-xs text-slate-400">
               <li><Link href="/blog" className="hover:text-amber-400 transition text-white font-medium">All Field Guides</Link></li>
               <li><Link href="/research/2026-ergonomic-desk-standards" className="hover:text-amber-400 transition text-amber-300 font-medium">2026 Desk Height Dataset</Link></li>
-              <li><Link href="/blog/standing-desk-height-with-walking-pad-setup-guide" className="hover:text-amber-400 transition">Walking Pad Desk Guide</Link></li>
-              <li><Link href="/blog/anker-prime-tb5-docking-station-specs-display-guide" className="hover:text-amber-400 transition">Anker Prime TB5 Guide</Link></li>
-              <li><Link href="/blog/how-to-clean-desk-mat-and-mousepad-guide" className="hover:text-amber-400 transition">How to Clean a Desk Mat</Link></li>
-              <li><Link href="/blog/good-cps-score-benchmarks-mouse-vs-spacebar-guide" className="hover:text-amber-400 transition">Good CPS Score Guide</Link></li>
-              <li><Link href="/blog/cable-management-box-vs-under-desk-tray-guide" className="hover:text-amber-400 transition">Cable Box vs Tray Guide</Link></li>
-              <li><Link href="/blog/pc-cable-management-guide" className="hover:text-amber-400 transition">PC Cable Management Guide</Link></li>
+              <li><Link href="/blog/invisible-character-discord-fortnite-roblox-ai-guide" className="hover:text-amber-400 transition">Invisible Character Guide</Link></li>
+              <li><Link href="/blog/how-to-test-speaker-with-multimeter-and-blown-voice-coil-guide" className="hover:text-amber-400 transition">Speaker Multimeter Guide</Link></li>
               <li><Link href="/blog/how-to-fix-mouse-double-clicking-guide" className="hover:text-amber-400 transition">Fix Mouse Double Clicking</Link></li>
-              <li><Link href="/tools/chair-footrest-height-calculator" className="hover:text-amber-400 transition">Chair &amp; Footrest Tool</Link></li>
-              <li><Link href="/tools/monitor-viewing-distance-calculator" className="hover:text-amber-400 transition">Monitor Distance Tool</Link></li>
+              <li><Link href="/blog/pc-cable-management-guide" className="hover:text-amber-400 transition">PC Cable Management Guide</Link></li>
+              <li><Link href="/blog/cable-management-box-vs-under-desk-tray-guide" className="hover:text-amber-400 transition">Cable Box vs Tray Guide</Link></li>
+              <li><Link href="/blog/good-cps-score-benchmarks-mouse-vs-spacebar-guide" className="hover:text-amber-400 transition">Good CPS Score Guide</Link></li>
+              <li><Link href="/blog/how-to-clean-desk-mat-and-mousepad-guide" className="hover:text-amber-400 transition">How to Clean a Desk Mat</Link></li>
             </ul>
           </div>
 
