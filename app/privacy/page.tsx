@@ -44,7 +44,7 @@ export default function PrivacyPage() {
                 Privacy Policy &amp; Data Protection
               </h1>
               <p className="mt-2 text-xs font-mono text-slate-400">
-                Last Updated &amp; Effective Date: February 2026
+                Last Updated &amp; Effective Date: December 2026
               </p>
             </div>
 
@@ -67,7 +67,10 @@ export default function PrivacyPage() {
                   Google is a third-party vendor on our site. Google uses cookies, known as DART cookies, to serve ads to our site visitors based upon their visit to www.moderntrendsnow.store and other sites on the internet.
                 </p>
                 <p>
-                  Visitors may choose to decline the use of DART cookies by visiting the Google ad and content network Privacy Policy at the following URL: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">https://policies.google.com/technologies/ads</a>.
+                  Third-party vendors, including Google, use cookies to serve ads based on a user&apos;s prior visits to this website or other websites. Google&apos;s use of advertising cookies enables it and its partners to serve ads based on visits to Modern Trends Now and other sites on the internet.
+                </p>
+                <p>
+                  Visitors may opt out of personalized advertising by visiting Google Ads Settings at <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">https://adssettings.google.com</a>, or opt out of third-party vendor cookies for personalized advertising by visiting <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">https://www.aboutads.info/choices/</a>. You can also review Google&apos;s advertising privacy policy at <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer" className="text-amber-400 underline">https://policies.google.com/technologies/ads</a>.
                 </p>
                 <p>
                   Third-party ad servers or ad networks use technologies like cookies, JavaScript, or Web Beacons that are used in their respective advertisements and links that appear on Modern Trends Now, which are sent directly to users' browsers. They automatically receive your IP address when this occurs. These technologies are used to measure the effectiveness of their advertising campaigns and/or to personalize the advertising content that you see on websites that you visit. Note that Modern Trends Now has no access to or control over these cookies that are used by third-party advertisers.
