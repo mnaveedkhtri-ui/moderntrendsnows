@@ -49,6 +49,7 @@ export const metadata: Metadata = {
     other: {
       'p:domain_verify': 'a8d45f72fc74186b14b460995c711d27',
       'ahrefs-site-verification': 'c2a62bcde7a191be944206f0ce6119858e4b697813c317ad9ad99ab35f68838a',
+      'google-adsense-account': 'ca-pub-1496264225943663',
     },
   },
   openGraph: {
@@ -75,6 +76,13 @@ export default function RootLayout({
 
   return (
     <html lang="en" className="dark scroll-smooth">
+      <head>
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1496264225943663"
+          crossOrigin="anonymous"
+        />
+      </head>
       <body className="min-h-screen bg-[#08090d] text-slate-100 antialiased selection:bg-amber-400 selection:text-black">
         {siteSchemas.map((schema, index) => (
           <script
