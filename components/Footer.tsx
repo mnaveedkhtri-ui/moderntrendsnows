@@ -52,7 +52,8 @@ export default function Footer() {
               Desk Calculators
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
-              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 18 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 19 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools/reaction-time-test" className="hover:text-amber-400 transition">Reaction Time Test (4 Modes)</Link></li>
               <li><Link href="/tools/wattage-calculator" className="hover:text-amber-400 transition">Wattage &amp; kWh Cost Calculator</Link></li>
               <li><Link href="/tools/invisible-character" className="hover:text-amber-400 transition">Invisible Character Copy Paste</Link></li>
               <li><Link href="/tools/speaker-test" className="hover:text-amber-400 transition">Online Speaker &amp; Polarity Test</Link></li>

@@ -191,6 +191,11 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       { name: 'Kilowatt hour', uri: 'https://www.wikidata.org/wiki/Q182098' },
       { name: 'Electric power', uri: 'https://www.wikidata.org/wiki/Q27137' },
     ],
+    'ruler-drop-reaction-time-test-chart-and-human-benchmark-guide': [
+      { name: 'Reaction time', uri: 'https://www.wikidata.org/wiki/Q192903' },
+      { name: 'Millisecond', uri: 'https://www.wikidata.org/wiki/Q723733' },
+      { name: 'Human', uri: 'https://www.wikidata.org/wiki/Q5' },
+    ],
     'how-to-fix-mouse-double-clicking-guide': [
       { name: 'Computer mouse', uri: 'https://www.wikidata.org/wiki/Q7987' },
       { name: 'Switch', uri: 'https://www.wikidata.org/wiki/Q140595' },

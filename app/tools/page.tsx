@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, Timer, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
@@ -183,6 +183,15 @@ const TOOLS = [
     icon: Zap,
     guideLink: '/blog/how-to-calculate-wattage-from-volts-amps-and-appliance-chart-guide',
     guideLabel: 'Read Wattage Formula & Appliance Chart Guide',
+  },
+  {
+    slug: '/tools/reaction-time-test',
+    badge: 'Visual + F1 + Sound + Color',
+    title: 'Reaction Time Test (4-Mode Reflex Studio)',
+    desc: 'Measure millisecond reflexes across Human Benchmark Visual (Mouse/Spacebar), F1 5-Lights-Out, Auditory Sound Beep, and Color Choice modes with Ruler Drop converter.',
+    icon: Timer,
+    guideLink: '/blog/ruler-drop-reaction-time-test-chart-and-human-benchmark-guide',
+    guideLabel: 'Read Ruler Drop & Human Benchmark Chart',
   },
 ];
 
