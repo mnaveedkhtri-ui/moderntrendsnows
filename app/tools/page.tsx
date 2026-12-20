@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
@@ -174,6 +174,15 @@ const TOOLS = [
     icon: Sparkles,
     guideLink: '/blog/invisible-character-discord-fortnite-roblox-ai-guide',
     guideLabel: 'Read Invisible Character Games & AI Guide',
+  },
+  {
+    slug: '/tools/wattage-calculator',
+    badge: 'Volts/Amps + kWh + Generator',
+    title: 'Wattage Calculator (DC, AC, Cost & Load Sizing)',
+    desc: 'Convert volts and amps to watts (120V US/CA, 220V PH, 230V IE/NZ/UK/AU), calculate monthly kWh cost in 7 currencies, and size generators or solar batteries.',
+    icon: Zap,
+    guideLink: '/blog/how-to-calculate-wattage-from-volts-amps-and-appliance-chart-guide',
+    guideLabel: 'Read Wattage Formula & Appliance Chart Guide',
   },
 ];
 

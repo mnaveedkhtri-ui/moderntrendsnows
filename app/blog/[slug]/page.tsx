@@ -186,6 +186,11 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       { name: 'Whitespace character', uri: 'https://www.wikidata.org/wiki/Q380876' },
       { name: 'Zero-width space', uri: 'https://www.wikidata.org/wiki/Q1054107' },
     ],
+    'how-to-calculate-wattage-from-volts-amps-and-appliance-chart-guide': [
+      { name: 'Watt', uri: 'https://www.wikidata.org/wiki/Q25236' },
+      { name: 'Kilowatt hour', uri: 'https://www.wikidata.org/wiki/Q182098' },
+      { name: 'Electric power', uri: 'https://www.wikidata.org/wiki/Q27137' },
+    ],
     'how-to-fix-mouse-double-clicking-guide': [
       { name: 'Computer mouse', uri: 'https://www.wikidata.org/wiki/Q7987' },
       { name: 'Switch', uri: 'https://www.wikidata.org/wiki/Q140595' },
