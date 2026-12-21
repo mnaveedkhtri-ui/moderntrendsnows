@@ -196,6 +196,11 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
       { name: 'Millisecond', uri: 'https://www.wikidata.org/wiki/Q723733' },
       { name: 'Human', uri: 'https://www.wikidata.org/wiki/Q5' },
     ],
+    'how-to-reset-bluetooth-headphones-all-brands-guide': [
+      { name: 'Bluetooth', uri: 'https://www.wikidata.org/wiki/Q39531' },
+      { name: 'Headphones', uri: 'https://www.wikidata.org/wiki/Q186819' },
+      { name: 'Factory reset', uri: 'https://www.wikidata.org/wiki/Q1391378' },
+    ],
     'how-to-fix-mouse-double-clicking-guide': [
       { name: 'Computer mouse', uri: 'https://www.wikidata.org/wiki/Q7987' },
       { name: 'Switch', uri: 'https://www.wikidata.org/wiki/Q140595' },
