@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, Timer, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, Timer, QrCode, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
@@ -192,6 +192,15 @@ const TOOLS = [
     icon: Timer,
     guideLink: '/blog/ruler-drop-reaction-time-test-chart-and-human-benchmark-guide',
     guideLabel: 'Read Ruler Drop & Human Benchmark Chart',
+  },
+  {
+    slug: '/tools/qr-code-generator',
+    badge: 'Static + WhatsApp + WiFi + Logo',
+    title: 'Free Static QR Code Generator (No Expiration)',
+    desc: 'Create permanent static QR codes for URLs, WhatsApp wa.me links, WiFi auto-join cards, and vCards with center logo overlay and PNG/SVG export.',
+    icon: QrCode,
+    guideLink: '/tools/invisible-character',
+    guideLabel: 'Try Invisible Character Copy & AI Detector',
   },
 ];
 

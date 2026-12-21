@@ -29,6 +29,7 @@ const STATIC_URLS = [
   `https://${HOST}/tools/invisible-character`,
   `https://${HOST}/tools/wattage-calculator`,
   `https://${HOST}/tools/reaction-time-test`,
+  `https://${HOST}/tools/qr-code-generator`,
   `https://${HOST}/research/2026-ergonomic-desk-standards`,
   `https://${HOST}/blog`,
   `https://${HOST}/about`,
