@@ -52,7 +52,8 @@ export default function Footer() {
               Desk Calculators
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
-              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 20 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 21 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools/discord-font-generator" className="hover:text-amber-400 transition">Discord Font Generator</Link></li>
               <li><Link href="/tools/qr-code-generator" className="hover:text-amber-400 transition">Static QR Code Generator</Link></li>
               <li><Link href="/tools/reaction-time-test" className="hover:text-amber-400 transition">Reaction Time Test (4 Modes)</Link></li>
               <li><Link href="/tools/wattage-calculator" className="hover:text-amber-400 transition">Wattage &amp; kWh Cost Calculator</Link></li>
@@ -75,6 +76,7 @@ export default function Footer() {
             <ul className="space-y-2 text-xs text-slate-400">
               <li><Link href="/blog" className="hover:text-amber-400 transition text-white font-medium">All Field Guides</Link></li>
               <li><Link href="/research/2026-ergonomic-desk-standards" className="hover:text-amber-400 transition text-amber-300 font-medium">2026 Desk Height Dataset</Link></li>
+              <li><Link href="/blog/discord-fonts-text-formatting-markdown-unicode-guide" className="hover:text-amber-400 transition">Discord Fonts Guide</Link></li>
               <li><Link href="/blog/invisible-character-discord-fortnite-roblox-ai-guide" className="hover:text-amber-400 transition">Invisible Character Guide</Link></li>
               <li><Link href="/blog/how-to-test-speaker-with-multimeter-and-blown-voice-coil-guide" className="hover:text-amber-400 transition">Speaker Multimeter Guide</Link></li>
               <li><Link href="/blog/how-to-fix-mouse-double-clicking-guide" className="hover:text-amber-400 transition">Fix Mouse Double Clicking</Link></li>

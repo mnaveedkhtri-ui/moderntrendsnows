@@ -3227,8 +3227,122 @@ export const BLOG_POSTS: BlogPost[] = [
       "how-to-test-speaker-with-multimeter-and-blown-voice-coil-guide",
       "how-to-fix-mouse-double-clicking-guide",
       "pc-cable-management-guide",
-      "invisible-character-discord-fortnite-roblox-ai-guide"
+      "invisible-character-discord-fortnite-roblox-ai-guide",
+      "discord-fonts-text-formatting-markdown-unicode-guide"
     ],
     "contentHtml": "\n<section id=\"ai-overview\" class=\"mb-12\">\n  <div class=\"rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6\">\n    <span class=\"inline-block text-[11px] font-mono uppercase tracking-widest text-emerald-400 font-bold mb-2\">Direct Answer: Fastest Way to Reset Bluetooth Headphones</span>\n    <p class=\"text-slate-200 leading-relaxed m-0\">Always start by tapping <strong>Forget This Device</strong> in your phone or PC Bluetooth menu. Then hold your brand reset combo: <strong>Sony WH (Power + NC 7s)</strong>, <strong>AirPods (case button 15s)</strong>, <strong>Bose QC (USB plugged + Power/BT switch 10s)</strong>, <strong>JBL (Volume + and Volume - for 5s)</strong>, <strong>Beats (Power + Volume Down 10s)</strong>, or <strong>Generic earbuds (both pads 10-15s)</strong>. Verify both ears cleanly afterwards with our <a href=\"/tools/speaker-test\" class=\"text-emerald-300 underline font-semibold\">Online Speaker Test</a>.</p>\n  </div>\n</section>\n\n<p class=\"lead text-lg text-slate-300 leading-relaxed mb-8\">A factory reset clears corrupted pairing keys and solves 90% of wireless audio headaches: headphones refusing to connect, random drops, muffled mono call audio, or one earbud stuck silent. Use the master table below to reset almost any brand in under 30 seconds.</p>\n\n<section id=\"brand-matrix\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">10-Brand Bluetooth Headphone Factory Reset Cheat Sheet</h2>\n  <div class=\"overflow-x-auto rounded-2xl border border-white/10 bg-[#0c0f18] mb-6\">\n    <table class=\"w-full text-left border-collapse text-sm\">\n      <thead>\n        <tr class=\"border-b border-white/10 bg-white/5 text-xs font-mono uppercase text-amber-300\">\n          <th class=\"p-3.5\">Brand / Series</th>\n          <th class=\"p-3.5\">Button Combo</th>\n          <th class=\"p-3.5\">Hold Time</th>\n          <th class=\"p-3.5\">LED Confirmation</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-white/10 text-slate-300\">\n        <tr><td class=\"p-3.5 font-semibold text-white\">Sony WH-1000XM4 / XM5 / CH520</td><td class=\"p-3.5\">Power + NC / Custom (unplugged)</td><td class=\"p-3.5 font-mono text-emerald-300\">7 sec</td><td class=\"p-3.5\">Blue flashes 4 times</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Sony WF Earbuds</td><td class=\"p-3.5\">In case, lid open (or Sony App)</td><td class=\"p-3.5 font-mono text-emerald-300\">10 sec</td><td class=\"p-3.5\">Orange / Blue flash</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Apple AirPods (All Models)</td><td class=\"p-3.5\">Setup button on back of case</td><td class=\"p-3.5 font-mono text-sky-300\">15 sec</td><td class=\"p-3.5\">Amber, then White flash</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">AirPods Max</td><td class=\"p-3.5\">Noise Control + Digital Crown</td><td class=\"p-3.5 font-mono text-sky-300\">15 sec</td><td class=\"p-3.5\">Amber, then White flash</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Bose QC 35 / 45 / Ultra</td><td class=\"p-3.5\">Plug USB + Slide/Hold Power/BT</td><td class=\"p-3.5 font-mono text-amber-300\">10 sec</td><td class=\"p-3.5\">Release when unplugging</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Bose QuietComfort Earbuds</td><td class=\"p-3.5\">Case button (lid open)</td><td class=\"p-3.5 font-mono text-amber-300\">30 sec</td><td class=\"p-3.5\">Blinks White / Blue</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">JBL Tune / Live Over-Ear</td><td class=\"p-3.5\">Volume (+) + Volume (-) while ON</td><td class=\"p-3.5 font-mono text-purple-300\">5+ sec</td><td class=\"p-3.5\">Flashes purple &amp; powers off</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Beats Studio Pro / Solo</td><td class=\"p-3.5\">Power + Volume Down</td><td class=\"p-3.5 font-mono text-pink-300\">10 sec</td><td class=\"p-3.5\">LED fuel gauge flashes</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Beats Fit Pro / Studio Buds</td><td class=\"p-3.5\">Case button (lid open)</td><td class=\"p-3.5 font-mono text-pink-300\">15 sec</td><td class=\"p-3.5\">Red &amp; White alternating</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Generic / Anker / Skullcandy</td><td class=\"p-3.5\">Both earbud pads or Vol+ / Vol-</td><td class=\"p-3.5 font-mono text-rose-300\">10-15 sec</td><td class=\"p-3.5\">Dual red/white/blue blink</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <figure class=\"rounded-2xl overflow-hidden border border-white/10 bg-[#0c0f18]\">\n    <img src=\"https://www.moderntrendsnow.store/blog/bluetooth-reset-all-brands-chart.png\" alt=\"Factory reset cheat sheet table for Sony, Apple AirPods, Bose, JBL, Beats, and generic Bluetooth headphones showing exact button combos and LED colors\" width=\"1600\" height=\"900\" class=\"w-full h-auto block\" loading=\"lazy\" />\n    <figcaption class=\"px-4 py-3 text-xs font-mono text-slate-400 border-t border-white/10\">Figure 1: Quick factory reset combinations and LED confirmation signals for top wireless headphone brands.</figcaption>\n  </figure>\n</section>\n\n<section id=\"brand-steps\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">Extra Details for Tricky Models (Samsung, Anker &amp; Gaming Headsets)</h2>\n  <ul class=\"space-y-3 text-slate-300 list-disc pl-6\">\n    <li><strong class=\"text-white\">Samsung Galaxy Buds:</strong> Open the <em>Galaxy Wearable</em> app &gt; <em>Earbud settings</em> &gt; <em>Reset</em>. If they refuse to connect to the app, place both buds in the case with the lid open and hold both touchpads for 7 to 10 seconds until the case light flashes.</li>\n    <li><strong class=\"text-white\">Anker Soundcore Earbuds:</strong> Place both earbuds in the charging case with the lid open, then hold the small button on the back or bottom of the case for 10 seconds until LED indicators flash red three times.</li>\n    <li><strong class=\"text-white\">Windows 11 Bluetooth Headset Stuck in Hands-Free Mode:</strong> If music sounds tinny like a phone call after resetting, open Windows Sound Settings and disable the <em>Hands-Free AG Audio</em> output device so Windows keeps the stereo A2DP profile active.</li>\n  </ul>\n</section>\n\n<section id=\"after-reset\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">3-Step Clean Re-Pairing &amp; Instant Stereo Check</h2>\n  <ol class=\"space-y-4 text-slate-300 list-decimal pl-6 mb-6\">\n    <li><strong class=\"text-white\">Forget Old Pairing on Every Nearby Device:</strong> Remove the headset from your phone, laptop, and tablet so it does not auto-grab the wrong device mid-setup.</li>\n    <li><strong class=\"text-white\">Toggle Bluetooth Off for 10 Seconds:</strong> Turn Bluetooth off, wait 10 seconds to clear the OS cache, turn it back on, and select the freshly reset headset.</li>\n    <li><strong class=\"text-white\">Verify Left &amp; Right Channels Immediately:</strong> Open our <a href=\"/tools/speaker-test\" class=\"text-emerald-300 underline font-semibold\">Online Speaker Test</a> and click <em>Test Left Speaker</em> then <em>Test Right Speaker</em> to confirm balanced stereo output and clean polarity.</li>\n  </ol>\n  <div class=\"rounded-2xl border border-emerald-400/25 bg-[#0c0f18] p-6 space-y-3\">\n    <div class=\"text-xs font-mono uppercase tracking-wider text-emerald-300 font-bold\">Verify Your Audio Right After Resetting</div>\n    <div class=\"flex flex-wrap gap-3\">\n      <a href=\"/tools/speaker-test\" class=\"inline-flex items-center rounded-xl border border-emerald-400/30 bg-emerald-400/10 px-4 py-2 text-xs font-mono font-bold text-emerald-300 hover:bg-emerald-400/20 transition\">Open Online Speaker Test &rarr;</a>\n      <a href=\"/blog/how-to-test-speaker-with-multimeter-and-blown-voice-coil-guide\" class=\"inline-flex items-center rounded-xl border border-amber-400/30 bg-amber-400/10 px-4 py-2 text-xs font-mono font-bold text-amber-300 hover:bg-amber-400/20 transition\">Multimeter Speaker Test Guide &rarr;</a>\n    </div>\n  </div>\n</section>\n"
+  },
+  {
+    "slug": "discord-fonts-text-formatting-markdown-unicode-guide",
+    "title": "Discord Fonts & Text Formatting Guide: Bold, Italic, Gothic, Freaky & Blank Names (2026)",
+    "metaTitle": "Discord Fonts & Text Formatting Guide (Markdown + Unicode 2026)",
+    "metaDescription": "Complete 2026 Discord text formatting cheat sheet covering bold, italic, subtext (-#), spoilers, Unicode display-name fonts, UTF-16 32-char limits, screen-reader safety, and blank names.",
+    "category": "Workspace Architecture",
+    "tagline": "Everything competitors split across five pages: native Discord Markdown syntax, copy-paste Unicode fonts, UTF-16 byte limits, accessibility rules, and blank display names.",
+    "publishedDate": "2026-12-21",
+    "updatedDate": "2026-12-21",
+    "readTime": "9 min read",
+    "author": {
+      "name": "Muhammad Naveed Khatri",
+      "role": "Principal Spatial Curator & Software Architect",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+    },
+    "coverImage": "https://www.moderntrendsnow.store/blog/discord-fonts-formatting-hero-2026.jpg",
+    "coverImageAlt": "Discord Fonts and Text Formatting Guide 2026 covering Markdown syntax, Unicode fonts, and blank names",
+    "aiOverviewSnippet": "Use native Discord Markdown inside chat messages (**bold**, *italic*, __underline__, ~~strikethrough~~, ||spoiler||, # heading, -# subtext) because it stays searchable and screen-reader accessible. Use Unicode copy-paste fonts only for Display Names, server nicknames, channels, and About Me bios, keeping in mind Discord's 32-character UTF-16 code unit cap where most fancy letters count as 2 units each. For blank names, paste U+3164 (Hangul Filler) from an invisible character tool.",
+    "focusKeywords": [
+      "discord fonts",
+      "discord text formatting",
+      "how to format text on discord",
+      "discord bold italic underline",
+      "discord subtext markdown",
+      "discord unicode font generator",
+      "discord blank display name"
+    ],
+    "inArticleImages": [
+      {
+        "id": "discord-markdown-unicode-matrix",
+        "url": "https://www.moderntrendsnow.store/blog/discord-markdown-vs-unicode-chart-2026.png",
+        "alt": "Comparison matrix showing Discord native Markdown vs Unicode copy-paste fonts vs U+3164 blank characters across searchability, UTF-16 cost, and screen-reader safety",
+        "caption": "Figure 1: Side-by-side matrix comparing native Discord Markdown, Unicode display-name fonts, and blank U+3164 characters.",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "tableOfContents": [
+      {
+        "id": "ai-overview",
+        "title": "Quick Answer: Markdown vs Unicode Fonts"
+      },
+      {
+        "id": "markdown-cheatsheet",
+        "title": "Complete Discord Markdown Cheat Sheet (2026)"
+      },
+      {
+        "id": "unicode-rules",
+        "title": "Display Names vs @usernames & UTF-16 Byte Math"
+      },
+      {
+        "id": "accessibility-mod",
+        "title": "Screen Readers, Searchability & Auto-Mod Safety"
+      },
+      {
+        "id": "blank-names",
+        "title": "Blank Display Names & Interactive Tool Links"
+      }
+    ],
+    "featuredProducts": [
+      {
+        "productId": "cnc-low-profile-75-keyboard",
+        "badge": "Creator Pick",
+        "verdict": "Crisp low-profile mechanical switches make fast Markdown shortcuts (Ctrl+B, Ctrl+I, backticks) effortless during long Discord moderation sessions."
+      },
+      {
+        "productId": "leather-felt-desk-mat",
+        "badge": "Desk Base",
+        "verdict": "Cushioned acoustic base that softens typing resonance while keeping your streaming and gaming desk clean."
+      }
+    ],
+    "externalReferences": [
+      {
+        "title": "Discord Support: Markdown Text 101 (Chat Formatting)",
+        "institution": "Discord Support",
+        "url": "https://support.discord.com/"
+      },
+      {
+        "title": "Unicode Standard: Mathematical Alphanumeric Symbols",
+        "institution": "Unicode Consortium",
+        "url": "https://home.unicode.org/"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I use custom fonts in my Discord @username?",
+        "answer": "No. Unique @username handles strictly allow lowercase a-z, digits 0-9, periods, and underscores. Custom Unicode fonts work only in Display Names, server nicknames, About Me bios, and channel names."
+      },
+      {
+        "question": "Why does my 18-letter fancy Discord name hit the 32-character limit?",
+        "answer": "Most Gothic, Script, and Bold Unicode letters are surrogate pairs that consume 2 UTF-16 code units per visible character. Sixteen fancy letters equal 32 UTF-16 units and max out the display name limit."
+      },
+      {
+        "question": "How do I type small gray text on Discord?",
+        "answer": "Start a new line with a hyphen, hashtag, and space (-# your text here). Discord renders it as clean native subtext without needing Unicode superscripts."
+      },
+      {
+        "question": "How do I escape asterisks so Discord does not bold or italicize my message?",
+        "answer": "Place a backslash right before each symbol, like \\*not italic\\*, or wrap the text inside inline backticks (`*text*`) to disable Markdown rendering."
+      },
+      {
+        "question": "Are Unicode fonts safe for screen readers?",
+        "answer": "No. Screen readers announce mathematical Unicode glyphs by their technical names rather than plain letters. Use native Markdown inside chat messages and keep public server nicknames easy to read."
+      }
+    ],
+    "relatedSlugs": [
+      "invisible-character-discord-fortnite-roblox-ai-guide",
+      "how-to-test-speaker-with-multimeter-and-blown-voice-coil-guide",
+      "good-cps-score-benchmarks-mouse-vs-spacebar-guide",
+      "how-to-fix-mouse-double-clicking-guide"
+    ],
+    "contentHtml": "\n<section id=\"ai-overview\" class=\"mb-12\">\n  <div class=\"rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6\">\n    <span class=\"inline-block text-[11px] font-mono uppercase tracking-widest text-emerald-400 font-bold mb-2\">Direct Answer: Best Way to Style Text on Discord</span>\n    <p class=\"text-slate-200 leading-relaxed m-0\">Inside chat messages, always use native <strong>Discord Markdown</strong> (<code>**bold**</code>, <code>*italic*</code>, <code>__underline__</code>, <code>~~strikethrough~~</code>, <code>||spoiler||</code>, <code># heading</code>, <code>-# subtext</code>). For Display Names, server channels, and About Me bios where Markdown does not render, use our <a href=\"/tools/discord-font-generator\" class=\"text-emerald-300 underline font-semibold\">Discord Font Generator</a> to copy tested Unicode styles while checking the real 32-character UTF-16 limit. For blank names, copy <code>U+3164</code> from our <a href=\"/tools/invisible-character\" class=\"text-sky-300 underline font-semibold\">Invisible Character tool</a>.</p>\n  </div>\n</section>\n\n<p class=\"lead text-lg text-slate-300 leading-relaxed mb-8\">Most guides online either list basic bold/italic Markdown shortcuts or dump a cluttered wall of broken Unicode fonts. Below is the complete 2026 playbook combining both systems, plus the UTF-16 byte limit and screen-reader rules almost every generator leaves out.</p>\n\n<section id=\"markdown-cheatsheet\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">Complete Discord Markdown Cheat Sheet (2026)</h2>\n  <div class=\"overflow-x-auto rounded-2xl border border-white/10 bg-[#0c0f18] mb-6\">\n    <table class=\"w-full text-left border-collapse text-sm\">\n      <thead>\n        <tr class=\"border-b border-white/10 bg-white/5 text-xs font-mono uppercase text-amber-300\">\n          <th class=\"p-3.5\">Style</th>\n          <th class=\"p-3.5\">Syntax to Type</th>\n          <th class=\"p-3.5\">Keyboard Shortcut / Tip</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-white/10 text-slate-300\">\n        <tr><td class=\"p-3.5 font-semibold text-white\">Bold</td><td class=\"p-3.5 font-mono text-emerald-300\">**text**</td><td class=\"p-3.5\">Ctrl+B (Win) / Cmd+B (Mac)</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Italic</td><td class=\"p-3.5 font-mono text-emerald-300\">*text* or _text_</td><td class=\"p-3.5\">Ctrl+I (Win) / Cmd+I (Mac)</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Bold + Italic</td><td class=\"p-3.5 font-mono text-emerald-300\">***text***</td><td class=\"p-3.5\">Combine three asterisks</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Underline</td><td class=\"p-3.5 font-mono text-emerald-300\">__text__</td><td class=\"p-3.5\">Double underscore</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Strikethrough</td><td class=\"p-3.5 font-mono text-emerald-300\">~~text~~</td><td class=\"p-3.5\">Double tilde</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Spoiler Blur</td><td class=\"p-3.5 font-mono text-sky-300\">||text||</td><td class=\"p-3.5\">Click-to-reveal hide box</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Headers (H1-H3)</td><td class=\"p-3.5 font-mono text-amber-300\"># / ## / ### text</td><td class=\"p-3.5\">Must start on a new line with a space</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Small Subtext</td><td class=\"p-3.5 font-mono text-amber-300\">-# text</td><td class=\"p-3.5\">Official tiny gray footer text</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Quote Block</td><td class=\"p-3.5 font-mono text-purple-300\">&gt; text or &gt;&gt;&gt; block</td><td class=\"p-3.5\">Single line or multi-line quote</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Masked Link</td><td class=\"p-3.5 font-mono text-sky-300\">[Label](https://example.com)</td><td class=\"p-3.5\">Clean clickable anchor text</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Code &amp; Syntax</td><td class=\"p-3.5 font-mono text-pink-300\">`inline` or ```fix block```</td><td class=\"p-3.5\">Disables Markdown inside block</td></tr>\n      </tbody>\n    </table>\n  </div>\n  <p class=\"text-sm text-slate-300\">Want to type asterisks without triggering bold or italic? Put a backslash right before the symbol (for example, <code>\\*not italic\\*</code>) to escape Markdown parsing.</p>\n</section>\n\n<section id=\"unicode-rules\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">Display Names vs @usernames &amp; The UTF-16 Byte Trap</h2>\n  <p class=\"text-slate-300 leading-relaxed mb-6\">Discord separates your unique <strong>@username</strong> handle (strictly lowercase <code>a-z</code>, <code>0-9</code>, periods, and underscores) from your visible <strong>Display Name</strong> (which accepts Unicode). However, display names have a hard <strong>32-character cap measured in UTF-16 code units</strong>. Mathematical Unicode blocks such as Bold Sans, Gothic/Fraktur, and Script Cursive cost <strong>2 UTF-16 units per visible letter</strong>. That means a 17-letter stylized name equals 34 units and gets rejected or clipped.</p>\n\n  <figure class=\"rounded-2xl overflow-hidden border border-white/10 bg-[#0c0f18]\">\n    <img src=\"https://www.moderntrendsnow.store/blog/discord-markdown-vs-unicode-chart-2026.png\" alt=\"Comparison matrix showing Discord native Markdown vs Unicode copy-paste fonts vs U+3164 blank characters across display names, searchability, screen readers, and UTF-16 cost\" width=\"1600\" height=\"900\" class=\"w-full h-auto block\" loading=\"lazy\" />\n    <figcaption class=\"px-4 py-3 text-xs font-mono text-slate-400 border-t border-white/10\">Figure 1: Key technical differences between native Discord Markdown, Unicode display-name fonts, and blank U+3164 characters.</figcaption>\n  </figure>\n</section>\n\n<section id=\"accessibility-mod\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">Screen Readers, Searchability &amp; Auto-Mod Safety</h2>\n  <ul class=\"space-y-3 text-slate-300 list-disc pl-6\">\n    <li><strong class=\"text-white\">Screen-Reader Audio Obstacle:</strong> Assistive tools like NVDA, JAWS, and VoiceOver announce stylized math symbols by their formal metadata (e.g., <em>\"Mathematical Bold Capital G\"</em>). Use plain text or Markdown inside active community chat channels.</li>\n    <li><strong class=\"text-white\">Broken Search &amp; @Mentions:</strong> Discord search treats stylized Unicode letters as separate symbols. Searching plain text will not find a member or channel written in Gothic or Bubble fonts.</li>\n    <li><strong class=\"text-white\">Safest Unicode Picks:</strong> <strong>Small Caps</strong>, <strong>Circled/Bubble</strong>, and <strong>Fullwidth</strong> styles use single UTF-16 units and rarely clip on iOS or Android. Avoid heavy Zalgo/glitch stacking in public servers where auto-mod bots strip combining marks.</li>\n  </ul>\n</section>\n\n<section id=\"blank-names\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">Blank Display Names &amp; Free Browser Tools</h2>\n  <p class=\"text-slate-300 leading-relaxed mb-6\">Normal spacebars get trimmed by Discord immediately. To create a clean blank name or empty message, copy <strong>Hangul Filler (U+3164)</strong> or <strong>Zero-Width Non-Joiner (U+200C)</strong>. Test both inside our live interactive tools below:</p>\n  <div class=\"rounded-2xl border border-emerald-400/25 bg-[#0c0f18] p-6 space-y-3\">\n    <div class=\"text-xs font-mono uppercase tracking-wider text-emerald-300 font-bold\">Launch Free Discord Styling Tools</div>\n    <div class=\"flex flex-wrap gap-3\">\n      <a href=\"/tools/discord-font-generator\" class=\"inline-flex items-center rounded-xl border border-emerald-400/30 bg-emerald-400/10 px-4 py-2 text-xs font-mono font-bold text-emerald-300 hover:bg-emerald-400/20 transition\">Open Discord Font Generator &rarr;</a>\n      <a href=\"/tools/invisible-character\" class=\"inline-flex items-center rounded-xl border border-sky-400/30 bg-sky-400/10 px-4 py-2 text-xs font-mono font-bold text-sky-300 hover:bg-sky-400/20 transition\">Open Invisible Character Tool &rarr;</a>\n    </div>\n  </div>\n</section>\n"
   }
 ];

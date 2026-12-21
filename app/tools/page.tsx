@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, Timer, QrCode, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, Timer, QrCode, Type, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
@@ -201,6 +201,15 @@ const TOOLS = [
     icon: QrCode,
     guideLink: '/tools/invisible-character',
     guideLabel: 'Try Invisible Character Copy & AI Detector',
+  },
+  {
+    slug: '/tools/discord-font-generator',
+    badge: 'Unicode + Markdown + UTF-16',
+    title: 'Discord Font Generator & Markdown Builder',
+    desc: 'Copy Gothic, Freaky cursive, Bubble, Small Caps, Bold, Italic, and Glitch fonts with a live dark-mode profile preview, 32-char UTF-16 meter, and Markdown builder.',
+    icon: Type,
+    guideLink: '/blog/discord-fonts-text-formatting-markdown-unicode-guide',
+    guideLabel: 'Read Discord Fonts & Markdown Guide',
   },
 ];
 
