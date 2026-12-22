@@ -9,9 +9,9 @@ import { ChevronRight, Monitor, BookOpen, ArrowRight, HelpCircle, CheckCircle2 }
 const PAGE_URL = 'https://www.moderntrendsnow.store/tools/ultrawide-vs-dual-monitor-calculator';
 
 export const metadata: Metadata = {
-  title: '34" Ultrawide vs Dual 27" Monitor Size Calculator (2026)',
+  title: '34" Ultrawide vs Dual 27": Exact Size, Area (+49%) & Desk Fit Tool',
   description:
-    'Compare 34-inch ultrawide vs dual 27-inch monitors for your desk width and depth. Model screen area, PPI sharpness, viewing distance, and VESA arm fit.',
+    'Dual 27" gives +49% more screen area (638 vs 426 sq in) than a 34" ultrawide. Compare exact width, 24" desk depth, viewing angle & arm load side by side.',
   alternates: { canonical: PAGE_URL },
   openGraph: {
     title: '34-Inch Ultrawide vs Dual 27-Inch Desk Size Calculator (2026)',

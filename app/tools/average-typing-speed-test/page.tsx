@@ -19,9 +19,9 @@ const PAGE_URL = 'https://www.moderntrendsnow.store/tools/average-typing-speed-t
 const CHART_URL = 'https://www.moderntrendsnow.store/tools/average-typing-speed-chart-2026.png';
 
 export const metadata: Metadata = {
-  title: 'Average Typing Speed Chart (40 WPM) + Free 60s WPM Test',
+  title: 'Average Typing Speed (40 WPM): WPM Bell Curve Chart & 60s Test',
   description:
-    'Is 34, 40, or 54 WPM fast? Check the 2026 adult typing speed chart (40 WPM avg, 55-70 WPM good) and take our live 30s/60s WPM test.',
+    'The global average typing speed is 40 WPM (55-70 WPM is good). See where 34, 40, 54 & 80 WPM rank on the bell curve percentile chart and take our free 60s test.',
   keywords: [
     'average typing speed',
     'what is the average typing speed',

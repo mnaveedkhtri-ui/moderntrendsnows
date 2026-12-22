@@ -1878,12 +1878,12 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "can-you-run-on-a-walking-pad-speed-motor-guide",
     "title": "Can You Run on a Walking Pad? Speed Caps, Motor Limits & 2-in-1 Rules (2026)",
-    "metaTitle": "Can You Run on a Walking Pad? Speed, Motor & Safety Guide",
-    "metaDescription": "Can you run or jog on a walking pad? Exact 3.8–4.0 mph speed limits, CHP motor overheating risks, short deck stride math, and 2-in-1 handlebar treadmill rules.",
+    "metaTitle": "Can You Run on a Walking Pad? (No on Flat Pads, 3.8 mph Cap)",
+    "metaDescription": "Short answer: Do not run on a flat handrail-free walking pad (3.8-4.0 mph max). See which 2-in-1 folding pads handle 5-6 mph jogging without burning out the motor.",
     "category": "Workspace Architecture",
     "tagline": "Engineering audit of compact under-desk treadmill motors, deck stride clearance, and why sustained jogging destroys flat handrail-free walking pads.",
     "publishedDate": "2026-12-10",
-    "updatedDate": "2026-12-10",
+    "updatedDate": "2026-12-22",
     "readTime": "11 min read",
     "author": {
       "name": "Muhammad Naveed Khatri",
@@ -2204,12 +2204,12 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "how-to-clean-desk-mat-and-mousepad-guide",
     "title": "How to Clean a Desk Mat & Extended Mousepad: Cloth, Felt, Leather & Washing Machine Rules",
-    "metaTitle": "How to Clean a Desk Mat & Mousepad (Washer & Stain Rules)",
-    "metaDescription": "Can you wash computer desk mats? Follow our 5-step soap wash and stain removal guide for cloth, wool felt, PU leather, and RGB mats without ruining mouse glide.",
+    "metaTitle": "Can You Put a Desk Mat in the Washing Machine? (+5-Step Guide)",
+    "metaDescription": "Only plain cloth mats survive a gentle cold cycle in a mesh bag (never dryer, felt, leather, or RGB). Follow our 5-step dish soap wash to keep smooth mouse glide.",
     "category": "Workspace Maintenance",
     "tagline": "Restore factory mouse sensor tracking and remove skin oils without warping stitched edges or rubber bases",
     "publishedDate": "2026-12-13",
-    "updatedDate": "2026-12-13",
+    "updatedDate": "2026-12-22",
     "readTime": "7 min read",
     "author": {
       "name": "Muhammad Naveed Khatri",

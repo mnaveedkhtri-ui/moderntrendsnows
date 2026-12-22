@@ -18,9 +18,9 @@ const PAGE_URL = 'https://www.moderntrendsnow.store/tools/fps-calculator';
 const CHART_URL = 'https://www.moderntrendsnow.store/tools/fps-calculator-benchmarks-2026.png';
 
 export const metadata: Metadata = {
-  title: 'FPS Calculator for PC Games: Honest Low, Avg & 1% Low Ranges (2026)',
+  title: 'FPS Calculator (PC & Laptop): Real Game FPS & 1% Low Ranges (2026)',
   description:
-    'Estimate realistic PC and laptop FPS ranges for Valorant, CS2, Fortnite, Rust, Apex Legends, and Cyberpunk 2077 across 1080p, 1440p, and 4K. Check CPU/GPU bottleneck and ideal monitor Hz.',
+    'Check realistic PC & laptop FPS ranges (Low, Avg & 1% Low) for Valorant, CS2, Fortnite, Rust & Cyberpunk 2077 at 1080p, 1440p & 4K with bottleneck verdicts.',
   keywords: [
     'fps calculator',
     'fps calculator pc',
