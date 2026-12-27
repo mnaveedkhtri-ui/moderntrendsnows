@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, Timer, QrCode, Type, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, Timer, QrCode, Type, Printer, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
@@ -210,6 +210,15 @@ const TOOLS = [
     icon: Type,
     guideLink: '/blog/discord-fonts-text-formatting-markdown-unicode-guide',
     guideLabel: 'Read Discord Fonts & Markdown Guide',
+  },
+  {
+    slug: '/tools/print-test-page',
+    badge: 'CMYK + B&W + Nozzle Purge',
+    title: 'Print Test Page (Color, Grayscale & Eco)',
+    desc: 'Print free diagnostic test sheets directly from your browser: Full Color CMYK, B&W grayscale, Eco low-ink check, Alignment grid, and single-color Cyan/Magenta/Yellow/Black purge pages.',
+    icon: Printer,
+    guideLink: '/tools/qr-code-generator',
+    guideLabel: 'Create Printable Static QR Codes',
   },
 ];
 
