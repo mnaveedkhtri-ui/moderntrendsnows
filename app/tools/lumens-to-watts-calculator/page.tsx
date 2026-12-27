@@ -70,6 +70,7 @@ const CONVERSION_ROWS = [
   { lm: '500 lumens', led: '6 W', cfl: '8 - 9 W', hal: '25 W', inc: '40 - 45 W', fit: 'Focused keyboard and notebook reading' },
   { lm: '600 lumens', led: '7 W', cfl: '10 W', hal: '30 W', inc: '45 - 50 W', fit: 'Compact study desks, vanity accents' },
   { lm: '750 - 760 lumens', led: '9 W', cfl: '12 - 13 W', hal: '38 W', inc: '55 - 60 W', fit: 'Pendant lamps, warm office lamps' },
+  { lm: '760 lumens', led: '9 W', cfl: '12.5 W', hal: '38 W', inc: '58 - 60 W', fit: 'Common compact ceiling & lamp LED' },
   { lm: '800 - 806 lumens', led: '9 - 10 W', cfl: '13 - 14 W', hal: '40 - 43 W', inc: '60 W (Standard)', fit: 'Everyday table lamps, EU/UK 60W standard' },
   { lm: '850 lumens', led: '10 W', cfl: '14 W', hal: '42 - 45 W', inc: '65 W', fit: 'Flood BR30 cans, bright desk floor lamps' },
   { lm: '900 lumens', led: '10.5 - 11 W', cfl: '15 W', hal: '45 W', inc: '65 - 70 W', fit: 'Recessed downlights, kitchen corners' },
@@ -77,6 +78,7 @@ const CONVERSION_ROWS = [
   { lm: '1,055 lumens', led: '12.5 W', cfl: '17 - 18 W', hal: '53 W', inc: '75 W (EU/UK)', fit: 'Official EU/UK 75W equivalent LED' },
   { lm: '1,100 lumens', led: '13 W', cfl: '18 W', hal: '55 W', inc: '75 W (Standard)', fit: 'Standard bright kitchen & study ceilings' },
   { lm: '1,200 - 1,300 lumens', led: '14 - 15 W', cfl: '20 - 22 W', hal: '60 - 65 W', inc: '85 - 90 W', fit: 'Large dual-monitor room ceiling light' },
+  { lm: '1,400 lumens', led: '16 - 17 W', cfl: '23 W', hal: '70 W', inc: '90 - 100 W', fit: 'Bright home offices & kitchen fixtures' },
   { lm: '1,500 - 1,600 lumens', led: '17 - 19 W', cfl: '25 - 27 W', hal: '75 - 80 W', inc: '100 W', fit: 'High-ceiling studios, bright task rooms' },
   { lm: '2,000 lumens', led: '22 - 24 W', cfl: '33 W', hal: '100 W', inc: '150 W', fit: 'Garages, wide loft workspaces' },
   { lm: '3,000 lumens', led: '33 - 36 W', cfl: '50 W', hal: '150 W', inc: '200 - 225 W', fit: 'Shop lights, multi-fixture flood rooms' },
@@ -98,6 +100,10 @@ const FAQS = [
   {
     q: 'How many watts is 1,600 lumens?',
     a: 'A 1,600-lumen LED bulb uses about 18 to 19 watts, replacing a traditional 100-watt incandescent bulb and cutting lighting power consumption by more than 80%.',
+  },
+  {
+    q: 'How many watts is 760 lumens or 1,400 lumens in LED?',
+    a: 'A 760-lumen LED bulb draws roughly 9 watts (about a 58W to 60W incandescent equivalent). A 1,400-lumen LED bulb draws roughly 16 to 17 watts (about a 90W to 100W incandescent equivalent).',
   },
   {
     q: 'How many lumens is a 40W, 60W, or 100W incandescent bulb?',

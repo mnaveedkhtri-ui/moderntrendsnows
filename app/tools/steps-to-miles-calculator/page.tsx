@@ -107,6 +107,10 @@ const FAQS = [
     q: 'How many miles is 8,500 steps, 17,300 steps, or 26,000 steps?',
     a: 'For an average adult (~2,200 steps per mile), 8,500 steps equals about 3.8 miles (6.1 km), 17,300 steps equals roughly 7.8 miles (12.6 km), and 26,000 steps covers roughly 11.7 miles (18.8 km), close to a half-marathon day.',
   },
+  {
+    q: 'How many miles is 10,000 steps for a 5\'2", 5\'3", or 5\'4" woman vs a 5\'10" man?',
+    a: 'At 5\'2", 10,000 steps is roughly 3.8 to 4.0 miles (6.1 to 6.4 km). At 5\'3", it is about 3.9 to 4.1 miles. At 5\'4", it is about 4.0 miles (6.4 km). For a 5\'10" man, 10,000 steps covers roughly 4.6 miles (7.4 km). Typical calorie burn ranges from 300 to 500 kcal depending on body weight and pace.',
+  },
 ];
 
 export default function StepsToMilesCalculatorPage() {

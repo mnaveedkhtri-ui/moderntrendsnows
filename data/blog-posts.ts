@@ -2190,7 +2190,11 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         "question": "How do I stop my standing desk monitors from shaking while walking on carpet?",
-        "answer": "First, never rest walking pad feet against the standing desk frame legs (isolate them by 1–2 inches). Second, put rigid polycarbonate or MDF sheets under BOTH the desk leveling feet and the walking pad so neither sinks into soft carpet padding."
+        "answer": "First, never rest walking pad feet against the standing desk frame legs (isolate them by 1-2 inches). Second, put rigid polycarbonate or MDF sheets under BOTH the desk leveling feet and the walking pad so neither sinks into soft carpet padding."
+      },
+      {
+        "question": "What should I put under a walking pad on carpet?",
+        "answer": "The best base is a rigid 1/2-inch plywood or MDF board (cut 2 inches wider than the walking pad on each side) or a heavy-duty hard polycarbonate chair mat. Avoid soft interlocking EVA foam tiles because they compress and cause overheating or wobble."
       }
     ],
     "relatedSlugs": [
@@ -2279,6 +2283,14 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         "question": "Can you put a desk mat in the washing machine?",
         "answer": "Only standard neoprene/cloth desk mats without stitched RGB cables, rigid inserts, or wool felt fibers can survive a machine cycle, and even then only on a cold delicate cycle inside a mesh laundry bag with zero spin and zero fabric softener. Wool felt shrinks and pills, while leather or PU leather peels and cracks in water agitation."
+      },
+      {
+        "question": "Can you put a desk mat or mousepad in the dryer?",
+        "answer": "No. Never put any desk mat or mousepad in a clothes dryer. High heat melts the natural rubber or neoprene backing, warps stitched edges, and permanently ruins smooth cloth glide. Always press water out gently with a dry towel and air dry flat for 12 to 24 hours."
+      },
+      {
+        "question": "Can you clean a PU leather desk mat with water or bleach?",
+        "answer": "Wipe PU leather desk mats lightly with a damp microfiber cloth and a drop of mild soap, then dry right away. Never soak PU leather in water and never use bleach, oxidizing cleaners, or alcohol, as harsh chemicals crack and peel the synthetic coating."
       },
       {
         "question": "What is the best soap to clean a cloth desk mat or mousepad?",
