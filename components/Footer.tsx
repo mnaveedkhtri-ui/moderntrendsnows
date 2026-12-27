@@ -78,6 +78,8 @@ export default function Footer() {
             <ul className="space-y-2 text-xs text-slate-400">
               <li><Link href="/blog" className="hover:text-amber-400 transition text-white font-medium">All Field Guides</Link></li>
               <li><Link href="/research/2026-ergonomic-desk-standards" className="hover:text-amber-400 transition text-amber-300 font-medium">2026 Desk Height Dataset</Link></li>
+              <li><Link href="/blog/printer-printing-lines-blank-missing-color-fix-guide" className="hover:text-amber-400 transition">Fix Printer Lines &amp; Colors</Link></li>
+              <li><Link href="/blog/average-reading-speed-wpm-chart-and-how-to-read-faster-guide" className="hover:text-amber-400 transition">Reading Speed WPM Chart</Link></li>
               <li><Link href="/blog/discord-fonts-text-formatting-markdown-unicode-guide" className="hover:text-amber-400 transition">Discord Fonts Guide</Link></li>
               <li><Link href="/blog/invisible-character-discord-fortnite-roblox-ai-guide" className="hover:text-amber-400 transition">Invisible Character Guide</Link></li>
               <li><Link href="/blog/how-to-test-speaker-with-multimeter-and-blown-voice-coil-guide" className="hover:text-amber-400 transition">Speaker Multimeter Guide</Link></li>
