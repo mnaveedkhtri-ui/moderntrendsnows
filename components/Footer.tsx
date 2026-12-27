@@ -52,7 +52,8 @@ export default function Footer() {
               Desk Calculators
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
-              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 22 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 23 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools/reading-speed-test" className="hover:text-amber-400 transition">Reading Speed Test (WPM)</Link></li>
               <li><Link href="/tools/print-test-page" className="hover:text-amber-400 transition">Print Test Page (CMYK)</Link></li>
               <li><Link href="/tools/discord-font-generator" className="hover:text-amber-400 transition">Discord Font Generator</Link></li>
               <li><Link href="/tools/qr-code-generator" className="hover:text-amber-400 transition">Static QR Code Generator</Link></li>

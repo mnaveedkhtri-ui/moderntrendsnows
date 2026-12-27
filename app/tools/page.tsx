@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, Timer, QrCode, Type, Printer, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, Timer, QrCode, Type, Printer, BookOpen, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
@@ -219,6 +219,15 @@ const TOOLS = [
     icon: Printer,
     guideLink: '/tools/qr-code-generator',
     guideLabel: 'Create Printable Static QR Codes',
+  },
+  {
+    slug: '/tools/reading-speed-test',
+    badge: 'Effective WPM + Quiz + RSVP',
+    title: 'Reading Speed Test & RSVP Trainer',
+    desc: 'Measure true reading speed with timed passages, 3-question comprehension quiz, custom text mode, books-per-year estimator, and built-in 200 to 700 WPM RSVP word flasher.',
+    icon: BookOpen,
+    guideLink: '/tools/average-typing-speed-test',
+    guideLabel: 'Compare Your Typing Speed (WPM)',
   },
 ];
 
