@@ -53,20 +53,13 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
               <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 23 Workspace Calculators &rarr;</Link></li>
-              <li><Link href="/tools/reading-speed-test" className="hover:text-amber-400 transition">Reading Speed Test (WPM)</Link></li>
               <li><Link href="/tools/print-test-page" className="hover:text-amber-400 transition">Print Test Page (CMYK)</Link></li>
+              <li><Link href="/tools/reading-speed-test" className="hover:text-amber-400 transition">Reading Speed Test (WPM)</Link></li>
               <li><Link href="/tools/discord-font-generator" className="hover:text-amber-400 transition">Discord Font Generator</Link></li>
               <li><Link href="/tools/qr-code-generator" className="hover:text-amber-400 transition">Static QR Code Generator</Link></li>
-              <li><Link href="/tools/reaction-time-test" className="hover:text-amber-400 transition">Reaction Time Test (4 Modes)</Link></li>
-              <li><Link href="/tools/wattage-calculator" className="hover:text-amber-400 transition">Wattage &amp; kWh Cost Calculator</Link></li>
-              <li><Link href="/tools/invisible-character" className="hover:text-amber-400 transition">Invisible Character Copy Paste</Link></li>
-              <li><Link href="/tools/speaker-test" className="hover:text-amber-400 transition">Online Speaker &amp; Polarity Test</Link></li>
-              <li><Link href="/tools/bottleneck-calculator" className="hover:text-amber-400 transition">CPU &amp; GPU Bottleneck Tool</Link></li>
-              <li><Link href="/tools/vram-calculator" className="hover:text-amber-400 transition">VRAM Calculator (AI &amp; Gaming)</Link></li>
-              <li><Link href="/tools/fps-calculator" className="hover:text-amber-400 transition">PC FPS Calculator</Link></li>
-              <li><Link href="/tools/cps-test" className="hover:text-amber-400 transition">CPS Test (Mouse &amp; Spacebar)</Link></li>
+              <li><Link href="/tools/reaction-time-test" className="hover:text-amber-400 transition">Reaction Time Test</Link></li>
+              <li><Link href="/tools/invisible-character" className="hover:text-amber-400 transition">Invisible Character Copy</Link></li>
               <li><Link href="/tools/lumens-to-watts-calculator" className="hover:text-amber-400 transition">Lumens to Watts Converter</Link></li>
-              <li><Link href="/tools/ergonomic-desk-height-calculator" className="hover:text-amber-400 transition">Ergonomic Desk Height Tool</Link></li>
             </ul>
           </div>
 
@@ -76,17 +69,13 @@ export default function Footer() {
               Field Guides
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
-              <li><Link href="/blog" className="hover:text-amber-400 transition text-white font-medium">All Field Guides</Link></li>
+              <li><Link href="/blog" className="hover:text-amber-400 transition text-white font-medium">All 28 Field Guides &rarr;</Link></li>
               <li><Link href="/research/2026-ergonomic-desk-standards" className="hover:text-amber-400 transition text-amber-300 font-medium">2026 Desk Height Dataset</Link></li>
               <li><Link href="/blog/printer-printing-lines-blank-missing-color-fix-guide" className="hover:text-amber-400 transition">Fix Printer Lines &amp; Colors</Link></li>
               <li><Link href="/blog/average-reading-speed-wpm-chart-and-how-to-read-faster-guide" className="hover:text-amber-400 transition">Reading Speed WPM Chart</Link></li>
               <li><Link href="/blog/discord-fonts-text-formatting-markdown-unicode-guide" className="hover:text-amber-400 transition">Discord Fonts Guide</Link></li>
-              <li><Link href="/blog/invisible-character-discord-fortnite-roblox-ai-guide" className="hover:text-amber-400 transition">Invisible Character Guide</Link></li>
-              <li><Link href="/blog/how-to-test-speaker-with-multimeter-and-blown-voice-coil-guide" className="hover:text-amber-400 transition">Speaker Multimeter Guide</Link></li>
+              <li><Link href="/blog/how-to-reset-bluetooth-headphones-all-brands-guide" className="hover:text-amber-400 transition">Reset Bluetooth Guide</Link></li>
               <li><Link href="/blog/how-to-fix-mouse-double-clicking-guide" className="hover:text-amber-400 transition">Fix Mouse Double Clicking</Link></li>
-              <li><Link href="/blog/pc-cable-management-guide" className="hover:text-amber-400 transition">PC Cable Management Guide</Link></li>
-              <li><Link href="/blog/cable-management-box-vs-under-desk-tray-guide" className="hover:text-amber-400 transition">Cable Box vs Tray Guide</Link></li>
-              <li><Link href="/blog/good-cps-score-benchmarks-mouse-vs-spacebar-guide" className="hover:text-amber-400 transition">Good CPS Score Guide</Link></li>
               <li><Link href="/blog/how-to-clean-desk-mat-and-mousepad-guide" className="hover:text-amber-400 transition">How to Clean a Desk Mat</Link></li>
             </ul>
           </div>
