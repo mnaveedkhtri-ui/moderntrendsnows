@@ -223,7 +223,19 @@ export default function CitationGeneratorPage() {
             <BookOpen className="h-4 w-4" />
             Related Research &amp; Writing Tools
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <Link
+              href="/blog/ieee-vs-ama-vs-chicago-citation-format-guide"
+              className="group rounded-2xl border border-sky-400/25 bg-sky-500/[0.04] p-5 hover:border-sky-400/60 transition"
+            >
+              <div className="text-[10px] font-mono uppercase text-sky-300 mb-1">Field Guide #29</div>
+              <div className="font-bold text-white text-sm sm:text-base mb-1 group-hover:text-sky-300 transition">
+                IEEE vs AMA 11th vs Chicago 17th Citation Guide
+              </div>
+              <div className="text-xs text-slate-400 inline-flex items-center gap-1">
+                Read examples &amp; rules <ArrowRight className="h-3.5 w-3.5" />
+              </div>
+            </Link>
             <Link
               href="/tools/reading-speed-test"
               className="group rounded-2xl border border-emerald-400/25 bg-emerald-500/[0.04] p-5 hover:border-emerald-400/60 transition"

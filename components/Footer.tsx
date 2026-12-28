@@ -69,8 +69,9 @@ export default function Footer() {
               Field Guides
             </h4>
             <ul className="space-y-2 text-xs text-slate-400">
-              <li><Link href="/blog" className="hover:text-amber-400 transition text-white font-medium">All 28 Field Guides &rarr;</Link></li>
+              <li><Link href="/blog" className="hover:text-amber-400 transition text-white font-medium">All 29 Field Guides &rarr;</Link></li>
               <li><Link href="/research/2026-ergonomic-desk-standards" className="hover:text-amber-400 transition text-amber-300 font-medium">2026 Desk Height Dataset</Link></li>
+              <li><Link href="/blog/ieee-vs-ama-vs-chicago-citation-format-guide" className="hover:text-amber-400 transition">IEEE vs AMA vs Chicago Guide</Link></li>
               <li><Link href="/blog/printer-printing-lines-blank-missing-color-fix-guide" className="hover:text-amber-400 transition">Fix Printer Lines &amp; Colors</Link></li>
               <li><Link href="/blog/average-reading-speed-wpm-chart-and-how-to-read-faster-guide" className="hover:text-amber-400 transition">Reading Speed WPM Chart</Link></li>
               <li><Link href="/blog/discord-fonts-text-formatting-markdown-unicode-guide" className="hover:text-amber-400 transition">Discord Fonts Guide</Link></li>

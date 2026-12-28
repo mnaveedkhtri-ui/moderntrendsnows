@@ -3572,5 +3572,126 @@ export const BLOG_POSTS: BlogPost[] = [
       "ergonomic-desk-height-calculator-workspace-architecture-guide"
     ],
     "contentHtml": "\n<section id=\"ai-overview\" class=\"mb-12\">\n  <div class=\"rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6\">\n    <span class=\"inline-block text-[11px] font-mono uppercase tracking-widest text-emerald-400 font-bold mb-2\">Direct Answer: Average Reading Speed (2026)</span>\n    <p class=\"text-slate-200 leading-relaxed m-0\">The average adult reads <strong>200 to 250 WPM</strong> for non-fiction and <strong>250 to 300 WPM</strong> for fiction with solid comprehension. Reading <strong>300+ WPM</strong> with strong quiz accuracy is considered fast. Measure your real speed right now using our free <a href=\"/tools/reading-speed-test\" class=\"text-emerald-300 underline font-semibold\">Reading Speed Test (Effective WPM + Quiz + RSVP Trainer)</a>, and compare it against your typing score on our <a href=\"/tools/average-typing-speed-test\" class=\"text-amber-300 underline font-semibold\">Average Typing Speed Test</a>.</p>\n  </div>\n</section>\n\n<p class=\"lead text-lg text-slate-300 leading-relaxed mb-8\">Forget internet claims promising effortless 1,500 WPM speed reading. Cognitive research shows there is a strict trade-off between eye speed and real understanding. Below are the honest WPM benchmarks by age and material type, plus practical methods that actually improve pace without destroying retention.</p>\n\n<section id=\"wpm-chart\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">Reading Speed Chart by Tier &amp; Annual Books Finished (2026)</h2>\n  <figure class=\"rounded-2xl overflow-hidden border border-white/10 bg-[#0c0f18] mb-6\">\n    <img src=\"https://www.moderntrendsnow.store/blog/reading-speed-wpm-chart-2026.png\" alt=\"2026 reading speed benchmark bar chart showing WPM ranges from elementary student to trained speed reader with estimated books per year\" width=\"1600\" height=\"900\" class=\"w-full h-auto block\" loading=\"lazy\" />\n    <figcaption class=\"px-4 py-3 text-xs font-mono text-slate-400 border-t border-white/10\">Figure 1: Reading speed tiers and estimated full books completed annually reading just 20 minutes per day (~70,000 words per book).</figcaption>\n  </figure>\n\n  <div class=\"overflow-x-auto rounded-2xl border border-white/10 bg-[#0c0f18]\">\n    <table class=\"w-full text-left border-collapse text-sm\">\n      <thead>\n        <tr class=\"border-b border-white/10 bg-white/5 text-xs font-mono uppercase text-amber-300\">\n          <th class=\"p-3.5\">Reader / Material</th>\n          <th class=\"p-3.5\">Typical WPM</th>\n          <th class=\"p-3.5\">Books/Year (20m/day)</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-white/10 text-slate-300\">\n        <tr><td class=\"p-3.5 font-semibold text-white\">Reading Aloud (Presentation)</td><td class=\"p-3.5 font-mono text-sky-300\">130 to 160 WPM</td><td class=\"p-3.5\">~14 to 17 books</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Dense Technical / Legal Text</td><td class=\"p-3.5 font-mono text-sky-300\">120 to 180 WPM</td><td class=\"p-3.5\">~13 to 19 books</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Average Adult (Non-Fiction)</td><td class=\"p-3.5 font-mono text-emerald-300\">200 to 250 WPM</td><td class=\"p-3.5\">~21 to 26 books</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Average Adult (Fiction)</td><td class=\"p-3.5 font-mono text-emerald-300\">250 to 300 WPM</td><td class=\"p-3.5\">~26 to 31 books</td></tr>\n        <tr><td class=\"p-3.5 font-semibold text-white\">Skilled Fast Reader</td><td class=\"p-3.5 font-mono text-amber-300\">300 to 400 WPM</td><td class=\"p-3.5\">~31 to 42 books</td></tr>\n      </tbody>\n    </table>\n  </div>\n</section>\n\n<section id=\"effective-wpm\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">Effective WPM Formula (Why Raw Speed Lies)</h2>\n  <p class=\"text-slate-300 leading-relaxed mb-4\">Real reading efficiency requires combining pace with memory: <strong>Effective WPM = Raw WPM &times; (Comprehension % &divide; 100)</strong>. If you race through an article at 450 WPM but miss two out of three quiz questions (33% accuracy), your Effective WPM is only <strong>149 WPM</strong>. A steady reader cruising at 260 WPM with 100% accuracy outperforms you by more than 70%.</p>\n</section>\n\n<section id=\"read-faster-tips\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">5 Evidence-Backed Ways to Read Faster With High Retention</h2>\n  <ol class=\"space-y-4 text-slate-300 list-decimal pl-6 mb-6\">\n    <li><strong class=\"text-white\">Cut Backward Regressions:</strong> Most readers waste 15% to 20% of reading time jumping backwards to re-read sentences. Follow lines smoothly with a subtle pointer or cursor to keep momentum forward.</li>\n    <li><strong class=\"text-white\">Preview Headings Before Reading:</strong> Spending 20 seconds scanning H2 headings and summary boxes builds a mental map so details click into place faster.</li>\n    <li><strong class=\"text-white\">Read in Short Word Clusters:</strong> Train your eyes to take in 3 to 4 words per fixation rather than stopping on every single short word.</li>\n    <li><strong class=\"text-white\">Use Short RSVP Pacing Drills:</strong> Five minutes a day with an RSVP word flasher at 280 to 360 WPM smoothly builds forward focus on everyday articles.</li>\n    <li><strong class=\"text-white\">Fix Screen Glare &amp; Ambient Light:</strong> Dim rooms beside bright white screens trigger rapid eye fatigue. Balanced desk lighting and crisp viewing distance keep pace steady longer.</li>\n  </ol>\n  <div class=\"rounded-2xl border border-emerald-400/25 bg-[#0c0f18] p-6 space-y-3\">\n    <div class=\"text-xs font-mono uppercase tracking-wider text-emerald-300 font-bold\">Benchmark Your Reading &amp; Typing Speed</div>\n    <div class=\"flex flex-wrap gap-3\">\n      <a href=\"/tools/reading-speed-test\" class=\"inline-flex items-center rounded-xl border border-emerald-400/30 bg-emerald-400/10 px-4 py-2 text-xs font-mono font-bold text-emerald-300 hover:bg-emerald-400/20 transition\">Open Reading Speed Test &rarr;</a>\n      <a href=\"/tools/average-typing-speed-test\" class=\"inline-flex items-center rounded-xl border border-amber-400/30 bg-amber-400/10 px-4 py-2 text-xs font-mono font-bold text-amber-300 hover:bg-amber-400/20 transition\">Take Typing Speed Test (WPM) &rarr;</a>\n    </div>\n  </div>\n</section>\n"
+  },
+  {
+    "slug": "ieee-vs-ama-vs-chicago-citation-format-guide",
+    "title": "IEEE vs AMA 11th vs Chicago 17th Citation Guide (2026): Examples, Rules & Free Generator",
+    "metaTitle": "IEEE vs AMA vs Chicago Citation Guide + Examples (2026)",
+    "metaDescription": "Stop mixing up academic styles. Compare IEEE, AMA 11th, and Chicago 17th citation formats side-by-side with exact journal, website, and book examples plus a free zero-signup generator.",
+    "category": "Workspace Architecture",
+    "tagline": "A practical side-by-side handbook comparing numbered citations (IEEE and AMA 11th) against author-date and footnote systems (Chicago 17th), built for engineers, medical researchers, and writers.",
+    "publishedDate": "2026-12-28",
+    "updatedDate": "2026-12-28",
+    "readTime": "9 min read",
+    "author": {
+      "name": "Muhammad Naveed Khatri",
+      "role": "Principal Spatial Curator & Software Architect",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80"
+    },
+    "coverImage": "https://www.moderntrendsnow.store/blog/ieee-ama-chicago-guide-hero-2026.jpg",
+    "coverImageAlt": "Dark walnut architectural study desk with open citation style manual, printed research pages, brass fountain pen, and laptop",
+    "aiOverviewSnippet": "IEEE and AMA 11th are numbered citation styles that list sources in the exact order they first appear in your text: IEEE uses bracketed numbers like [1], while AMA 11th uses superscript numbers like 1. Chicago 17th uses either footnotes/endnotes with an alphabetical bibliography or author-date parenthetical citations like (Smith 2026, 14). Use IEEE for engineering and computer science, AMA 11th for medicine and nursing, and Chicago 17th for history, publishing, and humanities.",
+    "focusKeywords": [
+      "ieee vs ama vs chicago citation",
+      "ieee citation format example",
+      "ama 11th edition citation example",
+      "chicago 17th citation format guide",
+      "difference between ieee and ama citation",
+      "free citation generator bibtex"
+    ],
+    "inArticleImages": [
+      {
+        "id": "ieee-ama-chicago-comparison-matrix",
+        "url": "https://www.moderntrendsnow.store/blog/ieee-ama-chicago-comparison-2026.png",
+        "alt": "2026 academic reference matrix comparing IEEE, AMA 11th, Chicago 17th, APA 7th, and MLA 9th in-text formats, reference order, and journal year placement",
+        "caption": "Figure 1: Quick visual matrix showing how IEEE, AMA 11th, Chicago 17th, APA 7th, and MLA 9th handle in-text citations, reference ordering, and publication years.",
+        "width": 1600,
+        "height": 900
+      }
+    ],
+    "tableOfContents": [
+      {
+        "id": "ai-overview",
+        "title": "Quick Answer: IEEE vs AMA vs Chicago"
+      },
+      {
+        "id": "comparison-matrix",
+        "title": "2026 Citation Style Comparison Matrix"
+      },
+      {
+        "id": "ieee-examples",
+        "title": "IEEE Citation Rules & Examples"
+      },
+      {
+        "id": "ama-examples",
+        "title": "AMA 11th Edition Rules & Examples"
+      },
+      {
+        "id": "chicago-examples",
+        "title": "Chicago 17th Edition Rules & Examples"
+      },
+      {
+        "id": "common-mistakes",
+        "title": "5 Costly Citation Mistakes to Avoid"
+      }
+    ],
+    "featuredProducts": [
+      {
+        "productId": "screenbar-monitor-light",
+        "badge": "Late-Night Study",
+        "verdict": "Zero screen glare makes proofreading dense IEEE brackets, superscript numbers, and footnotes far easier on your eyes."
+      },
+      {
+        "productId": "cnc-low-profile-75-keyboard",
+        "badge": "Writing Comfort",
+        "verdict": "Crisp low-profile switches keep long thesis drafting and bibliography editing comfortable over multi-hour sessions."
+      }
+    ],
+    "externalReferences": [
+      {
+        "title": "IEEE Reference Guide",
+        "institution": "Institute of Electrical and Electronics Engineers",
+        "url": "https://journals.ieeeauthorcenter.ieee.org/"
+      },
+      {
+        "title": "AMA Manual of Style (11th Edition)",
+        "institution": "American Medical Association / Oxford University Press",
+        "url": "https://academic.oup.com/amamanualofstyle"
+      },
+      {
+        "title": "The Chicago Manual of Style (17th Edition)",
+        "institution": "University of Chicago Press",
+        "url": "https://www.chicagomanualofstyle.org/"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should IEEE references be sorted alphabetically?",
+        "answer": "No. IEEE references must be numbered strictly in the order they first appear in your text. If a source is cited again later, reuse its original bracketed number, such as [1]."
+      },
+      {
+        "question": "What is the biggest difference between IEEE and AMA 11th edition?",
+        "answer": "Both are numbered styles ordered by first mention, but IEEE uses bracketed numbers inside punctuation like [1]. and puts article titles in quotation marks, whereas AMA 11th uses superscript numbers outside punctuation, abbreviates journal names without periods, and places the publication year right before volume and issue."
+      },
+      {
+        "question": "When do you use Chicago Notes and Bibliography vs Author-Date?",
+        "answer": "Use Notes and Bibliography (footnotes or endnotes plus a bibliography) for history, literature, and the arts. Use Author-Date parenthetical citations like (Smith 2026, 14) for sciences and social sciences."
+      },
+      {
+        "question": "How do I cite a website with no author in IEEE, AMA, or Chicago?",
+        "answer": "Start with the page or article title in IEEE, or the title and website organization in AMA and Chicago. Leave the author field empty in a citation generator so it adjusts the prefix cleanly."
+      },
+      {
+        "question": "Can I export IEEE or Chicago citations to LaTeX / Overleaf?",
+        "answer": "Yes. Use our free Citation Generator to copy individual BibTeX (.bib) entries or download your full saved bibliography as a .bib file ready to upload to Overleaf."
+      }
+    ],
+    "relatedSlugs": [
+      "average-reading-speed-wpm-chart-and-how-to-read-faster-guide",
+      "printer-printing-lines-blank-missing-color-fix-guide",
+      "discord-fonts-text-formatting-markdown-unicode-guide",
+      "ergonomic-desk-height-calculator-workspace-architecture-guide"
+    ],
+    "contentHtml": "\n<section id=\"ai-overview\" class=\"mb-12\">\n  <div class=\"rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6\">\n    <span class=\"inline-block text-[11px] font-mono uppercase tracking-widest text-emerald-400 font-bold mb-2\">Direct Answer: IEEE vs AMA 11th vs Chicago 17th</span>\n    <p class=\"text-slate-200 leading-relaxed m-0\"><strong>IEEE</strong> and <strong>AMA 11th</strong> both number references strictly by order of first appearance (<code>[1]</code> in brackets for IEEE; superscript <code>1</code> for AMA). <strong>Chicago 17th</strong> sorts alphabetically and uses footnotes or author-date tags like <code>(Smith 2026, 14)</code>. Need instant formatted references without sign-up walls or video ads? Build them right now in our free <a href=\"/tools/citation-generator\" class=\"text-emerald-300 underline font-semibold\">Citation Generator (IEEE, AMA 11th, Chicago 17th, APA 7th, MLA 9th + BibTeX)</a>.</p>\n  </div>\n</section>\n\n<p class=\"lead text-lg text-slate-300 leading-relaxed mb-8\">Most students and researchers lose easy points on bibliography formatting not because their sources are weak, but because they accidentally mix rules between styles, like alphabetizing an IEEE list or putting APA-style years after authors in AMA. Below is the exact 2026 rulebook for IEEE, AMA 11th, and Chicago 17th with real copy-ready examples.</p>\n\n<section id=\"comparison-matrix\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">2026 Citation Style Comparison Matrix</h2>\n  <figure class=\"rounded-2xl overflow-hidden border border-white/10 bg-[#0c0f18] mb-6\">\n    <img src=\"https://www.moderntrendsnow.store/blog/ieee-ama-chicago-comparison-2026.png\" alt=\"2026 academic reference matrix comparing IEEE, AMA 11th, Chicago 17th, APA 7th, and MLA 9th\" width=\"1600\" height=\"900\" class=\"w-full h-auto block\" loading=\"lazy\" />\n    <figcaption class=\"px-4 py-3 text-xs font-mono text-slate-400 border-t border-white/10\">Figure 1: Side-by-side breakdown of citation markers, reference ordering, and journal year placement across the 5 major academic formats.</figcaption>\n  </figure>\n\n  <div class=\"overflow-x-auto rounded-2xl border border-white/10 bg-[#0c0f18]\">\n    <table class=\"w-full text-left border-collapse text-sm\">\n      <thead>\n        <tr class=\"border-b border-white/10 bg-white/5 text-xs font-mono uppercase text-amber-300\">\n          <th class=\"p-3.5\">Style</th>\n          <th class=\"p-3.5\">Best For</th>\n          <th class=\"p-3.5\">In-Text Marker</th>\n          <th class=\"p-3.5\">List Order</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-white/10 text-slate-300\">\n        <tr><td class=\"p-3.5 font-bold text-sky-300\">IEEE</td><td class=\"p-3.5\">Engineering, Computer Science, AI &amp; Robotics</td><td class=\"p-3.5 font-mono\">[1]</td><td class=\"p-3.5\">First appearance</td></tr>\n        <tr><td class=\"p-3.5 font-bold text-emerald-300\">AMA 11th</td><td class=\"p-3.5\">Medicine, Nursing, Pharmacy &amp; Public Health</td><td class=\"p-3.5 font-mono\">Superscript 1</td><td class=\"p-3.5\">First appearance</td></tr>\n        <tr><td class=\"p-3.5 font-bold text-amber-300\">Chicago 17th</td><td class=\"p-3.5\">History, Publishing, Law &amp; Humanities</td><td class=\"p-3.5 font-mono\">(Smith 2026, 14) or note</td><td class=\"p-3.5\">Alphabetical</td></tr>\n        <tr><td class=\"p-3.5 font-bold text-violet-300\">APA 7th</td><td class=\"p-3.5\">Psychology, Education &amp; Social Sciences</td><td class=\"p-3.5 font-mono\">(Smith, 2026)</td><td class=\"p-3.5\">Alphabetical</td></tr>\n        <tr><td class=\"p-3.5 font-bold text-white\">MLA 9th</td><td class=\"p-3.5\">Literature, Languages &amp; Cultural Studies</td><td class=\"p-3.5 font-mono\">(Smith 14)</td><td class=\"p-3.5\">Alphabetical</td></tr>\n      </tbody>\n    </table>\n  </div>\n</section>\n\n<section id=\"ieee-examples\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">IEEE Citation Format: Rules &amp; Real Examples</h2>\n  <p class=\"text-slate-300 leading-relaxed mb-4\">IEEE keeps technical papers clean by replacing long author names in prose with compact bracketed numbers such as <code>[1]</code>. Place the bracket inside the sentence period, and treat it as a noun when needed (for example, <em>as shown in [3]</em>).</p>\n  <div class=\"rounded-2xl border border-sky-400/25 bg-[#0c0f18] p-5 space-y-3 text-sm text-slate-200\">\n    <div><strong class=\"text-sky-300 font-mono text-xs uppercase\">Journal Article:</strong><br /><code>[1] A. Patel and M. Lee, \"Low-power sensor routing for smart desks,\" <em>IEEE Internet Things J.</em>, vol. 13, no. 4, pp. 412-425, Apr. 2026.</code></div>\n    <div><strong class=\"text-sky-300 font-mono text-xs uppercase\">Website:</strong><br /><code>[2] National Institute of Standards and Technology, \"Digital identity guidelines,\" NIST. Accessed: Dec. 28, 2026. [Online]. Available: https://www.nist.gov/</code></div>\n    <div><strong class=\"text-sky-300 font-mono text-xs uppercase\">Book:</strong><br /><code>[3] R. Chen, <em>Embedded Systems Architecture</em>, 3rd ed. New York, NY, USA: Academic Press, 2025.</code></div>\n  </div>\n</section>\n\n<section id=\"ama-examples\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">AMA 11th Edition: Rules &amp; Real Examples</h2>\n  <p class=\"text-slate-300 leading-relaxed mb-4\">The American Medical Association 11th edition is built for dense clinical writing. Put superscript numbers <strong>outside</strong> periods and commas, but inside colons and semicolons. Do not put periods after author initials or journal title abbreviations, and group the publication year, volume, issue, and page span together with zero spaces around colons.</p>\n  <div class=\"rounded-2xl border border-emerald-400/25 bg-[#0c0f18] p-5 space-y-3 text-sm text-slate-200\">\n    <div><strong class=\"text-emerald-300 font-mono text-xs uppercase\">Journal Article:</strong><br /><code>1. Patel A, Lee M. Low-power sensor routing for smart desks. <em>IEEE Internet Things J</em>. 2026;13(4):412-425.</code></div>\n    <div><strong class=\"text-emerald-300 font-mono text-xs uppercase\">Website:</strong><br /><code>2. Digital identity guidelines. National Institute of Standards and Technology. Updated 2026. Accessed December 28, 2026. https://www.nist.gov/</code></div>\n    <div><strong class=\"text-emerald-300 font-mono text-xs uppercase\">Book:</strong><br /><code>3. Chen R. <em>Embedded Systems Architecture</em>. 3rd ed. Academic Press; 2025.</code></div>\n  </div>\n</section>\n\n<section id=\"chicago-examples\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">Chicago 17th Edition: Rules &amp; Real Examples</h2>\n  <p class=\"text-slate-300 leading-relaxed mb-4\">Chicago 17th gives you two official tracks. In the <strong>Notes and Bibliography</strong> system (most common in history and publishing), cite sources in footnotes and list full details alphabetically in your Bibliography. In the <strong>Author-Date</strong> system, use compact parenthetical citations like <code>(Patel 2026, 415)</code> paired with a Reference List.</p>\n  <div class=\"rounded-2xl border border-amber-400/25 bg-[#0c0f18] p-5 space-y-3 text-sm text-slate-200\">\n    <div><strong class=\"text-amber-300 font-mono text-xs uppercase\">Journal Article (Bibliography):</strong><br /><code>Patel, Anita, and Marcus Lee. 2026. \"Low-Power Sensor Routing for Smart Desks.\" <em>IEEE Internet of Things Journal</em> 13 (4): 412-425.</code></div>\n    <div><strong class=\"text-amber-300 font-mono text-xs uppercase\">Website (Bibliography):</strong><br /><code>National Institute of Standards and Technology. 2026. \"Digital Identity Guidelines.\" Accessed December 28, 2026. https://www.nist.gov/.</code></div>\n    <div><strong class=\"text-amber-300 font-mono text-xs uppercase\">Book (Bibliography):</strong><br /><code>Chen, Raymond. 2025. <em>Embedded Systems Architecture</em>. 3rd ed. New York: Academic Press.</code></div>\n  </div>\n</section>\n\n<section id=\"common-mistakes\" class=\"mb-12\">\n  <h2 class=\"text-2xl font-bold text-white mb-4\">5 Costly Citation Mistakes to Avoid</h2>\n  <ol class=\"space-y-4 text-slate-300 list-decimal pl-6 mb-6\">\n    <li><strong class=\"text-white\">Alphabetizing IEEE or AMA Reference Lists:</strong> Both numbered styles must follow order of first mention. Sorting alphabetically breaks every inline bracket or superscript link.</li>\n    <li><strong class=\"text-white\">Mixing Title Case and Sentence Case:</strong> IEEE and AMA use sentence case for article titles; Chicago uses headline (title) case.</li>\n    <li><strong class=\"text-white\">Forgetting Access Dates on Dynamic Web Pages:</strong> Always include access dates for websites whose content may change after submission.</li>\n    <li><strong class=\"text-white\">Leaving Periods Inside AMA Initials:</strong> Write <code>Patel A, Lee M.</code> instead of <code>Patel, A., Lee, M.</code> when using AMA 11th edition.</li>\n    <li><strong class=\"text-white\">Re-typing BibTeX Manually for LaTeX:</strong> Export clean <code>.bib</code> files automatically so author commas, braces, and keys never fail an Overleaf compile.</li>\n  </ol>\n\n  <div class=\"rounded-2xl border border-emerald-400/25 bg-[#0c0f18] p-6 space-y-3\">\n    <div class=\"text-xs font-mono uppercase tracking-wider text-emerald-300 font-bold\">Finish Your Research Paper Faster (Free Tools)</div>\n    <div class=\"flex flex-wrap gap-3\">\n      <a href=\"/tools/citation-generator\" class=\"inline-flex items-center rounded-xl border border-emerald-400/30 bg-emerald-400/10 px-4 py-2 text-xs font-mono font-bold text-emerald-300 hover:bg-emerald-400/20 transition\">Open Free Citation Generator &rarr;</a>\n      <a href=\"/tools/reading-speed-test\" class=\"inline-flex items-center rounded-xl border border-amber-400/30 bg-amber-400/10 px-4 py-2 text-xs font-mono font-bold text-amber-300 hover:bg-amber-400/20 transition\">Test Reading Speed (WPM) &rarr;</a>\n      <a href=\"/tools/print-test-page\" class=\"inline-flex items-center rounded-xl border border-sky-400/30 bg-sky-400/10 px-4 py-2 text-xs font-mono font-bold text-sky-300 hover:bg-sky-400/20 transition\">Print Test Page Before Essays &rarr;</a>\n    </div>\n  </div>\n</section>\n"
   }
 ];
