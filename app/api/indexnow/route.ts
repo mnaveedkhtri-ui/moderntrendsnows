@@ -33,6 +33,7 @@ const STATIC_URLS = [
   `https://${HOST}/tools/discord-font-generator`,
   `https://${HOST}/tools/print-test-page`,
   `https://${HOST}/tools/reading-speed-test`,
+  `https://${HOST}/tools/citation-generator`,
   `https://${HOST}/research/2026-ergonomic-desk-standards`,
   `https://${HOST}/blog`,
   `https://${HOST}/about`,

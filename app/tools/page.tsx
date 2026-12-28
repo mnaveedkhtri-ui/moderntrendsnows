@@ -3,7 +3,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, Timer, QrCode, Type, Printer, BookOpen, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
+import { Ruler, Monitor, Keyboard, Cable, Armchair, Footprints, Lightbulb, Crosshair, MousePointerClick, Cpu, HardDrive, Volume2, Sparkles, Zap, Timer, QrCode, Type, Printer, BookOpen, BookMarked, ArrowRight, ChevronRight, Calculator } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'Ergonomic Desk & Walking Pad Calculators (2026)',
@@ -228,6 +228,15 @@ const TOOLS = [
     icon: BookOpen,
     guideLink: '/tools/average-typing-speed-test',
     guideLabel: 'Compare Your Typing Speed (WPM)',
+  },
+  {
+    slug: '/tools/citation-generator',
+    badge: 'IEEE + AMA + Chicago + BibTeX',
+    title: 'Free Citation Generator (Zero Login)',
+    desc: 'Create accurate IEEE, AMA 11th, Chicago 17th, APA 7th, and MLA 9th citations for websites, journals, books, and videos with saved bibliography lists and .txt / .bib export.',
+    icon: BookMarked,
+    guideLink: '/tools/reading-speed-test',
+    guideLabel: 'Try Reading Speed Test & RSVP Trainer',
   },
 ];
 
