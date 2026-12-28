@@ -15,21 +15,27 @@ export default function ContactForm() {
     setLoading(true);
     sound.playPop();
 
-    // Emulate swift client dispatch
-    setTimeout(() => {
-      setLoading(false);
-      setSubmitted(true);
-      sound.playChime();
-    }, 800);
+    const subject = encodeURIComponent(`[Modern Trends Now] ${formData.subject}`);
+    const body = encodeURIComponent(
+      `Name: ${formData.name}\nEmail: ${formData.email}\nTopic: ${formData.subject}\n\n${formData.message}`
+    );
+    window.location.href = `mailto:moderntrendz98@gmail.com?subject=${subject}&body=${body}`;
+
+    setLoading(false);
+    setSubmitted(true);
+    sound.playChime();
   };
 
   if (submitted) {
     return (
       <div className="rounded-2xl border border-emerald-500/30 bg-emerald-500/10 p-8 text-center space-y-3">
         <CheckCircle2 className="h-10 w-10 text-emerald-400 mx-auto" />
-        <h3 className="text-lg font-bold text-white">Inquiry Received Successfully</h3>
+        <h3 className="text-lg font-bold text-white">Email Draft Ready</h3>
         <p className="text-xs text-slate-300 max-w-md mx-auto font-light leading-relaxed">
-          Thank you for reaching out to Modern Trends Now Editorial Studio. Our lead curator will review your message and reply via email within 24 business hours.
+          Your default email app should now be open with your message pre-filled. If it did not open automatically, email us directly at{' '}
+          <a href="mailto:moderntrendz98@gmail.com" className="text-amber-400 underline font-mono">
+            moderntrendz98@gmail.com
+          </a>.
         </p>
         <button
           onClick={() => {
@@ -38,7 +44,7 @@ export default function ContactForm() {
           }}
           className="mt-4 px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-mono text-white transition"
         >
-          Send Another Message
+          Compose Another Message
         </button>
       </div>
     );
@@ -104,7 +110,7 @@ export default function ContactForm() {
         className="w-full flex items-center justify-center gap-2 rounded-xl bg-amber-400 px-5 py-3 text-xs font-mono font-bold uppercase tracking-wider text-slate-950 hover:bg-amber-300 transition shadow-lg shadow-amber-400/20 disabled:opacity-50"
       >
         <Send className="h-3.5 w-3.5" />
-        <span>{loading ? 'Dispatching...' : 'Send Message to Editorial Team'}</span>
+        <span>{loading ? 'Preparing Draft...' : 'Open Email Draft'}</span>
       </button>
     </form>
   );

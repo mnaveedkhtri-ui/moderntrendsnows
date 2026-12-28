@@ -1,7 +1,6 @@
 import React from 'react';
 import { Metadata } from 'next';
 import Link from 'next/link';
-import Image from 'next/image';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
 import { ShieldCheck, Award, Sparkles, CheckCircle2, Mail, MapPin, Compass, ArrowRight } from 'lucide-react';
@@ -56,32 +55,27 @@ export default function AboutPage() {
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-10 items-center">
               
-              <div className="relative aspect-square rounded-2xl overflow-hidden bg-slate-900 border border-white/10 shadow-2xl">
-                <Image
-                  src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80"
-                  alt="Muhammad Naveed Khatri, Founder and Lead Systems Curator at Modern Trends Now"
-                  fill
-                  className="object-cover"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
-                <div className="absolute bottom-4 left-4 right-4">
-                  <div className="text-sm font-bold text-white font-mono">Muhammad Naveed Khatri</div>
-                  <div className="text-xs text-amber-400 font-mono">Founder &amp; Principal Spatial Curator</div>
+              <div className="relative aspect-square rounded-2xl overflow-hidden bg-gradient-to-br from-[#0e1320] via-[#090d16] to-[#121829] border border-amber-400/25 shadow-2xl flex flex-col items-center justify-center p-6 text-center">
+                <div className="h-24 w-24 rounded-2xl border border-amber-400/40 bg-amber-400/10 flex items-center justify-center mb-4">
+                  <span className="text-3xl font-black tracking-tight text-amber-300 font-mono">MN</span>
                 </div>
+                <div className="text-base font-bold text-white font-mono">Muhammad Naveed Khatri</div>
+                <div className="text-xs text-amber-400 font-mono mt-1">Founder &amp; Lead Editor</div>
+                <div className="text-[11px] text-slate-400 font-mono mt-3">Modern Trends Now Studio</div>
               </div>
 
               <div className="md:col-span-2 space-y-4">
                 <div className="text-xs font-mono uppercase tracking-widest text-amber-400 font-bold">
-                  FOUNDER STATEMENT &amp; E-E-A-T CREDENTIALS
+                  FOUNDER STATEMENT &amp; EDITORIAL STANDARDS
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-bold text-white">
-                  Designed for Creators Who Spend 12+ Hours Daily at Their Desks.
+                  Built for People Who Spend 10+ Hours Daily at Their Desks.
                 </h2>
                 <p className="text-sm text-slate-300 leading-relaxed font-light">
-                  "As a software architect and workspace ergonomics researcher, I witnessed firsthand how visual clutter, inferior lighting, and poorly engineered desk accessories sabotage mental focus and physical wellbeing. Modern Trends Now was created in 2026 to bring institutional rigor to everyday workspace gadgets."
+                  "Modern Trends Now was started in 2026 to cut through noisy product hype and build genuinely useful browser-based calculators, clear troubleshooting guides, and thoughtfully researched workspace recommendations."
                 </p>
                 <p className="text-sm text-slate-300 leading-relaxed font-light">
-                  Every product highlighted in our catalog undergoes rigorous multi-point verification: structural rigidity, thermal dissipation, optical glare rating, and tactile acoustic profile. If an object does not elevate your cognitive workspace, it does not enter our archive.
+                  Every product featured in our archive is curated through independent desk-ergonomics research, manufacturer specification checks, documented standards (such as ISO, IEEE, and AMA where applicable), and aggregated community feedback. We clearly disclose affiliate links and never claim physical lab tests we did not conduct.
                 </p>
 
                 <div className="pt-2 flex flex-wrap gap-4 text-xs font-mono text-slate-400">

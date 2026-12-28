@@ -104,6 +104,7 @@ export default function PrivacyPage() {
                 </p>
                 <ul className="list-disc pl-5 space-y-1.5 text-xs">
                   <li><strong>Wishlist &amp; Saved Objects:</strong> Stores your favorited product IDs locally on your browser.</li>
+                  <li><strong>Citation Generator Bibliography:</strong> Stores citations you choose to save locally on your device for convenient export.</li>
                   <li><strong>Tactile Sound Synthesizer:</strong> Remembers your audio preference (muted vs unmuted).</li>
                 </ul>
                 <p className="text-xs">
