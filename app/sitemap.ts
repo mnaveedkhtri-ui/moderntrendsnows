@@ -164,6 +164,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
+      url: `${baseUrl}/tools/italics-cursive-text-generator`,
+      lastModified: new Date('2026-12-29T00:00:00Z'),
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
       url: `${baseUrl}/blog`,
       lastModified: coreUpdateDate,
       changeFrequency: 'weekly',

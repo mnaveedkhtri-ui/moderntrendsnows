@@ -238,6 +238,15 @@ const TOOLS = [
     guideLink: '/tools/reading-speed-test',
     guideLabel: 'Try Reading Speed Test & RSVP Trainer',
   },
+  {
+    slug: '/tools/italics-cursive-text-generator',
+    badge: 'New 2026 Text Tool',
+    title: 'Italics & Cursive Text Generator (Copy & Paste)',
+    desc: 'Convert plain text into 10 clean Unicode italics, bold italics, cursive script, gothic calligraphy, outline, and monospace styles with live Instagram, LinkedIn, and email preview.',
+    icon: Type,
+    guideLink: '/tools/discord-font-generator',
+    guideLabel: 'Open Discord Font Generator',
+  },
 ];
 
 export default function ToolsHubPage() {
