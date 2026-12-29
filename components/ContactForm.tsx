@@ -19,7 +19,7 @@ export default function ContactForm() {
     const body = encodeURIComponent(
       `Name: ${formData.name}\nEmail: ${formData.email}\nTopic: ${formData.subject}\n\n${formData.message}`
     );
-    window.location.href = `mailto:moderntrendz98@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:contact@moderntrendsnow.store?subject=${subject}&body=${body}`;
 
     setLoading(false);
     setSubmitted(true);
@@ -33,8 +33,8 @@ export default function ContactForm() {
         <h3 className="text-lg font-bold text-white">Email Draft Ready</h3>
         <p className="text-xs text-slate-300 max-w-md mx-auto font-light leading-relaxed">
           Your default email app should now be open with your message pre-filled. If it did not open automatically, email us directly at{' '}
-          <a href="mailto:moderntrendz98@gmail.com" className="text-amber-400 underline font-mono">
-            moderntrendz98@gmail.com
+          <a href="mailto:contact@moderntrendsnow.store" className="text-amber-400 underline font-mono">
+            contact@moderntrendsnow.store
           </a>.
         </p>
         <button

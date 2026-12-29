@@ -24,8 +24,8 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-1.5">
                 <Mail className="h-3.5 w-3.5 text-amber-400 shrink-0" />
-                <a href="mailto:moderntrendz98@gmail.com" className="hover:text-amber-300 transition">
-                  moderntrendz98@gmail.com
+                <a href="mailto:contact@moderntrendsnow.store" className="hover:text-amber-300 transition">
+                  contact@moderntrendsnow.store
                 </a>
               </div>
             </div>

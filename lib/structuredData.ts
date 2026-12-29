@@ -17,7 +17,7 @@ export function getSiteWideSchemas() {
       'Independent editorial archive and workspace engineering toolkit curating modern desk setups, ambient lighting, and ergonomic hardware.',
     contactPoint: {
       '@type': 'ContactPoint',
-      email: 'moderntrendz98@gmail.com',
+      email: 'contact@moderntrendsnow.store',
       contactType: 'customer support',
     },
     sameAs: [
