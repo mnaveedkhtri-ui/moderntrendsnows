@@ -106,6 +106,10 @@ const FAQS = [
     a: 'A 760-lumen LED bulb draws roughly 9 watts (about a 58W to 60W incandescent equivalent). A 1,400-lumen LED bulb draws roughly 16 to 17 watts (about a 90W to 100W incandescent equivalent).',
   },
   {
+    q: 'How many watts is 806 lumens or 1,055 lumens in LED (EU/UK standard)?',
+    a: 'In EU and UK bulb standards, 806 lumens equals a 60W incandescent bulb and uses roughly 9 to 10 watts on a standard LED. 1,055 lumens equals a 75W incandescent bulb and draws roughly 12.5 watts on a standard LED (or ~10W on a high-efficiency LED).',
+  },
+  {
     q: 'How many lumens is a 40W, 60W, or 100W incandescent bulb?',
     a: 'In classic bulb equivalence, a 40W incandescent puts out about 450 lumens (5 to 6W LED), a 60W bulb puts out 800 lumens (9 to 10W LED), and a 100W bulb puts out roughly 1,600 lumens (18 to 19W LED).',
   },
@@ -268,7 +272,7 @@ export default function LumensToWattsPage() {
                 </thead>
                 <tbody className="divide-y divide-white/05 text-slate-300 bg-[#07090f]">
                   {CONVERSION_ROWS.map((r) => (
-                    <tr key={r.lm} className={r.lm === '800 lumens' ? 'bg-amber-400/5' : ''}>
+                    <tr key={r.lm} className={r.lm === '800 - 806 lumens' ? 'bg-amber-400/5' : ''}>
                       <td className="p-3 font-bold text-white">{r.lm}</td>
                       <td className="p-3 text-emerald-400 font-bold">{r.led}</td>
                       <td className="p-3">{r.cfl}</td>
