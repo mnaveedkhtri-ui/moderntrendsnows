@@ -42,7 +42,7 @@ export default function Footer() {
               <li><Link href="/#catalog" className="hover:text-amber-400 transition">Cozy Living &amp; Decor</Link></li>
               <li><Link href="/#catalog" className="hover:text-amber-400 transition">Tactile Desk Gadgets</Link></li>
               <li><Link href="/#setup-builder" className="hover:text-amber-300 transition text-amber-400 font-medium">Interactive Setup Studio</Link></li>
-              <li><a href="https://www.pinterest.com/moderntrendsnowstore/" target="_blank" rel="noopener noreferrer" className="hover:text-amber-400 transition">Pinterest Visual Boards</a></li>
+              <li><a href="https://www.pinterest.com/moderntrendz98/" target="_blank" rel="noopener noreferrer" className="hover:text-amber-400 transition">Pinterest Visual Boards</a></li>
             </ul>
           </div>
 

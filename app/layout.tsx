@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   verification: {
     google: 'JRt7V8qXjJiQM5nW4YmsTcSPwQe_4Mh96AORRorQr0o',
     other: {
-      'p:domain_verify': 'a8d45f72fc74186b14b460995c711d27',
+      'p:domain_verify': '8961004f773108ccf026a3c78a07075e',
       'ahrefs-site-verification': 'c2a62bcde7a191be944206f0ce6119858e4b697813c317ad9ad99ab35f68838a',
       'google-adsense-account': 'ca-pub-1496264225943663',
     },
