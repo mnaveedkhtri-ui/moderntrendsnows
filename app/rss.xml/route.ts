@@ -1,7 +1,6 @@
 import fs from 'fs';
 import path from 'path';
 import { NextResponse } from 'next/server';
-import { PRODUCTS } from '@/data/products';
 import { BLOG_POSTS } from '@/data/blog-posts';
 
 export const dynamic = 'force-dynamic';
@@ -48,10 +47,45 @@ function resolveImageMeta(rawUrl: string): { url: string; type: string; length: 
 }
 
 export async function GET() {
-  const anchorTime = new Date('2026-12-08T12:00:00Z').getTime();
+  const anchorTime = new Date('2026-12-31T09:00:00Z').getTime();
 
-  // 0. Open Benchmark Hub & Bespoke Pinterest Vertical Infographics for Tools
+  // 0. Open Benchmark Hub & Flagship Free Tools (zero spammy product catalog pins!)
   const toolsAndResearch = [
+    {
+      title: 'Italics & Cursive Text Generator (10 Copy-Paste Styles, 2026)',
+      url: `${BASE_URL}/tools/italics-cursive-text-generator`,
+      desc: 'Free italics generator and cursive font generator with 10 clean Unicode styles, pinned favorites, and live Instagram, LinkedIn, and email preview. Zero sign-up. #typography #italics #cursive #instagramtips #productivity',
+      category: 'Free Creator Tools',
+      img: `${BASE_URL}/tools/italics-cursive-text-generator-og-2026.jpg`,
+    },
+    {
+      title: 'Free Citation Generator: IEEE, AMA 11th, Chicago 17th & BibTeX',
+      url: `${BASE_URL}/tools/citation-generator`,
+      desc: 'Generate accurate IEEE, AMA, Chicago, APA 7th, and MLA 9th citations in one click with saved bibliography lists and .bib export. Zero login or ads blocking copy. #collegehacks #gradschool #thesis #studytips',
+      category: 'Free Student Tools',
+      img: `${BASE_URL}/tools/citation-generator-og-2026.jpg`,
+    },
+    {
+      title: 'Reading Speed Test (Effective WPM, Quiz & RSVP Trainer)',
+      url: `${BASE_URL}/tools/reading-speed-test`,
+      desc: 'Measure your real Effective WPM with a built-in comprehension quiz and RSVP pacing trainer. Compare against 2026 adult reading benchmarks. #reading #speedreading #productivity #studytips #books',
+      category: 'Free Productivity Tools',
+      img: `${BASE_URL}/tools/reading-speed-test-og-2026.jpg`,
+    },
+    {
+      title: 'Free Print Test Page (Color CMYK, B&W Grayscale & Nozzle Purge)',
+      url: `${BASE_URL}/tools/print-test-page`,
+      desc: 'Diagnose printer lines, blank pages, or missing ink colors in seconds with clean CMYK, grayscale, eco, and single-channel nozzle purge sheets. #printerfix #homeoffice #techhelp #productivity',
+      category: 'Free Utility Tools',
+      img: `${BASE_URL}/tools/print-test-page-og-2026.jpg`,
+    },
+    {
+      title: 'Discord Font Generator (Markdown, Unicode & UTF-16 Meter)',
+      url: `${BASE_URL}/tools/discord-font-generator`,
+      desc: 'Create copy-paste Discord fonts, bold, italics, gothic, bubble, and code-block formatting with a live UTF-16 character counter. #discord #fonts #gaming #productivity',
+      category: 'Free Creator Tools',
+      img: `${BASE_URL}/tools/discord-font-generator-og-2026.jpg`,
+    },
     {
       title: '34-Inch Ultrawide vs Dual 27-Inch Monitor Size Calculator (2026)',
       url: `${BASE_URL}/tools/ultrawide-vs-dual-monitor-calculator`,
@@ -154,43 +188,19 @@ export async function GET() {
     </item>`;
   }).join('\n');
 
-  // 2. Curated Desk Objects (newest additions first, deterministic timestamps)
-  const productItemsXml = [...PRODUCTS].reverse().map((product, index) => {
-    const date = new Date(anchorTime - (index + 24) * 3600 * 1000 * 6).toUTCString();
-    const title = clampPinTitle(product.title.replace(/&/g, 'and'));
-    const safeTagline = product.tagline.replace(/&/g, 'and');
-    const safeDescText = product.description.replace(/&/g, 'and');
-    const safeSpecs = product.specs.map((s) => s.replace(/&/g, 'and')).join(', ');
-    const cleanDescription = `${safeTagline} ${safeDescText} Specs: ${safeSpecs}. #desksetup #techgadgets #aestheticdesk #workspace #moderntrends #${product.category.toLowerCase().replace(/\s+/g, '')}`;
-    const asset = resolveImageMeta(product.imageUrl);
-
-    return `    <item>
-      <title><![CDATA[${title}]]></title>
-      <link>${BASE_URL}/#product-${product.id}</link>
-      <guid isPermaLink="false">${product.id}-2026</guid>
-      <pubDate>${date}</pubDate>
-      <category>${escapeXml(product.category)}</category>
-      <description><![CDATA[${cleanDescription}]]></description>
-      <enclosure url="${asset.url}" length="${asset.length}" type="${asset.type}" />
-      <media:content url="${asset.url}" medium="image" type="${asset.type}" />
-      <media:title><![CDATA[${title}]]></media:title>
-    </item>`;
-  }).join('\n');
-
   const lastBuildDate = new Date(anchorTime).toUTCString();
   const rssXml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Modern Trends Now | Curated Aesthetic Desk Setup, Lighting &amp; Ergonomics</title>
+    <title>Modern Trends Now | Ergonomic Desk Tools &amp; Tech Guides</title>
     <link>${BASE_URL}</link>
-    <description>Interactive workspace geometry calculators, ISO 9241-5 ergonomic benchmarks, and curated viral desk hardware.</description>
+    <description>Free browser-based productivity calculators, ergonomic desk height charts, and technical troubleshooting guides.</description>
     <language>en-us</language>
     <lastBuildDate>${lastBuildDate}</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="${BASE_URL}/rss.xml" rel="self" type="application/rss+xml" />
 ${toolItemsXml}
 ${blogItemsXml}
-${productItemsXml}
   </channel>
 </rss>`;
 
