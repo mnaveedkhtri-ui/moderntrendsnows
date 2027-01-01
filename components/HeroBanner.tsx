@@ -223,9 +223,9 @@ export default function HeroBanner({ onShopClick }: HeroBannerProps) {
               </div>
 
               {/* Product Title & Tagline */}
-              <h3 className="text-lg font-bold text-white font-display mb-1.5 leading-snug">
+              <h2 className="text-lg font-bold text-white font-display mb-1.5 leading-snug">
                 {currentHero.title}
-              </h3>
+              </h2>
               <p className="text-xs text-slate-300 font-light leading-relaxed mb-4">
                 {currentHero.tagline}
               </p>
@@ -245,7 +245,7 @@ export default function HeroBanner({ onShopClick }: HeroBannerProps) {
                   <div className="text-[10px] font-mono text-slate-400 uppercase">Ref. Est. Price</div>
                   <div className="flex items-baseline gap-2">
                     <span className="text-2xl font-black text-white">${currentHero.price.toFixed(2)}</span>
-                    <span className="text-xs text-slate-500 line-through">${currentHero.compareAtPrice.toFixed(2)}</span>
+                    <span className="text-xs text-slate-400 line-through">${currentHero.compareAtPrice.toFixed(2)}</span>
                   </div>
                 </div>
 

@@ -84,7 +84,7 @@ export default function SetupBuilder({ products, onQuickView }: SetupBuilderProp
 
           {/* Quick Presets */}
           <div className="w-full md:w-auto flex flex-col sm:flex-row sm:items-center gap-2 text-xs font-mono">
-            <span className="text-slate-500 text-[11px] shrink-0">Quick Presets:</span>
+            <span className="text-slate-400 text-[11px] shrink-0">Quick Presets:</span>
             <div className="grid grid-cols-3 sm:flex gap-1.5 sm:gap-2">
               <button
                 onClick={() => applyPreset('minimal-pro')}
@@ -116,7 +116,7 @@ export default function SetupBuilder({ products, onQuickView }: SetupBuilderProp
             <div>
               <div className="flex items-center justify-between text-xs font-mono text-slate-400 mb-3">
                 <span className="text-amber-400 font-bold uppercase tracking-wider">Slot 01 : Ambient Light</span>
-                <span className="text-[10px] text-slate-500">{lightItems.length} Options</span>
+                <span className="text-[10px] text-slate-400">{lightItems.length} Options</span>
               </div>
 
               {/* Selected Visual */}
@@ -142,6 +142,7 @@ export default function SetupBuilder({ products, onQuickView }: SetupBuilderProp
 
             {/* Dropdown Selector */}
             <select
+              aria-label="Select ambient light"
               value={selectedLight.id}
               onChange={(e) => {
                 const found = lightItems.find((p) => p.id === e.target.value);
@@ -165,7 +166,7 @@ export default function SetupBuilder({ products, onQuickView }: SetupBuilderProp
             <div>
               <div className="flex items-center justify-between text-xs font-mono text-slate-400 mb-3">
                 <span className="text-amber-400 font-bold uppercase tracking-wider">Slot 02 : Workspace Dock</span>
-                <span className="text-[10px] text-slate-500">{techItems.length} Options</span>
+                <span className="text-[10px] text-slate-400">{techItems.length} Options</span>
               </div>
 
               {/* Selected Visual */}
@@ -191,6 +192,7 @@ export default function SetupBuilder({ products, onQuickView }: SetupBuilderProp
 
             {/* Dropdown Selector */}
             <select
+              aria-label="Select workspace dock"
               value={selectedTech.id}
               onChange={(e) => {
                 const found = techItems.find((p) => p.id === e.target.value);
@@ -214,7 +216,7 @@ export default function SetupBuilder({ products, onQuickView }: SetupBuilderProp
             <div>
               <div className="flex items-center justify-between text-xs font-mono text-slate-400 mb-3">
                 <span className="text-amber-400 font-bold uppercase tracking-wider">Slot 03 : Kinetic Object</span>
-                <span className="text-[10px] text-slate-500">{livingItems.length} Options</span>
+                <span className="text-[10px] text-slate-400">{livingItems.length} Options</span>
               </div>
 
               {/* Selected Visual */}
@@ -240,6 +242,7 @@ export default function SetupBuilder({ products, onQuickView }: SetupBuilderProp
 
             {/* Dropdown Selector */}
             <select
+              aria-label="Select kinetic object"
               value={selectedLiving.id}
               onChange={(e) => {
                 const found = livingItems.find((p) => p.id === e.target.value);
@@ -271,7 +274,7 @@ export default function SetupBuilder({ products, onQuickView }: SetupBuilderProp
                 <span className="text-2xl sm:text-3xl font-black text-white font-mono">
                   ${totalPrice.toFixed(2)}
                 </span>
-                <span className="text-xs sm:text-sm text-slate-500 line-through font-mono">
+                <span className="text-xs sm:text-sm text-slate-400 line-through font-mono">
                   ${totalCompare.toFixed(2)}
                 </span>
               </div>

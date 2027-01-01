@@ -183,7 +183,7 @@ export default function CatalogGrid({
 
           {/* Desktop Budget Filter Chips */}
           <div className="hidden sm:flex items-center gap-1.5">
-            <span className="text-slate-500 text-[11px] mr-1 shrink-0">Price:</span>
+            <span className="text-slate-400 text-[11px] mr-1 shrink-0">Price:</span>
             {[
               { id: 'all', label: 'All Budgets' },
               { id: 'under-30', label: 'Under $30' },

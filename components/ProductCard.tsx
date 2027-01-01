@@ -104,7 +104,7 @@ export default function ProductCard({
             <div className="flex items-center gap-1 text-slate-200 shrink-0">
               <Star className="h-3 w-3 text-amber-400 fill-amber-400" />
               <span className="font-bold">{product.rating}</span>
-              <span className="hidden sm:inline text-slate-500 text-[10px]">({product.reviewsCount})</span>
+              <span className="hidden sm:inline text-slate-400 text-[10px]">({product.reviewsCount})</span>
             </div>
           </div>
 
@@ -121,7 +121,7 @@ export default function ProductCard({
             <span className="text-sm sm:text-base font-black text-white">
               ${product.price.toFixed(2)}
             </span>
-            <span className="text-[11px] sm:text-xs text-slate-500 line-through">
+            <span className="text-[11px] sm:text-xs text-slate-400 line-through">
               ${product.compareAtPrice.toFixed(2)}
             </span>
             <span className="text-[9px] sm:text-[10px] font-bold text-emerald-400 bg-emerald-500/10 px-1.5 py-0.5 rounded sm:ml-auto whitespace-nowrap">

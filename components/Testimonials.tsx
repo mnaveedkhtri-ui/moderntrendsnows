@@ -71,11 +71,11 @@ export default function Testimonials() {
               <div className="pt-3 border-t border-white/5">
                 <div className="flex items-center justify-between text-xs">
                   <div>
-                    <h4 className="font-bold text-white flex items-center gap-1.5">
+                    <h3 className="font-bold text-white flex items-center gap-1.5">
                       {rev.name}
                       <CheckCircle className="h-3 w-3 text-emerald-400 inline" />
-                    </h4>
-                    <span className="text-[10px] text-slate-500 font-mono">{rev.location}</span>
+                    </h3>
+                    <span className="text-[10px] text-slate-400 font-mono">{rev.location}</span>
                   </div>
                   <span className="text-[10px] text-amber-400/80 font-mono">{rev.date}</span>
                 </div>
