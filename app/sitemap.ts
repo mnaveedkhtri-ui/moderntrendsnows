@@ -170,6 +170,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
     },
     {
+      url: `${baseUrl}/tools/glitch-tiny-text-generator`,
+      lastModified: new Date('2027-01-01T00:00:00Z'),
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
       url: `${baseUrl}/blog`,
       lastModified: coreUpdateDate,
       changeFrequency: 'weekly',

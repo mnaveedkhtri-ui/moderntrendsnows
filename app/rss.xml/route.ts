@@ -52,6 +52,13 @@ export async function GET() {
   // 0. Open Benchmark Hub & Flagship Free Tools (zero spammy product catalog pins!)
   const toolsAndResearch = [
     {
+      title: 'Glitch & Tiny Text Generator (Zalgo, Small Caps & Subscript)',
+      url: `${BASE_URL}/tools/glitch-tiny-text-generator`,
+      desc: 'Create copy-paste cursed zalgo glitch text with adjustable intensity (1 to 10) and UTF-16 Discord counter, plus small caps, tiny superscript, subscript, and upside down text. Zero login. #discord #fonts #unicode #glitchtext #creativity',
+      category: 'Free Creator Tools',
+      img: `${BASE_URL}/tools/glitch-tiny-text-generator-og-2026.jpg`,
+    },
+    {
       title: 'Italics & Cursive Text Generator (10 Copy-Paste Styles, 2026)',
       url: `${BASE_URL}/tools/italics-cursive-text-generator`,
       desc: 'Free italics generator and cursive font generator with 10 clean Unicode styles, pinned favorites, and live Instagram, LinkedIn, and email preview. Zero sign-up. #typography #italics #cursive #instagramtips #productivity',

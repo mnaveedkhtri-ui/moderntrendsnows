@@ -247,6 +247,15 @@ const TOOLS = [
     guideLink: '/tools/discord-font-generator',
     guideLabel: 'Open Discord Font Generator',
   },
+  {
+    slug: '/tools/glitch-tiny-text-generator',
+    badge: 'New 2027 Text Tool',
+    title: 'Glitch & Tiny Text Generator (Zalgo & Small Caps)',
+    desc: 'Generate cursed zalgo glitch text with safe intensity controls (1-10), up/mid/down toggles, UTF-16 Discord counter, plus small caps, tiny superscript, subscript, and upside down text.',
+    icon: Sparkles,
+    guideLink: '/blog/zalgo-glitch-vs-tiny-text-unicode-guide',
+    guideLabel: 'Read Zalgo Glitch vs Tiny Text Guide',
+  },
 ];
 
 export default function ToolsHubPage() {
