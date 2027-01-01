@@ -33,9 +33,9 @@ export default function Footer() {
 
           {/* Col 2: Curated Catalog */}
           <div className="lg:col-span-2">
-            <h4 className="font-bold text-white uppercase text-[11px] font-mono tracking-wider mb-3.5">
+            <h3 className="font-bold text-white uppercase text-[11px] font-mono tracking-wider mb-3.5">
               Collections
-            </h4>
+            </h3>
             <ul className="space-y-2 text-xs text-slate-400">
               <li><Link href="/#catalog" className="hover:text-amber-400 transition">Workspace Essentials</Link></li>
               <li><Link href="/#catalog" className="hover:text-amber-400 transition">Ambient &amp; Smart Lighting</Link></li>
@@ -48,9 +48,9 @@ export default function Footer() {
 
           {/* Col 3: Engineering Calculators */}
           <div className="lg:col-span-3">
-            <h4 className="font-bold text-white uppercase text-[11px] font-mono tracking-wider mb-3.5">
+            <h3 className="font-bold text-white uppercase text-[11px] font-mono tracking-wider mb-3.5">
               Desk Calculators
-            </h4>
+            </h3>
             <ul className="space-y-2 text-xs text-slate-400">
               <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 26 Workspace Calculators &rarr;</Link></li>
               <li><Link href="/tools/glitch-tiny-text-generator" className="hover:text-amber-400 transition">Glitch &amp; Tiny Text Generator</Link></li>
@@ -66,9 +66,9 @@ export default function Footer() {
 
           {/* Col 4: Guides & Data */}
           <div className="lg:col-span-2">
-            <h4 className="font-bold text-white uppercase text-[11px] font-mono tracking-wider mb-3.5">
+            <h3 className="font-bold text-white uppercase text-[11px] font-mono tracking-wider mb-3.5">
               Field Guides
-            </h4>
+            </h3>
             <ul className="space-y-2 text-xs text-slate-400">
               <li><Link href="/blog" className="hover:text-amber-400 transition text-white font-medium">All 30 Field Guides &rarr;</Link></li>
               <li><Link href="/blog/zalgo-glitch-vs-tiny-text-unicode-guide" className="hover:text-amber-400 transition">Glitch vs Tiny Text Guide</Link></li>
@@ -85,9 +85,9 @@ export default function Footer() {
 
           {/* Col 5: Trust, E-E-A-T & Legal */}
           <div className="lg:col-span-2">
-            <h4 className="font-bold text-white uppercase text-[11px] font-mono tracking-wider mb-3.5">
+            <h3 className="font-bold text-white uppercase text-[11px] font-mono tracking-wider mb-3.5">
               Trust &amp; Legal
-            </h4>
+            </h3>
             <ul className="space-y-2 text-xs text-slate-400">
               <li><Link href="/about" className="hover:text-amber-400 transition text-white font-medium">About &amp; Founder Bio</Link></li>
               <li><Link href="/contact" className="hover:text-amber-400 transition text-white font-medium">Contact Editorial Desk</Link></li>
@@ -105,12 +105,12 @@ export default function Footer() {
         </div>
 
         {/* Regulatory & Affiliate Disclosure */}
-        <div className="pt-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-[11px] text-slate-500 text-left">
+        <div className="pt-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-[11px] text-slate-400 text-left">
           <p className="max-w-3xl leading-relaxed font-light">
             <strong>Amazon Associates &amp; Commercial Disclosure:</strong> As an Amazon Associate I earn from qualifying purchases. Modern Trends Now participates in the Amazon Services LLC Associates Program. Product prices and availability are accurate as of the date indicated and are subject to change.
           </p>
           <div className="shrink-0 text-slate-400 font-mono text-[11px]">
-            &copy; 2026 Modern Trends Now. All rights reserved.
+            &copy; 2027 Modern Trends Now. All rights reserved.
           </div>
         </div>
 
