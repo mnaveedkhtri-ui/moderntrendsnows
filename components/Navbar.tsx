@@ -141,6 +141,7 @@ export default function Navbar({
               onClick={handleSearchClick}
               className="p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition"
               title="Search Products"
+              aria-label="Search Products"
             >
               <Search className="h-4 w-4" />
             </button>
@@ -149,6 +150,7 @@ export default function Navbar({
               onClick={handleSavedClick}
               className="relative p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition"
               title="Saved Items"
+              aria-label="Saved Items"
             >
               <Bookmark className={`h-4 w-4 ${savedCount > 0 ? 'text-amber-400 fill-amber-400' : ''}`} />
               {savedCount > 0 && (

@@ -17,7 +17,7 @@ export default function Footer() {
             <p className="text-xs text-slate-400 leading-relaxed font-light max-w-xs">
               An independent architectural studio and editorial archive curating top-tier workspace gadgets, optical luminaires, and ergonomic setup tools.
             </p>
-            <div className="space-y-1.5 text-[11px] font-mono text-slate-500 pt-1">
+            <div className="space-y-1.5 text-[11px] font-mono text-slate-400 pt-1">
               <div className="flex items-center gap-1.5">
                 <MapPin className="h-3.5 w-3.5 text-amber-400 shrink-0" />
                 <span>Latifabad, Hyderabad, Sindh, Pakistan</span>

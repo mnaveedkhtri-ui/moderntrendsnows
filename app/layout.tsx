@@ -94,9 +94,9 @@ export default function RootLayout({
         <Script
           id="google-tag-gtm"
           src="https://www.googletagmanager.com/gtm.js?id=GTM-PC36SCLK"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
-        <Script id="google-tag-init" strategy="afterInteractive">
+        <Script id="google-tag-init" strategy="lazyOnload">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
