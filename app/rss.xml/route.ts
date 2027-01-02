@@ -52,6 +52,13 @@ export async function GET() {
   // 0. Open Benchmark Hub & Flagship Free Tools (zero spammy product catalog pins!)
   const toolsAndResearch = [
     {
+      title: 'Binary Translator & ASCII Decoder (Text to Binary, Hex & Octal)',
+      url: `${BASE_URL}/tools/binary-translator`,
+      desc: 'Free auto-detect binary translator and binary decoder with instant Text to Binary and Binary to ASCII/UTF-8 conversion, Hex, Decimal, Octal, and an interactive 8-bit weight inspector. #binary #computerscience #coding #ascii #tech',
+      category: 'Free Developer Tools',
+      img: `${BASE_URL}/tools/binary-translator-og-2026.jpg`,
+    },
+    {
       title: 'Glitch & Tiny Text Generator (Zalgo, Small Caps & Subscript)',
       url: `${BASE_URL}/tools/glitch-tiny-text-generator`,
       desc: 'Create copy-paste cursed zalgo glitch text with adjustable intensity (1 to 10) and UTF-16 Discord counter, plus small caps, tiny superscript, subscript, and upside down text. Zero login. #discord #fonts #unicode #glitchtext #creativity',

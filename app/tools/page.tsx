@@ -256,6 +256,15 @@ const TOOLS = [
     guideLink: '/blog/zalgo-glitch-vs-tiny-text-unicode-guide',
     guideLabel: 'Read Zalgo Glitch vs Tiny Text Guide',
   },
+  {
+    slug: '/tools/binary-translator',
+    badge: 'New 2027 Dev Tool',
+    title: 'Binary Translator & ASCII Decoder (Text <-> Binary)',
+    desc: 'Auto-detect Text to Binary and Binary to ASCII/UTF-8 decoder with simultaneous Hex, Decimal, and Octal outputs plus an interactive 8-bit weight inspector.',
+    icon: Calculator,
+    guideLink: '/blog/how-to-read-and-convert-binary-code-ascii-guide',
+    guideLabel: 'Read Binary & ASCII Decoding Guide',
+  },
 ];
 
 export default function ToolsHubPage() {

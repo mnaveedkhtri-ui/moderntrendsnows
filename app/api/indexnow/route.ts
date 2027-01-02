@@ -36,6 +36,7 @@ const STATIC_URLS = [
   `https://${HOST}/tools/citation-generator`,
   `https://${HOST}/tools/italics-cursive-text-generator`,
   `https://${HOST}/tools/glitch-tiny-text-generator`,
+  `https://${HOST}/tools/binary-translator`,
   `https://${HOST}/research/2026-ergonomic-desk-standards`,
   `https://${HOST}/blog`,
   `https://${HOST}/about`,

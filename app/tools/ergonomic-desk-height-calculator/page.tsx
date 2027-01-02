@@ -236,6 +236,7 @@ export default function ErgonomicDeskHeightToolPage() {
                   <Link href="/tools/reading-speed-test" className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-slate-300 hover:border-amber-400/50 hover:text-amber-300 transition">Reading Speed Test</Link>
                   <Link href="/tools/italics-cursive-text-generator" className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-slate-300 hover:border-amber-400/50 hover:text-amber-300 transition">Italics &amp; Cursive</Link>
                   <Link href="/tools/glitch-tiny-text-generator" className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-slate-300 hover:border-amber-400/50 hover:text-amber-300 transition">Glitch &amp; Tiny Text</Link>
+                  <Link href="/tools/binary-translator" className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-slate-300 hover:border-amber-400/50 hover:text-amber-300 transition">Binary Translator</Link>
                 </div>
               </div>
             </div>

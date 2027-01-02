@@ -52,7 +52,8 @@ export default function Footer() {
               Desk Calculators
             </h3>
             <ul className="space-y-2 text-xs text-slate-400">
-              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 26 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools" className="hover:text-emerald-300 transition font-semibold text-emerald-400">All 27 Workspace Calculators &rarr;</Link></li>
+              <li><Link href="/tools/binary-translator" className="hover:text-amber-400 transition">Binary Translator &amp; Decoder</Link></li>
               <li><Link href="/tools/glitch-tiny-text-generator" className="hover:text-amber-400 transition">Glitch &amp; Tiny Text Generator</Link></li>
               <li><Link href="/tools/italics-cursive-text-generator" className="hover:text-amber-400 transition">Italics &amp; Cursive Generator</Link></li>
               <li><Link href="/tools/citation-generator" className="hover:text-amber-400 transition">Citation Generator (IEEE/AMA)</Link></li>
@@ -70,7 +71,8 @@ export default function Footer() {
               Field Guides
             </h3>
             <ul className="space-y-2 text-xs text-slate-400">
-              <li><Link href="/blog" className="hover:text-amber-400 transition text-white font-medium">All 30 Field Guides &rarr;</Link></li>
+              <li><Link href="/blog" className="hover:text-amber-400 transition text-white font-medium">All 31 Field Guides &rarr;</Link></li>
+              <li><Link href="/blog/how-to-read-and-convert-binary-code-ascii-guide" className="hover:text-amber-400 transition">Binary &amp; ASCII Guide</Link></li>
               <li><Link href="/blog/zalgo-glitch-vs-tiny-text-unicode-guide" className="hover:text-amber-400 transition">Glitch vs Tiny Text Guide</Link></li>
               <li><Link href="/research/2026-ergonomic-desk-standards" className="hover:text-amber-400 transition text-amber-300 font-medium">2026 Desk Height Dataset</Link></li>
               <li><Link href="/blog/ieee-vs-ama-vs-chicago-citation-format-guide" className="hover:text-amber-400 transition">IEEE vs AMA vs Chicago Guide</Link></li>
