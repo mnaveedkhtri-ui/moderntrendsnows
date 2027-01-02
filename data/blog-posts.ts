@@ -1878,7 +1878,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "can-you-run-on-a-walking-pad-speed-motor-guide",
     "title": "Can You Run on a Walking Pad? Speed Caps, Motor Limits & 2-in-1 Rules (2026)",
-    "metaTitle": "Can You Run on a Walking Pad? (No on Flat Pads, 3.8 mph Cap)",
+    "metaTitle": "Can You Run on a Walking Pad? Speed Caps & Safe Limits",
     "metaDescription": "Short answer: Do not run on a flat handrail-free walking pad (3.8-4.0 mph max). See which 2-in-1 folding pads handle 5-6 mph jogging without burning out the motor.",
     "category": "Workspace Architecture",
     "tagline": "Engineering audit of compact under-desk treadmill motors, deck stride clearance, and why sustained jogging destroys flat handrail-free walking pads.",
@@ -2208,7 +2208,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "how-to-clean-desk-mat-and-mousepad-guide",
     "title": "How to Clean a Desk Mat & Extended Mousepad: Cloth, Felt, Leather & Washing Machine Rules",
-    "metaTitle": "Can You Put a Desk Mat in the Washing Machine? (+5-Step Guide)",
+    "metaTitle": "How to Clean a Desk Mat & Mousepad (Machine Wash Rules)",
     "metaDescription": "Only plain cloth mats survive a gentle cold cycle in a mesh bag (never dryer, felt, leather, or RGB). Follow our 5-step dish soap wash to keep smooth mouse glide.",
     "category": "Workspace Maintenance",
     "tagline": "Restore factory mouse sensor tracking and remove skin oils without warping stitched edges or rubber bases",
@@ -2635,7 +2635,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     "slug": "how-to-fix-mouse-double-clicking-guide",
     "title": "How to Fix Mouse Double Clicking When You Click Once: 7 Proven Hardware & Windows 11 Fixes (2026)",
-    "metaTitle": "How to Fix Mouse Double Clicking (7 Real Fixes + Switch Guide)",
+    "metaTitle": "How to Fix Mouse Double Clicking (7 Working Fixes)",
     "metaDescription": "Why does your mouse double click when you click once? Fix Logitech, Razer, and wireless mouse double clicking with static discharge, debounce tuning, Windows 11 checks, and contact cleaner.",
     "category": "Input & Ergonomics",
     "tagline": "Diagnose oxidized Omron switches vs Windows 11 settings and fix unwanted double clicks in minutes",

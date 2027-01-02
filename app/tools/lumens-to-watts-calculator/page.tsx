@@ -19,7 +19,7 @@ const PAGE_URL = 'https://www.moderntrendsnow.store/tools/lumens-to-watts-calcul
 const CHART_URL = 'https://www.moderntrendsnow.store/tools/lumens-to-watts-chart-2026.png';
 
 export const metadata: Metadata = {
-  title: 'Lumens to Watts Converter & Chart (500, 800, 1055, 1100, 1600 lm)',
+  title: 'Lumens to Watts Calculator & LED Chart (450-1600 lm)',
   description:
     'Instant lumens to watts conversion for LED, CFL, halogen & incandescent: 500lm = 6W, 800lm = 9.5W, 1055lm = 12.5W, 1100lm = 13W, 1600lm = 18W LED. Free chart & calculator.',
   keywords: [

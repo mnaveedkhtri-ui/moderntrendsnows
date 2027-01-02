@@ -226,6 +226,18 @@ export default function ErgonomicDeskHeightToolPage() {
                   <span>Standing Desk Cable Slack Calculator</span>
                 </Link>
               </div>
+              <div className="mt-4 pt-3 border-t border-white/10">
+                <p className="text-[11px] font-mono uppercase tracking-wider text-slate-400 mb-2">More Free Browser Tools (Zero Login)</p>
+                <div className="flex flex-wrap gap-2 text-[11px] font-mono">
+                  <Link href="/tools/lumens-to-watts-calculator" className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-slate-300 hover:border-amber-400/50 hover:text-amber-300 transition">Lumens to Watts</Link>
+                  <Link href="/tools/steps-to-miles-calculator" className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-slate-300 hover:border-amber-400/50 hover:text-amber-300 transition">Steps to Miles</Link>
+                  <Link href="/tools/citation-generator" className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-slate-300 hover:border-amber-400/50 hover:text-amber-300 transition">Citation Generator</Link>
+                  <Link href="/tools/print-test-page" className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-slate-300 hover:border-amber-400/50 hover:text-amber-300 transition">Print Test Page</Link>
+                  <Link href="/tools/reading-speed-test" className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-slate-300 hover:border-amber-400/50 hover:text-amber-300 transition">Reading Speed Test</Link>
+                  <Link href="/tools/italics-cursive-text-generator" className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-slate-300 hover:border-amber-400/50 hover:text-amber-300 transition">Italics &amp; Cursive</Link>
+                  <Link href="/tools/glitch-tiny-text-generator" className="rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-slate-300 hover:border-amber-400/50 hover:text-amber-300 transition">Glitch &amp; Tiny Text</Link>
+                </div>
+              </div>
             </div>
 
             <div className="rounded-2xl border border-white/10 bg-[#0c0f18] p-6">

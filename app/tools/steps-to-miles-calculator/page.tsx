@@ -19,7 +19,7 @@ const PAGE_URL = 'https://www.moderntrendsnow.store/tools/steps-to-miles-calcula
 const OG_IMAGE = 'https://www.moderntrendsnow.store/tools/steps-to-miles-chart-2026.png';
 
 export const metadata: Metadata = {
-  title: '10,000 Steps to Miles, City Blocks & Calories Calculator (2026)',
+  title: 'Steps to Miles Calculator (10,000 Steps, km & Time)',
   description:
     '10,000 steps = 4.0 to 5.0 miles (~80-100 city blocks) & 300-500 kcal. Convert any step count into exact miles, km, walking time & calories by height.',
   alternates: {
